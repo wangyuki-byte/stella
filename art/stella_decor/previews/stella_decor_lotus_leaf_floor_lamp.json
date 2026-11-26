@@ -1,0 +1,281 @@
+{
+  "prefab": "stella_decor_lotus_leaf_floor_lamp",
+  "bytes": 68013,
+  "build_version": 6,
+  "anim_version": 4,
+  "texture": {
+    "compression": 2,
+    "mips": [
+      {
+        "width": 512,
+        "height": 1024,
+        "pitch": 2048,
+        "size": 524288
+      },
+      {
+        "width": 256,
+        "height": 512,
+        "pitch": 1024,
+        "size": 131072
+      },
+      {
+        "width": 128,
+        "height": 256,
+        "pitch": 512,
+        "size": 32768
+      },
+      {
+        "width": 64,
+        "height": 128,
+        "pitch": 256,
+        "size": 8192
+      },
+      {
+        "width": 32,
+        "height": 64,
+        "pitch": 128,
+        "size": 2048
+      },
+      {
+        "width": 16,
+        "height": 32,
+        "pitch": 64,
+        "size": 512
+      },
+      {
+        "width": 8,
+        "height": 16,
+        "pitch": 32,
+        "size": 128
+      },
+      {
+        "width": 4,
+        "height": 8,
+        "pitch": 16,
+        "size": 32
+      },
+      {
+        "width": 2,
+        "height": 4,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 1,
+        "height": 2,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 1,
+        "height": 1,
+        "pitch": 16,
+        "size": 16
+      }
+    ],
+    "header_size": 118
+  },
+  "textures": [
+    {
+      "compression": 2,
+      "mips": [
+        {
+          "width": 512,
+          "height": 1024,
+          "pitch": 2048,
+          "size": 524288
+        },
+        {
+          "width": 256,
+          "height": 512,
+          "pitch": 1024,
+          "size": 131072
+        },
+        {
+          "width": 128,
+          "height": 256,
+          "pitch": 512,
+          "size": 32768
+        },
+        {
+          "width": 64,
+          "height": 128,
+          "pitch": 256,
+          "size": 8192
+        },
+        {
+          "width": 32,
+          "height": 64,
+          "pitch": 128,
+          "size": 2048
+        },
+        {
+          "width": 16,
+          "height": 32,
+          "pitch": 64,
+          "size": 512
+        },
+        {
+          "width": 8,
+          "height": 16,
+          "pitch": 32,
+          "size": 128
+        },
+        {
+          "width": 4,
+          "height": 8,
+          "pitch": 16,
+          "size": 32
+        },
+        {
+          "width": 2,
+          "height": 4,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 1,
+          "height": 1,
+          "pitch": 16,
+          "size": 16
+        }
+      ],
+      "header_size": 118
+    }
+  ],
+  "atlas_pages": 1,
+  "positive_winding": true,
+  "clips": [
+    {
+      "name": "idle",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 1,
+      "seconds": 0.03333333333333333,
+      "first_bounds": [
+        0.0,
+        -190.0,
+        209.65516662597656,
+        380.0
+      ]
+    },
+    {
+      "name": "idle_off",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 1,
+      "seconds": 0.03333333333333333,
+      "first_bounds": [
+        0.0,
+        -190.0,
+        209.65516662597656,
+        380.0
+      ]
+    },
+    {
+      "name": "idle_on",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 1,
+      "seconds": 0.03333333333333333,
+      "first_bounds": [
+        0.0,
+        -190.0,
+        209.65516662597656,
+        380.0
+      ]
+    },
+    {
+      "name": "hit",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 11,
+      "seconds": 0.36666666666666664,
+      "first_bounds": [
+        0.0,
+        -190.0,
+        209.65516662597656,
+        380.0
+      ]
+    }
+  ],
+  "kind": "light",
+  "world_height": 380,
+  "geometry": {
+    "crop": [
+      16,
+      16,
+      368,
+      654
+    ],
+    "width": 352,
+    "height": 638,
+    "anchor": [
+      192.0,
+      654
+    ],
+    "states": 1,
+    "symbol": 3030429586,
+    "atlas_pages": 1,
+    "layered": false,
+    "state_bounds": [
+      [
+        16,
+        16,
+        368,
+        654
+      ]
+    ],
+    "symbol_bounds": {
+      "furniture": [
+        -176.0,
+        -638.0,
+        176.0,
+        0.0
+      ]
+    }
+  },
+  "source_rgba_sha256": "70c3ecb88093454556be2ed04c0072b71537581b02033d713ac2500c168a2316",
+  "open_rgba_sha256": null,
+  "provenance": [
+    {
+      "clip": "idle",
+      "source_package": "nightmare_torch.zip",
+      "source_clip": "idle",
+      "source_facing": 255,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "idle_off",
+      "source_package": "nightmare_torch.zip",
+      "source_clip": "idle",
+      "source_facing": 255,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "idle_on",
+      "source_package": "nightmare_torch.zip",
+      "source_clip": "idle",
+      "source_facing": 255,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "hit",
+      "source_package": "nightmare_torch.zip",
+      "source_clip": "hit",
+      "source_facing": 255,
+      "mode": "single_sprite_affine_retarget"
+    }
+  ],
+  "single_sprite_retarget": true,
+  "state_visual": false,
+  "state_mode": "static",
+  "rig_source": null,
+  "limitations": []
+}

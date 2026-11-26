@@ -1,0 +1,6 @@
+<Atlas>
+    <Texture filename="stella_skin_fine_2.tex" />
+    <Elements>
+        <Element name="stella_skin_fine_2_oval.tex" u1="0.00048828125" u2="0.53662109375" v1="0.30908203125" v2="0.99951171875" />
+    </Elements>
+</Atlas>

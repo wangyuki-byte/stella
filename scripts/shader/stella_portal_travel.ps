@@ -1,0 +1,96 @@
+// 星璃 传送门穿越 —— 像素侧
+// UI effect 着色器 (挂在全屏 Image 上), 只用引擎会填的那三个 uniform:
+//   ALPHA_RANGE  只当分辨率用 (x=宽, y=高), 跟原版 moonstorm.ksh 一个用法
+//   IMAGE_PARAMS x=时间, w=淡出 (1=整个屏幕盖住, 0=不画)
+//
+// 故意不乘 PS_COLOUR: 那张底图被故意染成黑的, 这样万一这份 ksh 没加载成功、
+// 退回原版 ui.ksh 去画, 屏幕上就是一块纯黑 (原版黑屏那样), 而不是一块白。
+//
+// 重编译:
+//   ShaderCompiler.exe -little "stella_portal_travel" "stella_portal_travel.vs" "stella_portal_travel.ps" "stella_portal_travel.ksh" -oglsl
+#if defined(GL_ES)
+precision highp float;
+#endif
+
+uniform sampler2D SAMPLER[1];
+varying vec2 PS_TEXCOORD;
+varying vec4 PS_COLOUR;
+
+uniform vec2 ALPHA_RANGE;
+uniform vec4 IMAGE_PARAMS;
+
+#define TIME			IMAGE_PARAMS.x
+#define FADE			IMAGE_PARAMS.w
+
+// 迭代上限: 逐像素 raymarch, 卡就把这两个调小 (64 / 7 大概省一半开销, 细碎纹理少一点)
+#define RAY_STEPS		99
+#define DETAIL_STEPS	9
+
+// 原作是 #define r(a) mat2(cos(a - vec4(0,11,33,0))) —— 那个 mat2(vec4) 构造喂给游戏这份
+// ANGLE 会在 OutputHLSL.cpp:2456 直接 assert 崩掉, 拆成 4 个标量构造就没事, 矩阵内容一样
+vec4 rotc(float a)
+{
+	return cos(a - vec4(0.0, 11.0, 33.0, 0.0));
+}
+
+// GLSL ES 1.00 没有 tanh (桌面 GL 也是 1.30 才有), 这条必须自己写 —— 用原版 tanh 的话
+// 引擎编译这份着色器会失败, 回一句 "Failed to set effect" 然后 assert 崩客户端
+vec4 tanh4(vec4 x)
+{
+	vec4 e = exp(-2.0 * abs(x));
+	return sign(x) * (1.0 - e) / (1.0 + e);
+}
+
+void main()
+{
+	if (FADE <= 0.0)
+	{
+		gl_FragColor = vec4(0.0);
+		return;
+	}
+
+	vec2 R = ALPHA_RANGE;
+	vec2 F = PS_TEXCOORD * R;
+
+	vec3 P, Q;
+	float g = 0.0, d = 0.1;
+	vec4 o = vec4(0.0);
+
+	// 射线收敛 (d <= 1e-4) 之后剩下的就是空转, 原作用 break 跳出, 这儿写成 if 包住整个循环体 ——
+	// GLSL ES 1.00 的循环限制里不允许 break (游戏那份老 ANGLE 会较真), 语义一模一样
+	for (int i = 0; i < RAY_STEPS; i++)
+	{
+		if (d > 1e-4)
+		{
+			// Advance ray
+			g += d * 0.3;
+
+			// Position along ray
+			P = vec3((F - 0.5 * R) / R.y * g, g);
+			P.z += TIME;
+			vec4 rc = rotc(P.z * 0.8);
+			P.xy *= mat2(rc.x, rc.y, rc.z, rc.w);
+
+			// Base distance field
+			d = 1.0 - abs(P.y);
+
+			// Repeated structure
+			float a = 2.0;
+			for (int j = 0; j < DETAIL_STEPS; j++)
+			{
+				Q = P * a;
+				Q.z += d * 12.5;
+				d -= abs(dot(sin(Q), Q - Q + 1.0)) / (a * 3.0);
+				a += a;
+			}
+
+			// Fabrice-style rendering
+			o += (0.5 + 0.5 * cos(d * 40.0 + P.z * 2.0 + vec4(1.0, 4.4, 4.0, 0.0))) / (0.006 + abs(d) * 0.08);
+		}
+	}
+
+	// Tone mapping
+	o = tanh4(o / 2e4 / length((F - 0.5 * R) / R.y));
+
+	gl_FragColor = vec4(o.rgb, 1.0) * FADE;
+}

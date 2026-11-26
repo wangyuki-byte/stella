@@ -1,0 +1,32 @@
+# 本地凭据和环境配置不得进入公开仓库。
+生图key.md
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# 本地编辑器与自动化工作记录。
+.vscode/
+.idea/
+.claude/
+.pi/
+_ai_work/
+
+# Python 缓存与临时产物。
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+
+# 可重新生成的工作文件和本机运行报告。
+/art/stella_decor/runs/
+/tools/stella_decor/work/
+/tools/stella_decor/validation_report.json

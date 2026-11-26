@@ -1,0 +1,35 @@
+#ifdef GL_ES
+    precision mediump float;
+#endif
+
+
+uniform sampler2D SAMPLER[2]; 
+// 两采样器： 颜色标记采样器（实体泛光作为标记） 在此前的屏幕颜色(包含泛光的原色)
+#define BLOOM_SAMPLER       SAMPLER[0]
+#define POSTPROCESS_SAMPLER SAMPLER[1]
+
+// 定义颜色标记的取值范围
+#define MASK_COLOR_FLOOR vec3(0.335, 0.105, 0.025)
+#define MASK_COLOR_CEIL vec3(0.345, 0.115, 0.035)
+
+uniform vec4 SAMPLER_PARAMS;
+
+varying vec3 PS_TEXCOORD;
+
+void main()
+{
+    vec2 coord = PS_TEXCOORD.xy;
+    vec4 mask = texture2D(BLOOM_SAMPLER, coord);
+
+    if(mask.r > MASK_COLOR_FLOOR.x && mask.r < MASK_COLOR_CEIL.x
+    && mask.g > MASK_COLOR_FLOOR.y && mask.g < MASK_COLOR_CEIL.y
+    && mask.b > MASK_COLOR_FLOOR.z && mask.b < MASK_COLOR_CEIL.z)
+    {        
+        gl_FragColor = vec4(texture2D(POSTPROCESS_SAMPLER, coord).rgb, 1.0);
+    }
+    else
+    {
+        gl_FragColor = vec4(0.0, 0.0, 0.0, 0.0);
+    }
+} 
+// 输出 一个屏幕大小的内容 标记区颜色为原色 其他都为(0.0, 0.0, 0.0, 0.0) 的一个剪影

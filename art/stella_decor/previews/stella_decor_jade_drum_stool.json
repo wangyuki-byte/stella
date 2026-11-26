@@ -1,0 +1,241 @@
+{
+  "prefab": "stella_decor_jade_drum_stool",
+  "bytes": 429112,
+  "build_version": 6,
+  "anim_version": 4,
+  "texture": {
+    "compression": 2,
+    "mips": [
+      {
+        "width": 1024,
+        "height": 1024,
+        "pitch": 4096,
+        "size": 1048576
+      },
+      {
+        "width": 512,
+        "height": 512,
+        "pitch": 2048,
+        "size": 262144
+      },
+      {
+        "width": 256,
+        "height": 256,
+        "pitch": 1024,
+        "size": 65536
+      },
+      {
+        "width": 128,
+        "height": 128,
+        "pitch": 512,
+        "size": 16384
+      },
+      {
+        "width": 64,
+        "height": 64,
+        "pitch": 256,
+        "size": 4096
+      },
+      {
+        "width": 32,
+        "height": 32,
+        "pitch": 128,
+        "size": 1024
+      },
+      {
+        "width": 16,
+        "height": 16,
+        "pitch": 64,
+        "size": 256
+      },
+      {
+        "width": 8,
+        "height": 8,
+        "pitch": 32,
+        "size": 64
+      },
+      {
+        "width": 4,
+        "height": 4,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 2,
+        "height": 2,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 1,
+        "height": 1,
+        "pitch": 16,
+        "size": 16
+      }
+    ],
+    "header_size": 118
+  },
+  "textures": [
+    {
+      "compression": 2,
+      "mips": [
+        {
+          "width": 1024,
+          "height": 1024,
+          "pitch": 4096,
+          "size": 1048576
+        },
+        {
+          "width": 512,
+          "height": 512,
+          "pitch": 2048,
+          "size": 262144
+        },
+        {
+          "width": 256,
+          "height": 256,
+          "pitch": 1024,
+          "size": 65536
+        },
+        {
+          "width": 128,
+          "height": 128,
+          "pitch": 512,
+          "size": 16384
+        },
+        {
+          "width": 64,
+          "height": 64,
+          "pitch": 256,
+          "size": 4096
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "pitch": 128,
+          "size": 1024
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "pitch": 64,
+          "size": 256
+        },
+        {
+          "width": 8,
+          "height": 8,
+          "pitch": 32,
+          "size": 64
+        },
+        {
+          "width": 4,
+          "height": 4,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 2,
+          "height": 2,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 1,
+          "height": 1,
+          "pitch": 16,
+          "size": 16
+        }
+      ],
+      "header_size": 118
+    }
+  ],
+  "atlas_pages": 1,
+  "positive_winding": true,
+  "clips": [
+    {
+      "name": "idle",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 1,
+      "seconds": 0.03333333333333333,
+      "first_bounds": [
+        0.0,
+        -80.0,
+        134.86911010742188,
+        160.0
+      ]
+    },
+    {
+      "name": "hit",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 9,
+      "seconds": 0.3,
+      "first_bounds": [
+        -13.87332820892334,
+        -90.48211669921875,
+        160.57223510742188,
+        180.9642333984375
+      ]
+    }
+  ],
+  "kind": "decor",
+  "world_height": 160,
+  "geometry": {
+    "crop": [
+      16,
+      16,
+      821,
+      971
+    ],
+    "width": 805,
+    "height": 955,
+    "anchor": [
+      418.5,
+      971
+    ],
+    "states": 1,
+    "symbol": 3030429586,
+    "atlas_pages": 1,
+    "layered": false,
+    "state_bounds": [
+      [
+        16,
+        16,
+        821,
+        971
+      ]
+    ],
+    "symbol_bounds": {
+      "furniture": [
+        -402.5,
+        -955.0,
+        402.5,
+        0.0
+      ]
+    }
+  },
+  "source_rgba_sha256": "5322ac3d9d3c96e449aac00af3746890ed0fe276bb404453f2fbc361129c0f93",
+  "open_rgba_sha256": null,
+  "provenance": [
+    {
+      "clip": "idle",
+      "source_package": "wood_chair.zip",
+      "source_clip": "idle",
+      "source_facing": 5,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "hit",
+      "source_package": "wood_chair.zip",
+      "source_clip": "hit",
+      "source_facing": 5,
+      "mode": "single_sprite_affine_retarget"
+    }
+  ],
+  "single_sprite_retarget": true,
+  "state_visual": false,
+  "state_mode": "static",
+  "rig_source": null,
+  "limitations": []
+}

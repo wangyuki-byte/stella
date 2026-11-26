@@ -1,0 +1,241 @@
+{
+  "prefab": "stella_decor_grape_swing_arbor",
+  "bytes": 147084,
+  "build_version": 6,
+  "anim_version": 4,
+  "texture": {
+    "compression": 2,
+    "mips": [
+      {
+        "width": 1024,
+        "height": 1024,
+        "pitch": 4096,
+        "size": 1048576
+      },
+      {
+        "width": 512,
+        "height": 512,
+        "pitch": 2048,
+        "size": 262144
+      },
+      {
+        "width": 256,
+        "height": 256,
+        "pitch": 1024,
+        "size": 65536
+      },
+      {
+        "width": 128,
+        "height": 128,
+        "pitch": 512,
+        "size": 16384
+      },
+      {
+        "width": 64,
+        "height": 64,
+        "pitch": 256,
+        "size": 4096
+      },
+      {
+        "width": 32,
+        "height": 32,
+        "pitch": 128,
+        "size": 1024
+      },
+      {
+        "width": 16,
+        "height": 16,
+        "pitch": 64,
+        "size": 256
+      },
+      {
+        "width": 8,
+        "height": 8,
+        "pitch": 32,
+        "size": 64
+      },
+      {
+        "width": 4,
+        "height": 4,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 2,
+        "height": 2,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 1,
+        "height": 1,
+        "pitch": 16,
+        "size": 16
+      }
+    ],
+    "header_size": 118
+  },
+  "textures": [
+    {
+      "compression": 2,
+      "mips": [
+        {
+          "width": 1024,
+          "height": 1024,
+          "pitch": 4096,
+          "size": 1048576
+        },
+        {
+          "width": 512,
+          "height": 512,
+          "pitch": 2048,
+          "size": 262144
+        },
+        {
+          "width": 256,
+          "height": 256,
+          "pitch": 1024,
+          "size": 65536
+        },
+        {
+          "width": 128,
+          "height": 128,
+          "pitch": 512,
+          "size": 16384
+        },
+        {
+          "width": 64,
+          "height": 64,
+          "pitch": 256,
+          "size": 4096
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "pitch": 128,
+          "size": 1024
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "pitch": 64,
+          "size": 256
+        },
+        {
+          "width": 8,
+          "height": 8,
+          "pitch": 32,
+          "size": 64
+        },
+        {
+          "width": 4,
+          "height": 4,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 2,
+          "height": 2,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 1,
+          "height": 1,
+          "pitch": 16,
+          "size": 16
+        }
+      ],
+      "header_size": 118
+    }
+  ],
+  "atlas_pages": 1,
+  "positive_winding": true,
+  "clips": [
+    {
+      "name": "idle",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 1,
+      "seconds": 0.03333333333333333,
+      "first_bounds": [
+        0.0,
+        -310.0,
+        516.3739624023438,
+        620.0
+      ]
+    },
+    {
+      "name": "hit",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 1,
+      "seconds": 0.03333333333333333,
+      "first_bounds": [
+        0.0,
+        -310.0,
+        516.3739624023438,
+        620.0
+      ]
+    }
+  ],
+  "kind": "decor",
+  "world_height": 620,
+  "geometry": {
+    "crop": [
+      16,
+      16,
+      604,
+      722
+    ],
+    "width": 588,
+    "height": 706,
+    "anchor": [
+      310.0,
+      722
+    ],
+    "states": 1,
+    "symbol": 3030429586,
+    "atlas_pages": 1,
+    "layered": false,
+    "state_bounds": [
+      [
+        16,
+        16,
+        604,
+        722
+      ]
+    ],
+    "symbol_bounds": {
+      "furniture": [
+        -294.0,
+        -706.0,
+        294.0,
+        0.0
+      ]
+    }
+  },
+  "source_rgba_sha256": "dfb5659f77be0d20d2e1b22b358b0f493055cd05cb016fd31cd9a2e5d812243c",
+  "open_rgba_sha256": null,
+  "provenance": [
+    {
+      "clip": "idle",
+      "source_package": "cave_ferns_potted.zip",
+      "source_clip": "f1",
+      "source_facing": 255,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "hit",
+      "source_package": "cave_ferns_potted.zip",
+      "source_clip": "f1",
+      "source_facing": 255,
+      "mode": "single_sprite_affine_retarget"
+    }
+  ],
+  "single_sprite_retarget": true,
+  "state_visual": false,
+  "state_mode": "static",
+  "rig_source": null,
+  "limitations": []
+}

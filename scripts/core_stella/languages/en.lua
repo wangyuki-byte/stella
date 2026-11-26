@@ -1,0 +1,565 @@
+STRINGS.MOD_STELLA = {
+    DRAG_INFO = 'RightClick to Drag',
+    ACTIONS = {
+        ACTION_COMMON_REPAIR = 'Repair',
+    }
+}
+
+
+STRINGS.NAMES.STELLA_SWORD = "Star Sword"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_SWORD = "Starlight flows, sword intent sings."
+STRINGS.RECIPE_DESC.STELLA_SWORD = "A blade forged from starlight, cuts through darkness."
+
+STRINGS.NAMES.STELLA_BACKPACK = "Perololo Backpack"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_BACKPACK = "Adorable Lord Perololo!"
+STRINGS.RECIPE_DESC.STELLA_BACKPACK = "It's Lord Perololo!!"
+
+STRINGS.NAMES.STELLA_CLOTH = "Star Feather Silk"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_CLOTH = "Star feathers weave dreams, silk flows like clouds."
+STRINGS.RECIPE_DESC.STELLA_CLOTH = "Star feather silk, light as a dream."
+
+STRINGS.NAMES.STELLA_PAPER = "Space Scroll"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_PAPER = "A magical scroll that can pack any item."
+STRINGS.RECIPE_DESC.STELLA_PAPER = "A magical scroll that can pack any item."
+
+STRINGS.NAMES.STELLA_PACKAGE = "Space Scroll"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_PACKAGE = "A magical scroll that can pack any item."
+STRINGS.RECIPE_DESC.STELLA_PACKAGE = "A magical scroll that can pack any item."
+
+STRINGS.NAMES.STELLA_TP_SCROLL = "Teleport Scroll"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_TP_SCROLL = "Teleport to wherever you want."
+STRINGS.RECIPE_DESC.STELLA_TP_SCROLL = "Teleport Scroll"
+
+STRINGS.NAMES.STELLA_COINS = "Coin"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_COINS = "Shiny coins."
+STRINGS.RECIPE_DESC.STELLA_COINS = "Shiny coins."
+
+STRINGS.NAMES.STELLA_CARD = "Card"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_CARD = "Draw a card!"
+STRINGS.RECIPE_DESC.STELLA_CARD = "A tool for drawing cards."
+
+STRINGS.NAMES.STELLA_STAFF = "Starlight Staff"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_STAFF = "Starlight gathers, magic abounds."
+STRINGS.RECIPE_DESC.STELLA_STAFF = "Starlight gathers, magic flows."
+
+STRINGS.NAMES.STELLA_BOX = "Star Treasure Box"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_BOX = "Stars sealed, countless treasures."
+STRINGS.RECIPE_DESC.STELLA_BOX = "A box of stars, treasures within."
+
+STRINGS.NAMES.STELLA_HAMMER = "Star Hammer"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_HAMMER = "A multifunctional hammer infused with starlight."
+STRINGS.RECIPE_DESC.STELLA_HAMMER = "A handy tool."
+
+STRINGS.NAMES.STELLA_AMULET = "Star Amulet"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_AMULET = "Protection from the stars."
+STRINGS.RECIPE_DESC.STELLA_AMULET = "Protection of the stars."
+
+STRINGS.NAMES.STELLA_MARKET = "Jin"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_MARKET = "Merchant"
+
+STRINGS.RECIPE_DESC.STELLA_FLOWER_HOUSE = "A magical shop full of delicious food."
+STRINGS.NAMES.STELLA_ROSE = "Night Rose Bush"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_ROSE = "A beautiful night rose bush, exuding a charming fragrance."
+
+STRINGS.RECIPE_DESC.STELLA_ROSE = "Plant a night rose to decorate the night."
+STRINGS.NAMES.STELLA_ROSE_FLOWER = "Night Rose"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_ROSE_FLOWER = "A beautiful night rose, exuding a charming fragrance."
+
+STRINGS.RECIPE_DESC.STELLA_ROSE_FLOWER = "Plant a night rose to decorate the night."
+STRINGS.NAMES.DUG_STELLA_ROSE = "Night Rose Sprout"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.DUG_STELLA_ROSE = "A sprout for transplanting night rose bushes."
+
+STRINGS.RECIPE_DESC.DUG_STELLA_ROSE = "Plant a night rose to decorate the night."
+STRINGS.NAMES.STELLA_ROSE_CAKE = "Night Rose Cake"
+STRINGS.RECIPE_DESC.STELLA_ROSE_CAKE = "A cake baked with night rose petals, sweet and dreamy."
+
+STRINGS.NAMES.STELLA_ROSE_JUICE = "Night Rose Juice"
+STRINGS.RECIPE_DESC.STELLA_ROSE_JUICE = "Freshly squeezed night rose juice, cool and sweet."
+STRINGS.NAMES.STELLA_ROSE_TEA = "Night Rose Tea"
+STRINGS.RECIPE_DESC.STELLA_ROSE_TEA = "Night rose flower tea, fragrant and relaxing."
+
+STRINGS.NAMES.STELLA_KEY = "Starlight Key"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_KEY = "Opens the gate to the stars."
+STRINGS.RECIPE_DESC.STELLA_KEY = "Starlight key, opens the treasure box."
+
+STRINGS.NAMES.STELLA_TURRET = "Grenade Cart"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_TURRET = "A powerful turret that automatically attacks enemies."
+STRINGS.RECIPE_DESC.STELLA_TURRET = "A gift from a friend."
+
+STRINGS.NAMES.STELLA_HOURGLASS = "Hourglass"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_HOURGLASS = "A magical hourglass that can summon Tiger Shark."
+STRINGS.RECIPE_DESC.STELLA_HOURGLASS = "Summon Tiger Shark!"
+
+STRINGS.NAMES.STELLA_PLAYERHOUSE_CITY = "Cabin"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_PLAYERHOUSE_CITY = "A small house!"
+STRINGS.RECIPE_DESC.STELLA_PLAYERHOUSE_CITY = "A small house!"
+
+STRINGS.NAMES.STELLA_SWORD5 = "Bloodthirsty Starshadow"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_SWORD5 = "The sword drinks starlight, a song of blood."
+STRINGS.RECIPE_DESC.STELLA_SWORD5 = "A bloodthirsty magic sword, guided by starlight."
+
+STRINGS.NAMES.STELLA_SWORD2 = "Abyssal Starfall"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_SWORD2 = "Mist as wet as fog, sword aura like a waterfall."
+STRINGS.RECIPE_DESC.STELLA_SWORD2 = "Starfall flows, endless sword intent."
+
+STRINGS.NAMES.STELLA_SWORD3 = "Blazing Divine Blade"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_SWORD3 = "Flames sing, warmth like stars."
+STRINGS.RECIPE_DESC.STELLA_SWORD3 = "Blazing starlight, burning the night."
+
+STRINGS.NAMES.STELLA_SWORD4 = "Glittering Step"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_SWORD4 = "Starlight glides, sword shadow like wind."
+STRINGS.RECIPE_DESC.STELLA_SWORD4 = "Walk among stars, sword moves with shadow."
+
+STRINGS.NAMES.STELLA_GEZHIXING_SWORD = "Liuli Wave Sword"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_GEZHIXING_SWORD =
+"One blade breaks three thousand worlds, liuli light chills nineteen continents."
+STRINGS.RECIPE_DESC.STELLA_GEZHIXING_SWORD = "A new weapon jointly developed by two stars."
+
+STRINGS.NAMES.STELLA_GEZHIXING_BOW = "Tianlan Liuguang"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_GEZHIXING_BOW = "Arrow leaves the string, hits the mark!"
+STRINGS.RECIPE_DESC.STELLA_GEZHIXING_BOW = "A new weapon jointly developed by two stars."
+
+STRINGS.NAMES.STELLA_HAT = "Gugu Hat"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_HAT = "A hat filled with starlight magic."
+STRINGS.RECIPE_DESC.STELLA_HAT = "I'm the cutest!"
+
+STRINGS.NAMES.STELLA_BBN = "Treasure Pouch"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_BBN = "A portable treasure pouch."
+STRINGS.RECIPE_DESC.STELLA_BBN = "I'm the cutest!"
+
+STRINGS.NAMES.STELLA_BBN_CONTAINER = "Treasure Pouch"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_BBN_CONTAINER = "A portable treasure pouch."
+STRINGS.RECIPE_DESC.STELLA_BBN_CONTAINER = "I'm the cutest!"
+
+STRINGS.NAMES.STELLA_COOKPOT = "Rice Cooker"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_COOKPOT = "An automatic rice cooker."
+STRINGS.RECIPE_DESC.STELLA_COOKPOT = "Automatic rice cooker."
+
+STRINGS.NAMES.STELLA_ICEBOX = "Star Fridge"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_ICEBOX = "A super large fridge for storing lots of food."
+STRINGS.RECIPE_DESC.STELLA_ICEBOX = "Super large fridge."
+
+STRINGS.NAMES.STELLA_CHESTER = "Rabbit Chest"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_CHESTER = "A super large chest for storing lots of items."
+STRINGS.RECIPE_DESC.STELLA_CHESTER = "Super large chest."
+
+STRINGS.NAMES.STELLA_DUOROU = "Succulent Plant"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_DUOROU = "Succulent plant."
+STRINGS.RECIPE_DESC.STELLA_DUOROU = "A decorative item."
+
+STRINGS.NAMES.STELLA_BOOK = "Prophecy Star Tome"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_BOOK = "Starlight flows, foreseeing the future."
+STRINGS.RECIPE_DESC.STELLA_BOOK = "A prophecy book filled with starlight."
+
+STRINGS.NAMES.STELLA_WISTERIA = "Wisteria Rain"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_WISTERIA =
+"Wisteria hangs from clouds, flower rain like a dream, peaceful years."
+STRINGS.RECIPE_DESC.STELLA_WISTERIA = "Plant a wisteria tree, wait for a rain of flowers."
+
+STRINGS.NAMES.STELLA_PORTAL_ENTRANCE = "Portal Entrance"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.PORTAL_ENTRANCE = "Portal Entrance"
+
+STRINGS.NAMES.STELLA_PORTAL_EXIT = "Portal Exit"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.PORTAL_EXIT = "Portal Exit"
+
+STRINGS.ACTIONS.JUMPIN.PTRIBE_ENTER_HOME = "Enter"
+STRINGS.ACTIONS.JUMPIN.PTRIBE_LEAVE_HOME = "Leave"
+STRINGS.NAMES.STELLA_PLAYERHOUSE_CITY_EXIT_DOOR = "Exit"
+
+STRINGS.NAMES.STELLA_SHARKITTEN = "Tiger Shark Baby"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_SHARKITTEN = "Cute tiger shark baby."
+
+STRINGS.NAMES.STELLA_TIGERSHARK = "Tiger Shark"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_TIGERSHARK = "Majestic tiger shark!"
+
+STRINGS.NAMES.STELLA_GEM1 = "Star Gem"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_GEM1 = "A gem shining with mysterious light."
+
+
+STRINGS.NAMES.STELLA_GEM3 = "Starlight Crystal"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_GEM3 = "A rare starlight crystal."
+STRINGS.RECIPE_DESC.STELLA_GEM3 = "A rare starlight crystal."
+
+STRINGS.NAMES.STELLA_COFFEE_FRUIT = "Coffee Fruit"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_COFFEE_FRUIT = "Fresh coffee fruit, rich aroma."
+STRINGS.RECIPE_DESC.STELLA_COFFEE_FRUIT = "Delicious fruit for making coffee."
+
+STRINGS.NAMES.STELLA_COFFEE = "Coffee Bush"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_COFFEE = "A lush coffee bush, rich aroma."
+
+STRINGS.NAMES.STELLA_COFFEE_GROUND = "Coffee Seedling"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_COFFEE_GROUND = "Seedling for planting coffee bush."
+STRINGS.RECIPE_DESC.STELLA_COFFEE_GROUND = "Seedling for planting coffee bush."
+
+STRINGS.NAMES.FX_STELLA_ORANGE = "Orange"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.FX_STELLA_ORANGE = "Juicy orange."
+
+STRINGS.NAMES.FX_STELLA_ORANGE_SEEDS = "Orange Seed"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.FX_STELLA_ORANGE_SEEDS = "Can be planted to grow oranges."
+STRINGS.RECIPE_DESC.FX_STELLA_ORANGE_SEEDS = "Can be planted to grow oranges."
+
+STRINGS.NAMES.FX_STELLA_ORANGE_SEEDS_COOKED = "Roasted Orange Seed"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.FX_STELLA_ORANGE_SEEDS_COOKED = "Roasted orange seed, tastes better."
+
+STRINGS.NAMES.FARM_PLANT_FX_STELLA_ORANGE = "Orange Crop"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.FARM_PLANT_FX_STELLA_ORANGE = "Orange crop."
+
+STRINGS.NAMES.FX_STELLA_ORANGE_COOKED = "Cooked Orange"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.FX_STELLA_ORANGE_COOKED = "Roasted orange, sweeter taste."
+
+STRINGS.NAMES.FX_STELLA_ORANGE_OVERSIZED = "Giant Orange"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.FX_STELLA_ORANGE_OVERSIZED = "A giant orange, smells delicious."
+
+STRINGS.NAMES.FX_STELLA_ORANGE_OVERSIZED_WAXED = "Waxed Giant Orange"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.FX_STELLA_ORANGE_OVERSIZED_WAXED = "A waxed giant orange, smells delicious."
+
+STRINGS.NAMES.FX_STELLA_ORANGE_OVERSIZED_ROTTEN = "Rotten Giant Orange"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.FX_STELLA_ORANGE_OVERSIZED_ROTTEN = "A rotten giant orange, smells bad."
+
+STRINGS.NAMES.STELLA_FLOWER_1 = "Vase"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_FLOWER_1 = "A beautiful vase for decoration."
+STRINGS.RECIPE_DESC.STELLA_FLOWER_1 = "A beautiful vase for decoration."
+
+STRINGS.NAMES.STELLA_CAT_ITEM = "Floating Cat"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_CAT_ITEM = "A cute floating cat."
+STRINGS.RECIPE_DESC.STELLA_CAT_ITEM = "A cute floating cat."
+
+STRINGS.NAMES.STELLA_CAT_ENTITY = "Floating Cat (Teleport Point)"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_CAT_ENTITY = "A cute floating cat."
+STRINGS.RECIPE_DESC.STELLA_CAT_ENTITY = "Floating cat teleport point."
+
+STRINGS.NAMES.STELLA_LIGHT = "Star Lamp"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_LIGHT = "Warm starlight brightens the night."
+STRINGS.RECIPE_DESC.STELLA_LIGHT = "Warm starlight brightens the night."
+
+-- Turf
+STRINGS.NAMES.TURF_STELLA_PINK = "Sunset Candy"
+STRINGS.NAMES.TURF_STELLA_BLUE = "Bubble Lake"
+STRINGS.NAMES.TURF_STELLA_GREEN = "Lucky Leaf"
+STRINGS.NAMES.TURF_STELLA_ORANGE = "Dawn Mist"
+STRINGS.NAMES.TURF_STELLA_BLUE2 = "Starry Night"
+STRINGS.NAMES.TURF_STELLA_PURPLE = "Dream Violet"
+STRINGS.NAMES.TURF_STELLA_XINGKONG = "Cloud Cotton"
+STRINGS.NAMES.TURF_STELLA_XUNYICAO = "Stardust Sea"
+
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.TURF_STELLA_PINK = "Soft candy ground, feels like dancing on clouds."
+STRINGS.RECIPE_DESC.TURF_STELLA_PINK = "Sweet candy turf in sunset colors."
+
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.TURF_STELLA_BLUE = "Lake light sparkles, like stars winking on water."
+STRINGS.RECIPE_DESC.TURF_STELLA_BLUE = "Clear blue turf like bubble lake."
+
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.TURF_STELLA_GREEN = "Lucky leaf ground, full of vitality."
+STRINGS.RECIPE_DESC.TURF_STELLA_GREEN = "Fresh green leaf turf, full of hope."
+
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.TURF_STELLA_ORANGE = "Gentle dawn light on mist, warm feeling."
+STRINGS.RECIPE_DESC.TURF_STELLA_ORANGE = "Orange mist turf, warm and healing."
+
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.TURF_STELLA_BLUE2 = "Night falls, starry ground glimmers."
+STRINGS.RECIPE_DESC.TURF_STELLA_BLUE2 = "Starry night turf, quiet and dreamy."
+
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.TURF_STELLA_PURPLE = "Dream violet, like a magical garden in a fairy tale."
+STRINGS.RECIPE_DESC.TURF_STELLA_PURPLE = "Purple flower turf, dreamy and romantic."
+
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.TURF_STELLA_XINGKONG = "Soft clouds, dotted with stars, like sleeping in the sky."
+STRINGS.RECIPE_DESC.TURF_STELLA_XINGKONG = "Starry cloud turf, light and gentle."
+
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.TURF_STELLA_XUNYICAO = "Stardust sea, breeze brings a mysterious vibe."
+STRINGS.RECIPE_DESC.TURF_STELLA_XUNYICAO = "Stardust and sea turf, mysterious and beautiful."
+
+
+STRINGS.CHARACTERS.STELLA = require('speech/speech_stella') -- Stella's lines
+
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.SORA =
+{
+    GENERIC = "Stella!",
+    ATTACKER = "Stella!",
+    MURDERER = "That's murder!",
+    REVIVER = "Stella!",
+    GHOST = "Stella, what happened to you?",
+}
+
+STRINGS.CHARACTERS.STELLA.DESCRIBE_GENERIC = "What is this?"
+
+-- Packing action fail
+STRINGS.CHARACTERS.STELLA.ACTIONFAIL["ACTION_PACKING_WRAP"] = {
+    ["OWNERSHIP_DETERMINATION_FAILED"] = "What are you doing? Is this really yours?",
+    ["BUSY_GOAL"] = "Target is busy, can't pack it now~",
+    ["RESTRICTED_ITEMS"] = "This item is restricted and can't be packed~",
+}
+
+-- Food
+STRINGS.NAMES.STELLA_JUICE = "Juice"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_JUICE = "Refreshing and tasty, makes you feel light!"
+
+STRINGS.NAMES.STELLA_CHOCOLATE = "Sweet Chocolate"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_CHOCOLATE = "Sweet chocolate, lifts your mood."
+
+STRINGS.NAMES.STELLA_CUPCAKE = "Cupcake"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_CUPCAKE = "Cute cake, makes you feel stronger."
+
+STRINGS.NAMES.STELLA_NUGGETS = "Crispy Nuggets"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_NUGGETS = "Crispy and tasty, fills you with strength."
+
+STRINGS.NAMES.STELLA_CC_COFFEE = "Orange C Americano"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_CC_COFFEE =
+"The perfect blend of orange and coffee, refreshing and delicious."
+
+STRINGS.NAMES.STELLA_ORANGE_CAKE = "Orange Cake"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_ORANGE_CAKE = "One bite, full of happiness!"
+
+-- Ingredients
+STRINGS.NAMES.STELLA_WHEAT = "Wheat"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_WHEAT = "Can be used to make bread."
+STRINGS.RECIPE_DESC.STELLA_WHEAT = "Can be used to make bread."
+
+STRINGS.NAMES.STELLA_RICE = "Rice"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_RICE = "Can be used to make rice."
+STRINGS.RECIPE_DESC.STELLA_RICE = "Can be used to make rice."
+
+STRINGS.NAMES.STELLA_MIQ = "Rice Malt"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_MIQ = "Can be used to make wine."
+STRINGS.RECIPE_DESC.STELLA_MIQ = "Can be used to make wine."
+
+-- Magic
+STRINGS.NAMES.STELLA_FULLMOON = "Silver Soul Sky"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_FULLMOON = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_FULLMOON = "Change moon phase to full moon."
+
+STRINGS.NAMES.STELLA_NEWMOON = "Dark Moon Abyss"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_NEWMOON = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_NEWMOON = "Change moon phase to new moon."
+
+STRINGS.NAMES.STELLA_FERTILIZER = "Green Rhythm"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_FERTILIZER = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_FERTILIZER = "Make your crops bountiful!"
+
+STRINGS.NAMES.STELLA_RECOVERY = "Endless Vitality"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_RECOVERY = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_RECOVERY = "Continuously restore health."
+
+STRINGS.NAMES.STELLA_RAIN = "Sky Rotation"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_RAIN = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_RAIN = "Switch between rain and sunshine."
+
+STRINGS.NAMES.STELLA_TEMPERATURE = "Xuanming Breathing"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_TEMPERATURE = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_TEMPERATURE = "Restore your temperature and moisture."
+
+STRINGS.STELLA_GLACIER = "Glacier Magic"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_GLACIER = "Control the power of winter."
+STRINGS.RECIPE_DESC.STELLA_GLACIER = "Summon a glacier."
+
+STRINGS.NAMES.STELLA_GRASS = "Green Tide Growth"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_GRASS = "Make the land sprout fresh grass."
+STRINGS.RECIPE_DESC.STELLA_GRASS = "Summon a field of grass."
+
+STRINGS.NAMES.STELLA_TWIGS = "Emerald Branches"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_TWIGS = "Make the land sprout twigs."
+STRINGS.RECIPE_DESC.STELLA_TWIGS = "Summon a field of twigs."
+
+STRINGS.NAMES.STELLA_BERRYBUSH = "Scarlet Berry Forest"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_BERRYBUSH = "Make the land bear berries."
+STRINGS.RECIPE_DESC.STELLA_BERRYBUSH = "Summon a field of berry bushes."
+
+STRINGS.NAMES.STELLA_ROCKICE = "Lava Pact"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_ROCKICE = "Summon a friendly Dragonfly to help you."
+STRINGS.RECIPE_DESC.STELLA_ROCKICE = "Summon a friendly Dragonfly."
+STRINGS.UI.CRAFTING.RECIPEACTION.STELLA_ROCKICE = "Summon"
+
+STRINGS.NAMES.STELLA_FLOWERMAGIC = "Flower Field Magic"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_FLOWERMAGIC = "Make the land bloom with flowers."
+STRINGS.RECIPE_DESC.STELLA_FLOWERMAGIC = "Summon a field of flowers."
+
+STRINGS.NAMES.STELLA_PITMAGIC = "Earth Pit Shaping"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_PITMAGIC = "Create a patch of soil pits."
+STRINGS.RECIPE_DESC.STELLA_PITMAGIC = "Summon a field of plantable soil pits."
+
+STRINGS.NAMES.STELLA_BUILDMAGIC = "Hundred Flavors Array"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_BUILDMAGIC = "Automatic kitchen!"
+STRINGS.RECIPE_DESC.STELLA_BUILDMAGIC = "Build multiple structures at once."
+
+STRINGS.NAMES.STELLA_SUMMONMAGIC = "Pigman Alliance"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_SUMMONMAGIC = "Summon powerful pigman allies to help you."
+STRINGS.RECIPE_DESC.STELLA_SUMMONMAGIC = "Summon pigmen to fight."
+
+STRINGS.NAMES.STELLA_SPRING = "Spring Blossoms"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_SPRING = "Switch season to spring."
+STRINGS.RECIPE_DESC.STELLA_SPRING = "Switch season to spring."
+
+STRINGS.NAMES.STELLA_SUMMER = "Summer Heat"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_SUMMER = "Switch season to summer."
+STRINGS.RECIPE_DESC.STELLA_SUMMER = "Switch season to summer."
+
+STRINGS.NAMES.STELLA_AUTUMN = "Endless Autumn"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_AUTUMN = "Switch season to autumn."
+STRINGS.RECIPE_DESC.STELLA_AUTUMN = "Switch season to autumn."
+
+STRINGS.NAMES.STELLA_WINTER = "Chilling Winter"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_WINTER = "Switch season to winter."
+STRINGS.RECIPE_DESC.STELLA_WINTER = "Switch season to winter."
+STRINGS.UI.CRAFTING.RECIPEACTION.STELLA_WINTER = "Release"
+
+STRINGS.NAMES.STELLA_CONVERTMAGIC = "Everchanging"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_CONVERTMAGIC = "Transform nearby items."
+STRINGS.RECIPE_DESC.STELLA_CONVERTMAGIC = "Transform nearby items."
+
+STRINGS.NAMES.STELLA_TENTACLES = "Everchanging"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_TENTACLES = "Transform nearby items."
+STRINGS.RECIPE_DESC.STELLA_TENTACLES = "Transform nearby items."
+
+STRINGS.NAMES.STELLA_PIGIFY = "Everchanging"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_PIGIFY = "Transform nearby items."
+STRINGS.RECIPE_DESC.STELLA_PIGIFY = "Transform nearby items."
+
+STRINGS.NAMES.STELLA_NONGSUO = "Condensed Star Source"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_NONGSUO = "Store star source for later use."
+STRINGS.RECIPE_DESC.STELLA_NONGSUO = "Store star source for later use."
+
+STRINGS.NAMES.STELLA_KUORONG = "Star Source Crystal"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_KUORONG = "Increase your max star source!"
+STRINGS.RECIPE_DESC.STELLA_KUORONG = "Eat it to increase your max star source!"
+
+STRINGS.NAMES.STELLA_CRATER_POOL = "Hot Spring"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_CRATER_POOL = "A relaxing hot spring."
+STRINGS.RECIPE_DESC.STELLA_CRATER_POOL = "A relaxing hot spring."
+
+-- Potions
+STRINGS.NAMES.STELLA_POTION_SPEED = "Speed Potion"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_POTION_SPEED = "Run faster."
+STRINGS.RECIPE_DESC.STELLA_POTION_SPEED = "Run faster."
+
+STRINGS.NAMES.STELLA_POTION_POWER = "Power Potion"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_POTION_POWER = "Strengthen your body, resist damage."
+STRINGS.RECIPE_DESC.STELLA_POTION_POWER = "Strengthen your body, resist damage."
+
+STRINGS.NAMES.STELLA_POTION_FLOAT = "Floating Potion"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_POTION_FLOAT = "Walk on water and void."
+STRINGS.RECIPE_DESC.STELLA_POTION_FLOAT = "Walk on water and void."
+
+STRINGS.NAMES.STELLA_POTION_INVISIBLE = "Invisibility Potion"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_POTION_INVISIBLE = "Makes you ignored by most creatures."
+STRINGS.RECIPE_DESC.STELLA_POTION_INVISIBLE = "Makes you ignored by most creatures."
+
+STRINGS.NAMES.STELLA_POTION_TWIST = "Twist Potion"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_POTION_TWIST = "A potion that distorts reality."
+STRINGS.RECIPE_DESC.STELLA_POTION_TWIST = "Twist Potion."
+
+STRINGS.NAMES.STELLA_POTION_HEALTH = "Health Potion"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_POTION_HEALTH = "Restores some health."
+STRINGS.RECIPE_DESC.STELLA_POTION_HEALTH = "Restores some health."
+
+STRINGS.NAMES.STELLA_POTION_HUNGER = "Hunger Potion"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_POTION_HUNGER = "Never go hungry again."
+STRINGS.RECIPE_DESC.STELLA_POTION_HUNGER = "Never go hungry again."
+
+STRINGS.NAMES.STELLA_POTION_POISON = "Poison Potion"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_POTION_POISON = "Drinking this will kill you."
+STRINGS.RECIPE_DESC.STELLA_POTION_POISON = "Drinking this will kill you."
+
+STRINGS.NAMES.STELLA_POTION_COPY = "Copy Potion"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_POTION_COPY = "Copy everything you see!"
+STRINGS.RECIPE_DESC.STELLA_POTION_COPY = "Copy everything you see!"
+
+STRINGS.NAMES.STELLA_POTION_ETERNAL_LIFE = "Eternal Life Potion"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_POTION_ETERNAL_LIFE = "Increase your max health!"
+STRINGS.RECIPE_DESC.STELLA_POTION_ETERNAL_LIFE = "Increase your max health!"
+
+STRINGS.NAMES.STELLA_POTION_STARLIGHT = "Starlight Potion"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_POTION_STARLIGHT = "Blessing of the stars."
+STRINGS.RECIPE_DESC.STELLA_POTION_STARLIGHT = "Blessing of the stars."
+
+STRINGS.NAMES.STELLA_POTION_THUNDER = "Thunder Potion"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STELLA_POTION_THUNDER = "Summon lightning to strike your enemies."
+STRINGS.RECIPE_DESC.STELLA_POTION_THUNDER = "Summon lightning to strike your enemies."
+
+STRINGS.NAMES.STAFFLIGHT = "Stellar Core Light"
+STRINGS.RECIPE_DESC.STAFFLIGHT = "Power of the stars!"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STAFFLIGHT = "Careful not to burn down your house."
+
+STRINGS.NAMES.STAFFCOLDLIGHT = "Aurora Curtain"
+STRINGS.RECIPE_DESC.STAFFCOLDLIGHT = "Power of the stars!"
+STRINGS.CHARACTERS.GENERIC.DESCRIBE.STAFFCOLDLIGHT = "Looks really cold."
+
+-- UI
+STRINGS.UI.CRAFTING_FILTERS.STELLA = "Stella"
+STRINGS.NAMES.STELLA_CORELIA = "Star Source"
+STRINGS.UI.CRAFTING.STELLA_BUILD = "Learn one of these items to unlock"
+STRINGS.UI.CRAFTING.STELLA_SPRING = "Defeat Moose/Goose to unlock"
+STRINGS.UI.CRAFTING.STELLA_SUMMER = "Defeat Antlion to unlock"
+STRINGS.UI.CRAFTING.STELLA_AUTUMN = "Defeat Bearger to unlock"
+STRINGS.UI.CRAFTING.STELLA_WINTER = "Defeat Deerclops to unlock"
+STRINGS.UI.CRAFTING.STELLA_ROCKICE = "Defeat Dragonfly to unlock"
+
+-- Materials
+STRINGS.RECIPE_DESC.STELLA_OPALPRECIOUSGEM = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_MOONROCKNUGGET = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_REDGEM = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_BLUEGEM = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_YELLOWGEM = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_ORANGEGEM = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_GREENGEM = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_BOTTLE = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_NIGHTMAREFUEL = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_ANCIENTALTAR = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_GEARS = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_THULECITE = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_MARBLE = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_FIREFLIES = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_BUTTER = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_WOBSTER_SHELLER = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_MONKEYTAIL = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_CACTUS = "Cute Stella can do anything!"
+
+-- Creatures and special materials
+STRINGS.RECIPE_DESC.STELLA_LIVINGLOG = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_MANDRAKE = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_MOONGLASS = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_LUNARPLANT_HUSK = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_PUREBRILLIANCE = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_VOIDCLOTH = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_DREADSTONE = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_HORRORFUEL = "Cute Stella can do anything!"
+
+-- Special equipment
+STRINGS.RECIPE_DESC.STELLA_ALTERGUARDIANHATSHARD = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_ALTERGUARDIANHAT = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_ARMORSKELETON = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_SHADOWHEART = "Cute Stella can do anything!"
+STRINGS.RECIPE_DESC.STELLA_LUNAR_SEED = "Cute Stella can do anything!"
+
+-- Teleport UI
+STRINGS.NANA_TELEPORT_DESTINATIONS = "Cat Teleport"
+STRINGS.NANA_TELEPORT_CLOSE = "Close"
+STRINGS.NANA_TELEPORT_UNKNOWN_DESTINATION = "Unknown Destination"
+STRINGS.NANA_TELEPORT_HUNGER = "Hunger"
+STRINGS.NANA_TELEPORT_SANITY = "Sanity"
+STRINGS.NANA_TELEPORT_CURRENT_POSITION = "Current Position"
+STRINGS.NANA_TELEPORT_WHO_TOUCHED_ME = "Don't elbow me"
+STRINGS.NANA_TELEPORT_NOT_YOUR_TURN_YET = "Wait, it's not your turn yet."
+STRINGS.NANA_TELEPORT_NOT_MY_TURN_YET = "Don't rush, it's not my turn yet."
+STRINGS.NANA_TELEPORT_NOT_SAFE_NEARBY = "It's not safe nearby, can't teleport."
+STRINGS.NANA_TELEPORT_UNKNOWN = "Unknown"
+STRINGS.NANA_TELEPORT_TELEPORTING_TO = "Teleporting to: %s (%d/%d)\n[-]Hunger: %.0f\n[-]Sanity: %.0f"
+STRINGS.NANA_TELEPORT_DESTINATION_UNAVAILABLE = "Destination unavailable"
+STRINGS.NANA_TELEPORT_UNABLE_TO_TELEPORT_BODY = "Unable to teleport [body]?"
+STRINGS.NANA_TELEPORT_DESTINATION_INVALID = "Invalid destination or too far away."
+STRINGS.NANA_TELEPORT_THE_DESTINATION_IS_CONTROLLED_BY_OWNERSHIP = "Destination is ownership-controlled, can't teleport."
+STRINGS.NANA_TELEPORT_UNABLE_TO_TRANSMIT = "Unable to teleport."
+STRINGS.NANA_TELEPORT_DESTINATION_UNAVAILABLE = "Destination unavailable."
+
+--Stella Wiki (scripts/widget/stella_wiki.lua)
+--Item names and descriptions are NOT here, they live in scripts/core_stella/data/wiki.lua
+STRINGS.STELLA_WIKI = {
+    TITLE = "Stella Wiki",
+    -- The two board tabs at the top. Category names (equipment/items/...) are not
+    -- here, they are configured in data/wiki.lua
+    BOARD_WIKI = "Wiki",
+    BOARD_ABILITY = "Abilities",
+    ABILITY_EMPTY = "Coming soon.",
+    -- Tooltip on the book button on screen
+    BUTTON_HINT = "Hold left mouse to move, click to open the Stella Wiki",
+    EMPTY = "Nothing catalogued in this category yet.",
+    NO_DESC = "No description yet.",
+    OTHER = "Other",
+}
+

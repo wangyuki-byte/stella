@@ -1,0 +1,6 @@
+<Atlas>
+  <Texture filename="stella_decor_bamboo_moon_planter.tex" />
+  <Elements>
+    <Element name="stella_decor_bamboo_moon_planter.tex" u1="0.00781250" u2="0.99218750" v1="0.00781250" v2="0.99218750" />
+  </Elements>
+</Atlas>

@@ -1,0 +1,179 @@
+// 星璃 暗影 —— 像素侧
+// 这是一整套 anim 着色器, 接口必须跟原版 shaders/anim.ksh 对齐 (sampler/矩阵/裁切面/PARAMS 一个都不能少),
+// 少一个人在世界里不是全黑就是穿帮。要改只改 main() 里的效果。
+//
+// 竖直方向一律用 PS_POS.y (世界高度) 而不是 uv.y —— anim 的每个身体部件是独立的 uv 矩形,
+// 用 uv.y 的话头、身子、手会各流各的; 用世界高度才是整条从脚扫到头的连贯效果。
+// 加法那几层的颜色都压得很暗, 所以给得足也不会把贴图洗白。
+#if defined(GL_ES)
+precision mediump float;
+#endif
+
+uniform mat4 MatrixW;
+
+#if defined(TRIPLE_ATLAS)
+uniform sampler2D SAMPLER[6];
+#else
+uniform sampler2D SAMPLER[5];
+#endif
+
+varying vec3 PS_TEXCOORD;
+varying vec3 PS_POS;
+
+uniform vec4 TIMEPARAMS;
+uniform mat4 COLOUR_XFORM;
+uniform vec3 PARAMS;
+uniform vec3 FLOAT_PARAMS;
+uniform vec4 OCEAN_BLEND_PARAMS;
+uniform vec4 LIGHTMAP_WORLD_EXTENTS;
+uniform vec4 OCEAN_WORLD_EXTENTS;
+
+#define ALPHA_TEST PARAMS.x
+#define LIGHT_OVERRIDE PARAMS.y
+#define BLOOM_TOGGLE PARAMS.z
+#define LIGHTMAP_TEXTURE SAMPLER[3]
+#define OCEAN_SAMPLER SAMPLER[4]
+
+#define TIME TIMEPARAMS.x
+
+// 压在贴图上的暗紫: 三个分量就是原色各自剩下几成
+#define UMBRA_SHADE vec3(0.38, 0.26, 0.55)
+
+// 轮廓三色: 脚下余烬暗红, 头顶虚空暗紫, 裂纹是介于两者之间的暗紫红
+#define UMBRA_EMBER vec3(0.85, 0.13, 0.30)
+#define UMBRA_VOID vec3(0.48, 0.12, 0.98)
+#define UMBRA_VEIN vec3(0.58, 0.10, 0.72)
+
+// 呼吸, 约 3.2 秒一轮
+#define UMBRA_BREATH (0.60 + 0.25 * sin(TIME * 1.96))
+
+float UmbraNoise(vec2 seed)
+{
+    return fract(sin(dot(seed, vec2(12.9898, 78.233))) * 43758.5453);
+}
+
+vec4 SampleSprite(vec2 uv)
+{
+#if defined(TRIPLE_ATLAS)
+    if (PS_TEXCOORD.z < 0.5)
+    {
+        return texture2D(SAMPLER[0], uv);
+    }
+    if (PS_TEXCOORD.z < 1.5)
+    {
+        return texture2D(SAMPLER[1], uv);
+    }
+    return texture2D(SAMPLER[5], uv);
+#else
+    if (PS_TEXCOORD.z < 0.5)
+    {
+        return texture2D(SAMPLER[0], uv);
+    }
+    return texture2D(SAMPLER[1], uv);
+#endif
+}
+
+vec3 CalculateLightingContribution()
+{
+    vec2 uv = (PS_POS.xz - LIGHTMAP_WORLD_EXTENTS.xy) * LIGHTMAP_WORLD_EXTENTS.zw;
+    return texture2D(LIGHTMAP_TEXTURE, uv).rgb;
+}
+
+// 自己实、四周空的地方就是轮廓内侧那一圈。radius 给大就是外面那层虚晕
+float UmbraEdge(vec2 uv, float radius, float self_alpha)
+{
+    float around = min(
+        min(SampleSprite(uv + vec2(radius, 0.0)).a, SampleSprite(uv - vec2(radius, 0.0)).a),
+        min(SampleSprite(uv + vec2(0.0, radius)).a, SampleSprite(uv - vec2(0.0, radius)).a));
+    return clamp(self_alpha - around, 0.0, 1.0);
+}
+
+// 往上爬的暗影带, 锚在世界高度上
+float UmbraWisps(float h, float x)
+{
+    float up = h * 2.6 - TIME * 0.75 + sin(x * 3.1 + TIME * 0.80) * 0.22;
+    float across = x * 1.9 + TIME * 0.34 + sin(h * 2.7 - TIME * 0.60) * 0.28;
+    return smoothstep(0.60, 1.0, sin(up * 6.28318) * 0.5 + 0.5) * 0.75
+        + smoothstep(0.68, 1.0, sin(across * 6.28318) * 0.5 + 0.5) * 0.45;
+}
+
+// 两层错开的噪声拉出来的细纹, 看着像身上爬满暗影裂纹
+float UmbraVeins(vec2 pos)
+{
+    float a = UmbraNoise(pos * 13.0 + vec2(TIME * 0.10, -TIME * 0.24));
+    float b = UmbraNoise(pos * 21.0 + vec2(-TIME * 0.17, TIME * 0.13));
+    return 1.0 - smoothstep(0.0, 0.11, abs(a - b));
+}
+
+void main()
+{
+    if (FLOAT_PARAMS.y > 0.0 && PS_POS.y < FLOAT_PARAMS.x)
+    {
+        discard;
+    }
+    if (FLOAT_PARAMS.y < 0.0 && PS_POS.y > FLOAT_PARAMS.x)
+    {
+        discard;
+    }
+
+    vec2 uv = PS_TEXCOORD.xy;
+    vec4 base = SampleSprite(uv);
+
+    float h = PS_POS.y;
+    float breath = UMBRA_BREATH;
+
+    // 贴边那条窄线 + 外面那层宽虚晕, 两条一起才立体
+    float edge = UmbraEdge(uv, 0.0022, base.a);
+    float halo = UmbraEdge(uv, 0.0062, base.a);
+
+    // 暗影是"减"出来的: 先按暗紫把贴图压下去, 再让暗影带和烟把走过的地儿再压一层
+    vec3 colour = base.rgb * mix(vec3(1.0), UMBRA_SHADE, clamp(0.70 + 0.15 * breath, 0.0, 1.0));
+    colour *= 1.0 - 0.38 * UmbraWisps(h, uv.x) * breath;
+    colour *= 1.0 - 0.22 * UmbraNoise(PS_POS.xz * 3.6 + TIME * 0.05) * breath;
+
+    // 暗影裂纹
+    colour += UMBRA_VEIN * UmbraVeins(PS_POS.xz + h * 0.7) * base.a * 0.55 * breath;
+
+    // 一股余烬从脚下窜到头顶, 约 3 秒一轮; 快到顶时自己淡掉, 免得循环时啪一下跳回脚下
+    float cycle = fract(TIME * 0.34);
+    float surge = smoothstep(0.14, 0.0, abs(h - cycle * 2.4)) * (1.0 - cycle);
+    colour += UMBRA_EMBER * surge * base.a * 0.60 * breath;
+
+    // 轮廓: 暗红与暗紫随时间互相推; 下实上虚
+    vec3 rim_colour = mix(UMBRA_EMBER, UMBRA_VOID, clamp(h * 0.5 + sin(TIME * 0.7) * 0.15, 0.0, 1.0));
+    colour += rim_colour * edge * 0.85 * breath;
+    colour += UMBRA_VOID * halo * 0.30 * breath;
+
+    // 往上飘的暗紫飞灰, 按世界坐标撒
+    float mote = step(0.986, UmbraNoise(floor(PS_POS.xz * 11.0) + floor(TIME * 6.0))) * base.a;
+    colour += vec3(0.62, 0.28, 1.00) * mote * 0.70 * breath;
+
+    // 轮廓那圈按噪声抠洞, 抠掉的地方留一点余烬, 看着像边缘在往暗里烧掉
+    float dissolve = step(0.62, UmbraNoise(floor(PS_POS.xz * 26.0) + floor(TIME * 4.0)));
+    colour += UMBRA_EMBER * edge * dissolve * 0.70 * breath;
+    float alpha = base.a * (1.0 - 0.80 * edge * dissolve);
+
+    vec4 output_colour = vec4(colour, alpha) * COLOUR_XFORM;
+    output_colour.rgb = min(output_colour.rgb, vec3(output_colour.a));
+
+    if (output_colour.a < ALPHA_TEST)
+    {
+        discard;
+    }
+
+    // bloom 那一趟只交亮度遮罩: 只让轮廓、飞灰和窜上来的那股发光, 免得整张脸泛成一团
+    if (BLOOM_TOGGLE == 1.0)
+    {
+        float mask = clamp((edge * 0.55 + halo * 0.35 + mote * 0.70 + surge * 0.45) * breath, 0.0, 1.0);
+        gl_FragColor = vec4(mask, mask, mask, output_colour.a);
+        return;
+    }
+
+    vec2 world_uv = (PS_POS.xz - OCEAN_WORLD_EXTENTS.xy) * OCEAN_WORLD_EXTENTS.zw;
+    vec3 world_tint = texture2D(OCEAN_SAMPLER, world_uv).rgb;
+    output_colour.rgb = mix(output_colour.rgb, output_colour.rgb * world_tint, OCEAN_BLEND_PARAMS.x);
+
+    vec3 light = CalculateLightingContribution();
+    output_colour.rgb *= max(light, vec3(LIGHT_OVERRIDE));
+    gl_FragColor = output_colour;
+}

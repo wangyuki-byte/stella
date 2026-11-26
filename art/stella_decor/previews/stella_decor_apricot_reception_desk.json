@@ -1,0 +1,253 @@
+{
+  "prefab": "stella_decor_apricot_reception_desk",
+  "bytes": 237107,
+  "build_version": 6,
+  "anim_version": 4,
+  "texture": {
+    "compression": 2,
+    "mips": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "pitch": 8192,
+        "size": 2097152
+      },
+      {
+        "width": 1024,
+        "height": 512,
+        "pitch": 4096,
+        "size": 524288
+      },
+      {
+        "width": 512,
+        "height": 256,
+        "pitch": 2048,
+        "size": 131072
+      },
+      {
+        "width": 256,
+        "height": 128,
+        "pitch": 1024,
+        "size": 32768
+      },
+      {
+        "width": 128,
+        "height": 64,
+        "pitch": 512,
+        "size": 8192
+      },
+      {
+        "width": 64,
+        "height": 32,
+        "pitch": 256,
+        "size": 2048
+      },
+      {
+        "width": 32,
+        "height": 16,
+        "pitch": 128,
+        "size": 512
+      },
+      {
+        "width": 16,
+        "height": 8,
+        "pitch": 64,
+        "size": 128
+      },
+      {
+        "width": 8,
+        "height": 4,
+        "pitch": 32,
+        "size": 32
+      },
+      {
+        "width": 4,
+        "height": 2,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 2,
+        "height": 1,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 1,
+        "height": 1,
+        "pitch": 16,
+        "size": 16
+      }
+    ],
+    "header_size": 128
+  },
+  "textures": [
+    {
+      "compression": 2,
+      "mips": [
+        {
+          "width": 2048,
+          "height": 1024,
+          "pitch": 8192,
+          "size": 2097152
+        },
+        {
+          "width": 1024,
+          "height": 512,
+          "pitch": 4096,
+          "size": 524288
+        },
+        {
+          "width": 512,
+          "height": 256,
+          "pitch": 2048,
+          "size": 131072
+        },
+        {
+          "width": 256,
+          "height": 128,
+          "pitch": 1024,
+          "size": 32768
+        },
+        {
+          "width": 128,
+          "height": 64,
+          "pitch": 512,
+          "size": 8192
+        },
+        {
+          "width": 64,
+          "height": 32,
+          "pitch": 256,
+          "size": 2048
+        },
+        {
+          "width": 32,
+          "height": 16,
+          "pitch": 128,
+          "size": 512
+        },
+        {
+          "width": 16,
+          "height": 8,
+          "pitch": 64,
+          "size": 128
+        },
+        {
+          "width": 8,
+          "height": 4,
+          "pitch": 32,
+          "size": 32
+        },
+        {
+          "width": 4,
+          "height": 2,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 2,
+          "height": 1,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 1,
+          "height": 1,
+          "pitch": 16,
+          "size": 16
+        }
+      ],
+      "header_size": 128
+    }
+  ],
+  "atlas_pages": 1,
+  "positive_winding": true,
+  "clips": [
+    {
+      "name": "idle",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 1,
+      "seconds": 0.03333333333333333,
+      "first_bounds": [
+        0.0,
+        -180.0,
+        686.9949340820312,
+        360.0
+      ]
+    },
+    {
+      "name": "hit",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 9,
+      "seconds": 0.3,
+      "first_bounds": [
+        22.496253967285156,
+        -180.00015258789062,
+        731.9832763671875,
+        360.00030517578125
+      ]
+    }
+  ],
+  "kind": "decor",
+  "world_height": 360,
+  "geometry": {
+    "crop": [
+      16,
+      16,
+      1140,
+      605
+    ],
+    "width": 1124,
+    "height": 589,
+    "anchor": [
+      578.0,
+      605
+    ],
+    "states": 1,
+    "symbol": 3030429586,
+    "atlas_pages": 1,
+    "layered": false,
+    "state_bounds": [
+      [
+        16,
+        16,
+        1140,
+        605
+      ]
+    ],
+    "symbol_bounds": {
+      "furniture": [
+        -562.0,
+        -589.0,
+        562.0,
+        0.0
+      ]
+    }
+  },
+  "source_rgba_sha256": "294587b3aeee3291c6e355161605981cafdcb40f3abe5faff59809fe6fd657a8",
+  "open_rgba_sha256": null,
+  "provenance": [
+    {
+      "clip": "idle",
+      "source_package": "wood_table.zip",
+      "source_clip": "idle",
+      "source_facing": 2,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "hit",
+      "source_package": "wood_table.zip",
+      "source_clip": "hit",
+      "source_facing": 2,
+      "mode": "single_sprite_affine_retarget"
+    }
+  ],
+  "single_sprite_retarget": true,
+  "state_visual": false,
+  "state_mode": "static",
+  "rig_source": null,
+  "limitations": []
+}

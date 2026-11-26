@@ -1,0 +1,253 @@
+{
+  "prefab": "stella_decor_cloud_wedding_bed",
+  "bytes": 618757,
+  "build_version": 6,
+  "anim_version": 4,
+  "texture": {
+    "compression": 2,
+    "mips": [
+      {
+        "width": 2048,
+        "height": 1024,
+        "pitch": 8192,
+        "size": 2097152
+      },
+      {
+        "width": 1024,
+        "height": 512,
+        "pitch": 4096,
+        "size": 524288
+      },
+      {
+        "width": 512,
+        "height": 256,
+        "pitch": 2048,
+        "size": 131072
+      },
+      {
+        "width": 256,
+        "height": 128,
+        "pitch": 1024,
+        "size": 32768
+      },
+      {
+        "width": 128,
+        "height": 64,
+        "pitch": 512,
+        "size": 8192
+      },
+      {
+        "width": 64,
+        "height": 32,
+        "pitch": 256,
+        "size": 2048
+      },
+      {
+        "width": 32,
+        "height": 16,
+        "pitch": 128,
+        "size": 512
+      },
+      {
+        "width": 16,
+        "height": 8,
+        "pitch": 64,
+        "size": 128
+      },
+      {
+        "width": 8,
+        "height": 4,
+        "pitch": 32,
+        "size": 32
+      },
+      {
+        "width": 4,
+        "height": 2,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 2,
+        "height": 1,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 1,
+        "height": 1,
+        "pitch": 16,
+        "size": 16
+      }
+    ],
+    "header_size": 128
+  },
+  "textures": [
+    {
+      "compression": 2,
+      "mips": [
+        {
+          "width": 2048,
+          "height": 1024,
+          "pitch": 8192,
+          "size": 2097152
+        },
+        {
+          "width": 1024,
+          "height": 512,
+          "pitch": 4096,
+          "size": 524288
+        },
+        {
+          "width": 512,
+          "height": 256,
+          "pitch": 2048,
+          "size": 131072
+        },
+        {
+          "width": 256,
+          "height": 128,
+          "pitch": 1024,
+          "size": 32768
+        },
+        {
+          "width": 128,
+          "height": 64,
+          "pitch": 512,
+          "size": 8192
+        },
+        {
+          "width": 64,
+          "height": 32,
+          "pitch": 256,
+          "size": 2048
+        },
+        {
+          "width": 32,
+          "height": 16,
+          "pitch": 128,
+          "size": 512
+        },
+        {
+          "width": 16,
+          "height": 8,
+          "pitch": 64,
+          "size": 128
+        },
+        {
+          "width": 8,
+          "height": 4,
+          "pitch": 32,
+          "size": 32
+        },
+        {
+          "width": 4,
+          "height": 2,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 2,
+          "height": 1,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 1,
+          "height": 1,
+          "pitch": 16,
+          "size": 16
+        }
+      ],
+      "header_size": 128
+    }
+  ],
+  "atlas_pages": 1,
+  "positive_winding": true,
+  "clips": [
+    {
+      "name": "idle",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 55,
+      "seconds": 1.8333333333333333,
+      "first_bounds": [
+        0.0,
+        -380.0,
+        1067.944091796875,
+        760.0
+      ]
+    },
+    {
+      "name": "hit",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 12,
+      "seconds": 0.4,
+      "first_bounds": [
+        0.0,
+        -380.0,
+        1067.944091796875,
+        760.0
+      ]
+    }
+  ],
+  "kind": "decor",
+  "world_height": 760,
+  "geometry": {
+    "crop": [
+      16,
+      16,
+      1424,
+      1018
+    ],
+    "width": 1408,
+    "height": 1002,
+    "anchor": [
+      720.0,
+      1018
+    ],
+    "states": 1,
+    "symbol": 3030429586,
+    "atlas_pages": 1,
+    "layered": false,
+    "state_bounds": [
+      [
+        16,
+        16,
+        1424,
+        1018
+      ]
+    ],
+    "symbol_bounds": {
+      "furniture": [
+        -704.0,
+        -1002.0,
+        704.0,
+        0.0
+      ]
+    }
+  },
+  "source_rgba_sha256": "fd4e44b58e6051d1c3611e0044c5b77637c16a7a1406aea6d732fcc6c8a0559d",
+  "open_rgba_sha256": null,
+  "provenance": [
+    {
+      "clip": "idle",
+      "source_package": "tent.zip",
+      "source_clip": "idle",
+      "source_facing": 255,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "hit",
+      "source_package": "tent.zip",
+      "source_clip": "hit",
+      "source_facing": 255,
+      "mode": "single_sprite_affine_retarget"
+    }
+  ],
+  "single_sprite_retarget": true,
+  "state_visual": false,
+  "state_mode": "static",
+  "rig_source": null,
+  "limitations": []
+}

@@ -1,0 +1,3673 @@
+{
+  "schema": 1,
+  "created_utc": "2026-11-03T04:51:13.484981+00:00",
+  "game_root": "D:\\Steam\\steamapps\\common\\Don't Starve Together",
+  "extraction_root": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea",
+  "binary_formats": {
+    "build": "BILD v6",
+    "anim": "ANIM v4",
+    "texture": "KTEX BC3/DXT5"
+  },
+  "converter": "D:\\Steam\\steamapps\\common\\Don't Starve Mod Tools\\mod_tools\\tools\\bin\\TextureConverter.exe",
+  "references": {
+    "fence": {
+      "source_prefab": "fence",
+      "package": "fence.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\fence.zip",
+      "source_sha256": "a0a4ad661f0c89572867fbf064a9bed39898d72b4ab4ba3bcf12e97d5131c45e",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\fence",
+      "bank": "fence",
+      "build": "fence",
+      "members": {
+        "anim.bin": {
+          "bytes": 2628,
+          "sha256": "1b6ba44a58ef6f5ad8d463f64f2a69f40d247bc557a80bebe97c5bac3121b1be"
+        },
+        "atlas-0.tex": {
+          "bytes": 1398246,
+          "sha256": "f83bdeea6dcf253d0f3041d3e5d3e79a451ecae7fa084a3cb9c4f6d6caac62d3"
+        },
+        "build.bin": {
+          "bytes": 8120,
+          "sha256": "c75bd401ec4cbc07baa7620f001d3195fbca16561c4fe64b375d1efa96feca66"
+        }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "facing": 8,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            0.9499969482421875,
+            -103.35000610351562,
+            235.3000030517578,
+            237.70001220703125
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 192,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            19.5,
+            -90.85000610351562,
+            202.10000610351562,
+            270.3000183105469
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 5,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            0.024999618530273438,
+            -103.35000610351562,
+            87.25,
+            290.8000183105469
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 48,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            19.5,
+            -90.85000610351562,
+            202.10000610351562,
+            270.3000183105469
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 2,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -0.9499969482421875,
+            -103.35000610351562,
+            235.3000030517578,
+            237.70001220703125
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 8,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            3.583606719970703,
+            -103.35000610351562,
+            235.20114135742188,
+            237.70001220703125
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 192,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            22.171714782714844,
+            -90.85000610351562,
+            203.53248596191406,
+            270.3000183105469
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 5,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            1.2774105072021484,
+            -103.35000610351562,
+            89.41102600097656,
+            290.8000183105469
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 48,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            21.78085708618164,
+            -90.85000610351562,
+            200.94046020507812,
+            270.3000183105469
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 2,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -1.1836051940917969,
+            -103.35000610351562,
+            235.20114135742188,
+            237.70001220703125
+          ]
+        },
+        {
+          "name": "inventory",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -1.7000007629394531,
+            -5.225000381469727,
+            159.60000610351562,
+            124.25
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "fence_posts",
+          "frames": 5
+        },
+        {
+          "name": "inventory",
+          "frames": 1
+        },
+        {
+          "name": "fence_posts_thin",
+          "frames": 5
+        }
+      ],
+      "extra_builds": []
+    },
+    "fence_gate": {
+      "source_prefab": "fence_gate",
+      "package": "fence_gate.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\fence_gate.zip",
+      "source_sha256": "25b28656cea4d9508becff99e368169c2e73415bf7bc65bbe43c75c4a336e3f7",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\fence_gate",
+      "bank": "fence_gate",
+      "build": "fence_gate",
+      "members": {
+        "anim.bin": {
+          "bytes": 34554,
+          "sha256": "5d1b7053338f16c21429349825257f2f3b4f90620d6d55f449c329b9fb6bd625"
+        },
+        "atlas-0.tex": {
+          "bytes": 2796368,
+          "sha256": "c4d88db915c169499db45bd3db0bbe985ec551e46ab751b3f9ccc7f72f965112"
+        },
+        "build.bin": {
+          "bytes": 27315,
+          "sha256": "685f48b9dbc9d684ae2d7dc0c6531469af8c8a766bdc392dfccd6b408c24ec5a"
+        }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "facing": 128,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            6.5749969482421875,
+            -108.0203857421875,
+            179.65000915527344,
+            336.28424072265625
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 4,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -2.737715721130371,
+            -108.14393615722656,
+            60.10498809814453,
+            333.5371398925781
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 32,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -7.599994659423828,
+            -107.13520812988281,
+            181.70001220703125,
+            325.6039123535156
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 8,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -3.7179107666015625,
+            -121.80001068115234,
+            236.26417541503906,
+            290.0000305175781
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 64,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -1.7749977111816406,
+            -99.47724151611328,
+            168.35000610351562,
+            336.6324462890625
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 1,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -2.7420654296875,
+            -105.3499984741211,
+            53.7259635925293,
+            339.0
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 16,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            0.875,
+            -100.43441772460938,
+            168.35000610351562,
+            336.71807861328125
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 2,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -5.9250030517578125,
+            -121.80001068115234,
+            235.65000915527344,
+            290.0000305175781
+          ]
+        },
+        {
+          "name": "idle_open",
+          "facing": 128,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            156.97195434570312,
+            -128.6353759765625,
+            208.6439208984375,
+            296.41351318359375
+          ]
+        },
+        {
+          "name": "idle_open",
+          "facing": 4,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            83.64012908935547,
+            -174.73263549804688,
+            208.88026428222656,
+            298.96527099609375
+          ]
+        },
+        {
+          "name": "idle_open",
+          "facing": 32,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -37.26094055175781,
+            -199.21728515625,
+            143.87887573242188,
+            354.0528564453125
+          ]
+        },
+        {
+          "name": "idle_open",
+          "facing": 8,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -115.46549987792969,
+            -78.78826141357422,
+            74.73101043701172,
+            307.62347412109375
+          ]
+        },
+        {
+          "name": "idle_open",
+          "facing": 64,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -2.7806777954101562,
+            -9.527580261230469,
+            166.33863830566406,
+            343.30853271484375
+          ]
+        },
+        {
+          "name": "idle_open",
+          "facing": 1,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            87.93223571777344,
+            -67.94275665283203,
+            219.86447143554688,
+            293.2664794921875
+          ]
+        },
+        {
+          "name": "idle_open",
+          "facing": 16,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            144.55001831054688,
+            -86.33375549316406,
+            206.50001525878906,
+            308.5167541503906
+          ]
+        },
+        {
+          "name": "idle_open",
+          "facing": 2,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            111.7351303100586,
+            -140.6942138671875,
+            90.97477722167969,
+            327.58843994140625
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 128,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            6.895225524902344,
+            -102.61415100097656,
+            173.23248291015625,
+            325.4717712402344
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 4,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -2.737715721130371,
+            -108.14393615722656,
+            60.10498809814453,
+            333.5371398925781
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 32,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -5.086589813232422,
+            -107.13520812988281,
+            183.413818359375,
+            325.6039123535156
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 8,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -3.664012908935547,
+            -121.80001068115234,
+            236.1563720703125,
+            290.0000305175781
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 64,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            0.5451164245605469,
+            -99.47724151611328,
+            172.49639892578125,
+            336.6324462890625
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 1,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -2.7420654296875,
+            -105.3499984741211,
+            53.7259635925293,
+            339.0
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 16,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            2.4201889038085938,
+            -100.43441772460938,
+            165.5951690673828,
+            336.71807861328125
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 2,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            1.0537948608398438,
+            -121.80001068115234,
+            221.72164916992188,
+            290.0000305175781
+          ]
+        },
+        {
+          "name": "hit_open",
+          "facing": 128,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            143.0345001220703,
+            -128.6353759765625,
+            220.85043334960938,
+            296.41351318359375
+          ]
+        },
+        {
+          "name": "hit_open",
+          "facing": 4,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            77.14346313476562,
+            -174.73263549804688,
+            216.9791259765625,
+            298.96527099609375
+          ]
+        },
+        {
+          "name": "hit_open",
+          "facing": 32,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -31.141998291015625,
+            -205.5000457763672,
+            140.01815795898438,
+            366.6183776855469
+          ]
+        },
+        {
+          "name": "hit_open",
+          "facing": 8,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -111.76835632324219,
+            -78.78826141357422,
+            81.81509399414062,
+            307.62347412109375
+          ]
+        },
+        {
+          "name": "hit_open",
+          "facing": 64,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            2.7559661865234375,
+            -9.527580261230469,
+            165.62350463867188,
+            343.30853271484375
+          ]
+        },
+        {
+          "name": "hit_open",
+          "facing": 1,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            76.4412841796875,
+            -67.94275665283203,
+            214.10302734375,
+            293.2664794921875
+          ]
+        },
+        {
+          "name": "hit_open",
+          "facing": 16,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            138.04141235351562,
+            -86.33375549316406,
+            210.5182342529297,
+            308.5167541503906
+          ]
+        },
+        {
+          "name": "hit_open",
+          "facing": 2,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            102.71310424804688,
+            -140.6942138671875,
+            86.43280029296875,
+            327.58843994140625
+          ]
+        },
+        {
+          "name": "inventory",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 7,
+          "seconds": 0.23333333333333334,
+          "first_bounds": [
+            -0.1999969482421875,
+            1.0249996185302734,
+            183.5,
+            117.35000610351562
+          ]
+        },
+        {
+          "name": "idleright",
+          "facing": 128,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -5.25,
+            -100.95001220703125,
+            175.3000030517578,
+            328.800048828125
+          ]
+        },
+        {
+          "name": "idleright",
+          "facing": 4,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -2.742288589477539,
+            -105.3499984741211,
+            53.39970397949219,
+            339.0
+          ]
+        },
+        {
+          "name": "idleright",
+          "facing": 32,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -2.742288589477539,
+            -105.3499984741211,
+            53.39970397949219,
+            339.0
+          ]
+        },
+        {
+          "name": "idleright",
+          "facing": 8,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            3.0249977111816406,
+            -121.80001068115234,
+            225.55001831054688,
+            290.0000305175781
+          ]
+        },
+        {
+          "name": "idleright",
+          "facing": 64,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            8.135871887207031,
+            -107.60604095458984,
+            182.77175903320312,
+            341.4352722167969
+          ]
+        },
+        {
+          "name": "idleright",
+          "facing": 1,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -3.021782875061035,
+            -133.55078125,
+            50.84356689453125,
+            316.72344970703125
+          ]
+        },
+        {
+          "name": "idleright",
+          "facing": 16,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -9.175800323486328,
+            -109.98683166503906,
+            183.05160522460938,
+            339.8291931152344
+          ]
+        },
+        {
+          "name": "idleright",
+          "facing": 2,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -2.763690948486328,
+            -121.80001068115234,
+            225.02740478515625,
+            290.0000305175781
+          ]
+        },
+        {
+          "name": "idleright_open",
+          "facing": 128,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -7.730686187744141,
+            -13.742904663085938,
+            170.338623046875,
+            344.9391784667969
+          ]
+        },
+        {
+          "name": "idleright_open",
+          "facing": 4,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            75.21217346191406,
+            -67.76753234863281,
+            194.42434692382812,
+            294.29736328125
+          ]
+        },
+        {
+          "name": "idleright_open",
+          "facing": 32,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            144.55001831054688,
+            -86.33375549316406,
+            206.50001525878906,
+            308.5167541503906
+          ]
+        },
+        {
+          "name": "idleright_open",
+          "facing": 8,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            112.81832885742188,
+            -77.91773986816406,
+            81.53665161132812,
+            317.3531799316406
+          ]
+        },
+        {
+          "name": "idleright_open",
+          "facing": 64,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            158.96914672851562,
+            -147.8823699951172,
+            209.2495880126953,
+            294.1557922363281
+          ]
+        },
+        {
+          "name": "idleright_open",
+          "facing": 1,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            78.64300537109375,
+            -192.7156982421875,
+            201.2860107421875,
+            300.931396484375
+          ]
+        },
+        {
+          "name": "idleright_open",
+          "facing": 16,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -30.560943603515625,
+            -211.6461639404297,
+            140.2813262939453,
+            362.9879455566406
+          ]
+        },
+        {
+          "name": "idleright_open",
+          "facing": 2,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -123.00276184082031,
+            -146.24705505371094,
+            102.99423217773438,
+            336.6941223144531
+          ]
+        },
+        {
+          "name": "hitright",
+          "facing": 128,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -3.5820770263671875,
+            -100.95001220703125,
+            178.48301696777344,
+            328.800048828125
+          ]
+        },
+        {
+          "name": "hitright",
+          "facing": 4,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -1.0829696655273438,
+            -105.3499984741211,
+            56.71834182739258,
+            339.0
+          ]
+        },
+        {
+          "name": "hitright",
+          "facing": 32,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -0.2680320739746094,
+            -100.43441772460938,
+            170.47622680664062,
+            336.71807861328125
+          ]
+        },
+        {
+          "name": "hitright",
+          "facing": 8,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            3.2847442626953125,
+            -121.80001068115234,
+            225.11590576171875,
+            290.0000305175781
+          ]
+        },
+        {
+          "name": "hitright",
+          "facing": 64,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            10.528221130371094,
+            -107.60604095458984,
+            181.35569763183594,
+            341.4352722167969
+          ]
+        },
+        {
+          "name": "hitright",
+          "facing": 1,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -1.6429262161254883,
+            -133.55078125,
+            53.601280212402344,
+            316.72344970703125
+          ]
+        },
+        {
+          "name": "hitright",
+          "facing": 16,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -11.312911987304688,
+            -109.98683166503906,
+            181.7363739013672,
+            339.8291931152344
+          ]
+        },
+        {
+          "name": "hitright",
+          "facing": 2,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -2.5217514038085938,
+            -121.80001068115234,
+            225.3495635986328,
+            290.0000305175781
+          ]
+        },
+        {
+          "name": "hitright_open",
+          "facing": 128,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -1.6977806091308594,
+            -14.242904663085938,
+            169.791015625,
+            343.9391784667969
+          ]
+        },
+        {
+          "name": "hitright_open",
+          "facing": 4,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            77.36051177978516,
+            -67.76753234863281,
+            195.3776092529297,
+            294.29736328125
+          ]
+        },
+        {
+          "name": "hitright_open",
+          "facing": 32,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            137.3445281982422,
+            -86.33375549316406,
+            212.0103302001953,
+            308.5167541503906
+          ]
+        },
+        {
+          "name": "hitright_open",
+          "facing": 8,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            116.59126281738281,
+            -77.91773986816406,
+            83.36812591552734,
+            317.3531799316406
+          ]
+        },
+        {
+          "name": "hitright_open",
+          "facing": 64,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            169.14901733398438,
+            -147.8823699951172,
+            216.95787048339844,
+            294.1557922363281
+          ]
+        },
+        {
+          "name": "hitright_open",
+          "facing": 1,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            73.30039978027344,
+            -192.7156982421875,
+            211.66836547851562,
+            300.931396484375
+          ]
+        },
+        {
+          "name": "hitright_open",
+          "facing": 16,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -25.77063751220703,
+            -206.31764221191406,
+            147.69618225097656,
+            352.3309020996094
+          ]
+        },
+        {
+          "name": "hitright_open",
+          "facing": 2,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -128.3430633544922,
+            -146.24705505371094,
+            112.75255584716797,
+            336.6941223144531
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "post",
+          "frames": 1
+        },
+        {
+          "name": "inventory",
+          "frames": 1
+        },
+        {
+          "name": "grnd_dots",
+          "frames": 1
+        },
+        {
+          "name": "gate",
+          "frames": 27
+        }
+      ],
+      "extra_builds": []
+    },
+    "treasurechest": {
+      "source_prefab": "treasurechest",
+      "package": "treasure_chest.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\treasure_chest.zip",
+      "source_sha256": "4ba54e519ba2353a05f0643cc386619369d449648fa29d986150a78714445a80",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\treasurechest",
+      "bank": "chest",
+      "build": "treasure_chest",
+      "members": {
+        "anim.bin": {
+          "bytes": 14606,
+          "sha256": "6ca1f5b20fdf5cd13c34600e018829eaa940aeed471c3d8ea43399342aeb22e3"
+        },
+        "atlas-0.tex": {
+          "bytes": 699206,
+          "sha256": "62339c9d8efffb02ca5a5a3db377db0b253cc4ad75d3116495e788f1fdf6c34d"
+        },
+        "build.bin": {
+          "bytes": 6190,
+          "sha256": "6295d1e8a311f709d51e33cbd4978a5b215a8ae027c8cbe6520959888696b0e2"
+        }
+      },
+      "clips": [
+        {
+          "name": "chest",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            13.099002838134766,
+            -67.60000610351562,
+            236.95428466796875,
+            170.80001831054688
+          ]
+        },
+        {
+          "name": "closed",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            13.099002838134766,
+            -83.13082885742188,
+            236.95428466796875,
+            201.86166381835938
+          ]
+        },
+        {
+          "name": "open",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 6,
+          "seconds": 0.2,
+          "first_bounds": [
+            13.515811920166016,
+            -90.07811737060547,
+            236.12066650390625,
+            215.75624084472656
+          ]
+        },
+        {
+          "name": "close",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 11,
+          "seconds": 0.36666666666666664,
+          "first_bounds": [
+            49.24137496948242,
+            -80.956298828125,
+            307.57177734375,
+            197.51260375976562
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 13,
+          "seconds": 0.43333333333333335,
+          "first_bounds": [
+            13.533496856689453,
+            -86.84309387207031,
+            236.15603637695312,
+            209.28619384765625
+          ]
+        },
+        {
+          "name": "burnt",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 12,
+          "seconds": 0.4,
+          "first_bounds": [
+            10.288070678710938,
+            -63.900001525878906,
+            242.57614135742188,
+            163.40000915527344
+          ]
+        },
+        {
+          "name": "place",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 25,
+          "seconds": 0.8333333333333334,
+          "first_bounds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "chest_shadow",
+          "frames": 1
+        },
+        {
+          "name": "keyhole",
+          "frames": 1
+        },
+        {
+          "name": "sparkle",
+          "frames": 1
+        },
+        {
+          "name": "chest01",
+          "frames": 10
+        }
+      ],
+      "extra_builds": []
+    },
+    "wardrobe": {
+      "source_prefab": "wardrobe",
+      "package": "wardrobe.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\wardrobe.zip",
+      "source_sha256": "2f27bd2f2ac3f2dddce0c39d1c675b7b548132a5a6e762a788c0e334f840fb96",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\wardrobe",
+      "bank": "wardrobe",
+      "build": "wardrobe",
+      "members": {
+        "anim.bin": {
+          "bytes": 30112,
+          "sha256": "a664ab6b53a8b277d4e3f4d99888f61e39e0573ba35f2ccb15438645ff0b192e"
+        },
+        "atlas-0.tex": {
+          "bytes": 5592560,
+          "sha256": "b0c134c971b58bd9ccd7577b39cc291d7d40ea265abc730bf2321f392e0b5591"
+        },
+        "atlas-1.tex": {
+          "bytes": 2796368,
+          "sha256": "65bd11b8298e818e26365634088db6ede507228a1cd65fe02611f8ab6181f701"
+        },
+        "build.bin": {
+          "bytes": 123319,
+          "sha256": "4867cc86ffe7260ce3f933219c830c183017ecd2f69aac9ecf8aa1caa1d47b29"
+        }
+      },
+      "clips": [
+        {
+          "name": "closed",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -10.5,
+            -229.36416625976562,
+            434.9999694824219,
+            504.72833251953125
+          ]
+        },
+        {
+          "name": "open",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 11,
+          "seconds": 0.36666666666666664,
+          "first_bounds": [
+            -10.5,
+            -229.36416625976562,
+            434.9999694824219,
+            504.72833251953125
+          ]
+        },
+        {
+          "name": "active",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 35,
+          "seconds": 1.1666666666666667,
+          "first_bounds": [
+            -10.50054931640625,
+            -229.364501953125,
+            434.999755859375,
+            504.72900390625
+          ]
+        },
+        {
+          "name": "cancel",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 11,
+          "seconds": 0.36666666666666664,
+          "first_bounds": [
+            -10.499992370605469,
+            -229.36448669433594,
+            434.9993896484375,
+            504.7289733886719
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 11,
+          "seconds": 0.36666666666666664,
+          "first_bounds": [
+            -4.562347412109375,
+            -229.36416625976562,
+            434.7857971191406,
+            504.72833251953125
+          ]
+        },
+        {
+          "name": "place",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 19,
+          "seconds": 0.6333333333333333,
+          "first_bounds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "burnt",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -11.874992370605469,
+            -231.53916931152344,
+            413.75,
+            500.3783264160156
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "wardrobe01",
+          "frames": 7
+        },
+        {
+          "name": "portal",
+          "frames": 19
+        },
+        {
+          "name": "FX halo",
+          "frames": 8
+        },
+        {
+          "name": "shadow",
+          "frames": 2
+        },
+        {
+          "name": "wardrobe_pieces",
+          "frames": 8
+        },
+        {
+          "name": "hit_2",
+          "frames": 5
+        }
+      ],
+      "extra_builds": []
+    },
+    "lantern": {
+      "source_prefab": "lantern",
+      "package": "lantern.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\lantern.zip",
+      "source_sha256": "f1cbcd0b3ad6eae1ac08c5c83d83725552a62373283d31507b43282c0c45e595",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\lantern",
+      "bank": "lantern",
+      "build": "lantern",
+      "members": {
+        "anim.bin": {
+          "bytes": 643,
+          "sha256": "dcc47a7f279e0cb38f9c2c663db7204e7a4b6bb7b71f52eb937f50bca504d278"
+        },
+        "atlas-0.tex": {
+          "bytes": 349660,
+          "sha256": "728003717f66a4ab9cac7dcce18ac16dd1c0212cd65069ecd2849b22b8c99bd0"
+        },
+        "atlas-1.tex": {
+          "bytes": 174908,
+          "sha256": "d1dff6999bef75f3c5c894e52b9818f62cc2dbe5f6e7059c1d7ff0b8eb8c3dad"
+        },
+        "build.bin": {
+          "bytes": 3326,
+          "sha256": "8fc698a1ee8dfc3998490971783b75338afc3a0b0aee5f38cd392fc01c6de8c8"
+        }
+      },
+      "clips": [
+        {
+          "name": "idle_off",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 3,
+          "seconds": 0.1,
+          "first_bounds": [
+            2.375,
+            -100.9958724975586,
+            209.9499969482422,
+            280.1917419433594
+          ]
+        },
+        {
+          "name": "idle_on",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 3,
+          "seconds": 0.1,
+          "first_bounds": [
+            0.6614913940429688,
+            -85.92498779296875,
+            332.802490234375,
+            354.54998779296875
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "lantern01",
+          "frames": 2
+        }
+      ],
+      "extra_builds": []
+    },
+    "statue": {
+      "source_prefab": "statue",
+      "package": "statue_small.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\statue_small.zip",
+      "source_sha256": "eb567332a9cb54a991a3f37f52ccdb97055935d3e624d449df60ee74d3b49bc9",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\statue",
+      "bank": "statue_small",
+      "build": "statue_small",
+      "members": {
+        "anim.bin": {
+          "bytes": 4730,
+          "sha256": "fa9c836e5ac73dc96b863fad2007cb9b47b58bdad1687b4a0ef9960796207412"
+        },
+        "atlas-0.tex": {
+          "bytes": 699206,
+          "sha256": "8fdb9099e05c94f610fb58451c2f9ee45a554136be4c1840f6f7da1aa110f16d"
+        },
+        "build.bin": {
+          "bytes": 4818,
+          "sha256": "90151438d7693d6d4b6234a839f34d0cc0b3c6b7cfe4ad065b36ab85d2f04ead"
+        }
+      },
+      "clips": [
+        {
+          "name": "full",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 6,
+          "seconds": 0.2,
+          "first_bounds": [
+            21.074996948242188,
+            -203.97500610351562,
+            342.3500061035156,
+            543.9500122070312
+          ]
+        },
+        {
+          "name": "med",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 6,
+          "seconds": 0.2,
+          "first_bounds": [
+            -18.08094024658203,
+            -50.75,
+            342.0618896484375,
+            230.29998779296875
+          ]
+        },
+        {
+          "name": "low",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 6,
+          "seconds": 0.2,
+          "first_bounds": [
+            -13.055938720703125,
+            -23.375001907348633,
+            310.11187744140625,
+            155.85000610351562
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "mouseover",
+          "frames": 1
+        },
+        {
+          "name": "statue_small01",
+          "frames": 2
+        }
+      ],
+      "extra_builds": []
+    },
+    "homesign": {
+      "source_prefab": "homesign",
+      "package": "sign_home.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\sign_home.zip",
+      "source_sha256": "90e534577d362c7b1167666b043015920206f34eea6f14dbc42911c540abbaea",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\homesign",
+      "bank": "sign_home",
+      "build": "sign_home",
+      "members": {
+        "anim.bin": {
+          "bytes": 12332,
+          "sha256": "8ed9102dc7b0e9c651e224dd98f31d189539a047f7e127c1cf44808755318d12"
+        },
+        "atlas-0.tex": {
+          "bytes": 349660,
+          "sha256": "35ab18e7c1bfc749e9190036f4cdc0ff906b5e323a54dfd26c8af8d1c1aa1988"
+        },
+        "build.bin": {
+          "bytes": 5367,
+          "sha256": "76364ffea50a19acc6f94ba85df317779f7e182a0be8eb09286ec0ef9e4987c4"
+        }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -17.575000762939453,
+            -187.14999389648438,
+            235.85000610351562,
+            385.79998779296875
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 10,
+          "seconds": 0.3333333333333333,
+          "first_bounds": [
+            -37.90140914916992,
+            -185.77468872070312,
+            239.25845336914062,
+            383.04937744140625
+          ]
+        },
+        {
+          "name": "break",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 16,
+          "seconds": 0.5333333333333333,
+          "first_bounds": [
+            -9.315361022949219,
+            -196.14871215820312,
+            231.34146118164062,
+            406.42901611328125
+          ]
+        },
+        {
+          "name": "broken",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -23.330894470214844,
+            -24.37754249572754,
+            301.96044921875,
+            153.76473999023438
+          ]
+        },
+        {
+          "name": "placement",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 19,
+          "seconds": 0.6333333333333333,
+          "first_bounds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "burnt",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -15.650001525878906,
+            -171.60000610351562,
+            199.0,
+            369.60003662109375
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "grass",
+          "frames": 1
+        },
+        {
+          "name": "sing_post",
+          "frames": 3
+        },
+        {
+          "name": "burnt",
+          "frames": 1
+        },
+        {
+          "name": "sign_panel",
+          "frames": 2
+        },
+        {
+          "name": "sign_panel_writing",
+          "frames": 2
+        }
+      ],
+      "extra_builds": []
+    },
+    "nightlight": {
+      "source_prefab": "nightlight",
+      "package": "nightmare_torch.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\nightmare_torch.zip",
+      "source_sha256": "42b04247837d8518fb1857933724ffe781df528340bffb485993dca485fabee5",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\nightlight",
+      "bank": "nightmare_torch",
+      "build": "nightmare_torch",
+      "members": {
+        "anim.bin": {
+          "bytes": 3642,
+          "sha256": "7f41ce106577535d11154a6d58f5e0416d3452cd83a9a3094d7c08a99adb140e"
+        },
+        "atlas-0.tex": {
+          "bytes": 349660,
+          "sha256": "1c5625a8fdd36594daa4ff82d5d334d97cf3244d556c3dbca6f322f883ec08a5"
+        },
+        "build.bin": {
+          "bytes": 3535,
+          "sha256": "0c6858a0a1abdfd4c2f11dd5ad334f2c6b7070ea17870b4ee039065d191af908"
+        }
+      },
+      "clips": [
+        {
+          "name": "nightmare_torch",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            5.037342071533203,
+            -189.21839904785156,
+            214.76565551757812,
+            417.1631774902344
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            10.585945129394531,
+            -176.30191040039062,
+            508.31402587890625,
+            442.99615478515625
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 11,
+          "seconds": 0.36666666666666664,
+          "first_bounds": [
+            4.903861999511719,
+            -189.21839904785156,
+            214.87677001953125,
+            417.1631774902344
+          ]
+        },
+        {
+          "name": "place",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 17,
+          "seconds": 0.5666666666666667,
+          "first_bounds": [
+            4.825004577636719,
+            10.628157615661621,
+            214.75001525878906,
+            1.3490753173828125
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "nightmare_torch01",
+          "frames": 4
+        }
+      ],
+      "extra_builds": []
+    },
+    "pighouse": {
+      "source_prefab": "pighouse",
+      "package": "pig_house.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\pig_house.zip",
+      "source_sha256": "2456d255bfa38f5672b6c6646ddb965629966161a2a8c8c3d7d4d75fa305f87b",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\pighouse",
+      "bank": "pig_house",
+      "build": "pig_house",
+      "members": {
+        "anim.bin": {
+          "bytes": 100907,
+          "sha256": "c1b5122a143ed393cc898258dd3060a8fd0b7c273bca4bf5c5e55b6bea86cf0f"
+        },
+        "atlas-0.tex": {
+          "bytes": 5592560,
+          "sha256": "c5f9a2da352f8840dec22a8737d082e684a768c7351aa9ca901d2ba271dae208"
+        },
+        "build.bin": {
+          "bytes": 41202,
+          "sha256": "93029af9e0f8bf6d1b3eab0ba1feadfa387a78c1638074628c92ec7c0ea8b501"
+        }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            4.0625152587890625,
+            -446.260498046875,
+            555.78955078125,
+            1024.02099609375
+          ]
+        },
+        {
+          "name": "lit",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            4.0625152587890625,
+            -446.260498046875,
+            555.78955078125,
+            1024.02099609375
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 11,
+          "seconds": 0.36666666666666664,
+          "first_bounds": [
+            4.0628204345703125,
+            -446.2604675292969,
+            555.78955078125,
+            1024.02099609375
+          ]
+        },
+        {
+          "name": "place",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 24,
+          "seconds": 0.8,
+          "first_bounds": [
+            22.09722900390625,
+            38.16709518432617,
+            336.1483459472656,
+            8.039100646972656
+          ]
+        },
+        {
+          "name": "burnt",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            2.4050216674804688,
+            -392.470703125,
+            417.1751708984375,
+            915.3905029296875
+          ]
+        },
+        {
+          "name": "windowlight_idle",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            9.994697570800781,
+            -573.56591796875,
+            151.18328857421875,
+            149.15280151367188
+          ]
+        },
+        {
+          "name": "windowlight_hit",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 11,
+          "seconds": 0.36666666666666664,
+          "first_bounds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "windowsnow_idle",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            4.978294372558594,
+            -536.3644409179688,
+            118.24275207519531,
+            55.918670654296875
+          ]
+        },
+        {
+          "name": "windowsnow_hit",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 11,
+          "seconds": 0.36666666666666664,
+          "first_bounds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "knock",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 42,
+          "seconds": 1.4,
+          "first_bounds": [
+            4.0625152587890625,
+            -446.260498046875,
+            555.78955078125,
+            1024.02099609375
+          ]
+        },
+        {
+          "name": "open",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 14,
+          "seconds": 0.4666666666666667,
+          "first_bounds": [
+            4.0625152587890625,
+            -446.260498046875,
+            555.78955078125,
+            1024.02099609375
+          ]
+        },
+        {
+          "name": "look1_pre",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 15,
+          "seconds": 0.5,
+          "first_bounds": [
+            4.0625152587890625,
+            -446.260498046875,
+            555.78955078125,
+            1024.02099609375
+          ]
+        },
+        {
+          "name": "look1_loop",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 15,
+          "seconds": 0.5,
+          "first_bounds": [
+            4.0625152587890625,
+            -446.260498046875,
+            555.78955078125,
+            1024.02099609375
+          ]
+        },
+        {
+          "name": "look1_pst",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 8,
+          "seconds": 0.26666666666666666,
+          "first_bounds": [
+            4.0625152587890625,
+            -446.260498046875,
+            555.78955078125,
+            1024.02099609375
+          ]
+        },
+        {
+          "name": "close",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 10,
+          "seconds": 0.3333333333333333,
+          "first_bounds": [
+            4.0625152587890625,
+            -446.260498046875,
+            555.78955078125,
+            1024.02099609375
+          ]
+        },
+        {
+          "name": "look2",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 31,
+          "seconds": 1.0333333333333334,
+          "first_bounds": [
+            4.0625152587890625,
+            -446.260498046875,
+            555.78955078125,
+            1024.02099609375
+          ]
+        },
+        {
+          "name": "look3",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 28,
+          "seconds": 0.9333333333333333,
+          "first_bounds": [
+            4.0625152587890625,
+            -446.260498046875,
+            555.78955078125,
+            1024.02099609375
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "trick_eyes",
+          "frames": 2
+        },
+        {
+          "name": "grass",
+          "frames": 1
+        },
+        {
+          "name": "pig_house01",
+          "frames": 16
+        }
+      ],
+      "extra_builds": []
+    },
+    "pottedfern": {
+      "source_prefab": "pottedfern",
+      "package": "cave_ferns_potted.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\cave_ferns_potted.zip",
+      "source_sha256": "84d539b51d15eb2245b61def59888616339b7a7e34f1446b7e4e2642fc6b091f",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\pottedfern",
+      "bank": "ferns_potted",
+      "build": "cave_ferns_potted",
+      "members": {
+        "anim.bin": {
+          "bytes": 1950,
+          "sha256": "1618d81d39daf9651396314b049d998c92afa332be8cd33456d210bbbd20581e"
+        },
+        "atlas-0.tex": {
+          "bytes": 699206,
+          "sha256": "3c8e71eddb7d7ba15b1e22643bcbd7112c845fb2b42b1fb1789a55cc54e2e891"
+        },
+        "build.bin": {
+          "bytes": 9367,
+          "sha256": "09016197c8aff15c64bc7733fdd933f13191342ff317494860dbd7f57dd87ac3"
+        }
+      },
+      "clips": [
+        {
+          "name": "f1",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -2.1999969482421875,
+            -90.87500762939453,
+            188.1999969482422,
+            216.65000915527344
+          ]
+        },
+        {
+          "name": "f2",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            8.250003814697266,
+            -89.12500762939453,
+            197.20001220703125,
+            213.15000915527344
+          ]
+        },
+        {
+          "name": "f3",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            6.474998474121094,
+            -80.4000015258789,
+            135.9499969482422,
+            195.6999969482422
+          ]
+        },
+        {
+          "name": "f4",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            18.050003051757812,
+            -87.50000762939453,
+            190.10000610351562,
+            209.90000915527344
+          ]
+        },
+        {
+          "name": "f5",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -6.799999237060547,
+            -86.4312515258789,
+            172.39999389648438,
+            207.7624969482422
+          ]
+        },
+        {
+          "name": "f6",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            1.9500045776367188,
+            -73.30000305175781,
+            160.3000030517578,
+            181.5
+          ]
+        },
+        {
+          "name": "f7",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            9.249998092651367,
+            -96.15625762939453,
+            130.39999389648438,
+            227.21250915527344
+          ]
+        },
+        {
+          "name": "f8",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            9.35000228881836,
+            -80.9984359741211,
+            220.89999389648438,
+            196.89686584472656
+          ]
+        },
+        {
+          "name": "f9",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -2.1749954223632812,
+            -71.82500457763672,
+            179.9499969482422,
+            178.5500030517578
+          ]
+        },
+        {
+          "name": "f10",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            5.82499885559082,
+            -77.2750015258789,
+            137.25,
+            189.4499969482422
+          ]
+        },
+        {
+          "name": "c",
+          "facing": 15,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -6.224998474121094,
+            -54.36874771118164,
+            188.5500030517578,
+            149.66250610351562
+          ]
+        },
+        {
+          "name": "c",
+          "facing": 240,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            2.7562522888183594,
+            -43.724998474121094,
+            216.28750610351562,
+            169.9499969482422
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "pot",
+          "frames": 2
+        },
+        {
+          "name": "ferns_potted01",
+          "frames": 10
+        },
+        {
+          "name": "flower",
+          "frames": 2
+        }
+      ],
+      "extra_builds": []
+    },
+    "redlantern": {
+      "source_prefab": "redlantern",
+      "package": "redlantern.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\redlantern.zip",
+      "source_sha256": "0cc65367f7405f8b6a3c671b7aa2c766654236f72b4cfbd151d354a2fbe65933",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\redlantern",
+      "bank": "redlantern",
+      "build": "redlantern",
+      "members": {
+        "anim.bin": {
+          "bytes": 16545,
+          "sha256": "cf00c2ea9f364c5962e722052c4d61ca5c4c781e8fafde6c0205b99a0e3d5cd4"
+        },
+        "atlas-0.tex": {
+          "bytes": 43826,
+          "sha256": "1b85da84afa7f842cc8e931010b2eb709a0e1cecc87dbbb1b9cc7c81e381aa47"
+        },
+        "build.bin": {
+          "bytes": 4468,
+          "sha256": "660a7d1a89fb1d8060af5edaff745d3c27cede37dceef0b794a69a39f506a8cf"
+        }
+      },
+      "clips": [
+        {
+          "name": "idle_loop",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 40,
+          "seconds": 1.3333333333333333,
+          "first_bounds": [
+            1.886566162109375,
+            -104.54521942138672,
+            223.2410430908203,
+            285.9309387207031
+          ]
+        },
+        {
+          "name": "idle_body_loop",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 40,
+          "seconds": 1.3333333333333333,
+          "first_bounds": [
+            2.886566162109375,
+            83.65431213378906,
+            223.2410430908203,
+            284.33001708984375
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "PaperLantern_Stick",
+          "frames": 2
+        },
+        {
+          "name": "GoldRope",
+          "frames": 1
+        },
+        {
+          "name": "dirt",
+          "frames": 1
+        },
+        {
+          "name": "PaperLantern_Swing",
+          "frames": 1
+        },
+        {
+          "name": "Tassle",
+          "frames": 1
+        },
+        {
+          "name": "light",
+          "frames": 1
+        }
+      ],
+      "extra_builds": []
+    },
+    "siestahut": {
+      "source_prefab": "siestahut",
+      "package": "siesta_canopy.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\siesta_canopy.zip",
+      "source_sha256": "3d843f52f95b101ecfbdfbc93b9727766668b823883eb045363e796adf8401a2",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\siestahut",
+      "bank": "siesta_canopy",
+      "build": "siesta_canopy",
+      "members": {
+        "anim.bin": {
+          "bytes": 58582,
+          "sha256": "7773fef273198836a1883ea06ba0cb26f89d01ad83fa8e9763cc1175e478f760"
+        },
+        "atlas-0.tex": {
+          "bytes": 5592560,
+          "sha256": "e249d3ae24272739685f8247c50e173e3d4e80f42380749c0c8ee7da8eff09ef"
+        },
+        "build.bin": {
+          "bytes": 27830,
+          "sha256": "0301025c5659d9bd75cd42e7a8b1875f4b7f2073970588ff3cf3fcd037f4237e"
+        }
+      },
+      "clips": [
+        {
+          "name": "x",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            0.712493896484375,
+            -167.40139770507812,
+            599.9749755859375,
+            532.4122924804688
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 55,
+          "seconds": 1.8333333333333333,
+          "first_bounds": [
+            0.7125091552734375,
+            -167.40139770507812,
+            599.9749755859375,
+            532.4122924804688
+          ]
+        },
+        {
+          "name": "destroy",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 55,
+          "seconds": 1.8333333333333333,
+          "first_bounds": [
+            0.712493896484375,
+            -167.40139770507812,
+            599.9749755859375,
+            532.4122924804688
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 12,
+          "seconds": 0.4,
+          "first_bounds": [
+            0.71234130859375,
+            -167.40142822265625,
+            599.9752807617188,
+            532.4122924804688
+          ]
+        },
+        {
+          "name": "burnt",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 4,
+          "seconds": 0.13333333333333333,
+          "first_bounds": [
+            2.449981689453125,
+            -157.47433471679688,
+            596.5,
+            512.5581665039062
+          ]
+        },
+        {
+          "name": "place",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 42,
+          "seconds": 1.4,
+          "first_bounds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "shdw",
+          "frames": 1
+        },
+        {
+          "name": "siesta_canopy_body",
+          "frames": 24
+        },
+        {
+          "name": "siesta_canopy_shadow",
+          "frames": 3
+        }
+      ],
+      "extra_builds": []
+    },
+    "tent": {
+      "source_prefab": "tent",
+      "package": "tent.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\tent.zip",
+      "source_sha256": "793baf55fc9961acb66a7ea1c343c561d5604686dd0c5f2e81f6f8106ea1132d",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\tent",
+      "bank": "tent",
+      "build": "tent",
+      "members": {
+        "anim.bin": {
+          "bytes": 58374,
+          "sha256": "4210a39c774bfa42dab64fd81b5c5bc0e075b7e5e1f60d98b43bfda46b8fe5a5"
+        },
+        "atlas-0.tex": {
+          "bytes": 5592560,
+          "sha256": "dd5b2be3ae3a11dd8d7c199d874c3ea68c9789a886e1359e845ff928553c9f03"
+        },
+        "atlas-1.tex": {
+          "bytes": 5592560,
+          "sha256": "4742059e5dd125ac2e4b9dc0292a9f37d0f49e1e35ecc9c841d5b77519791d62"
+        },
+        "build.bin": {
+          "bytes": 84831,
+          "sha256": "f7cc70577958716a337907a800ee966838dd6a533a6e8cbdd64bd23418cfef67"
+        }
+      },
+      "clips": [
+        {
+          "name": "tent",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            9.275009155273438,
+            -309.1000061035156,
+            591.8499755859375,
+            812.1000366210938
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 55,
+          "seconds": 1.8333333333333333,
+          "first_bounds": [
+            -10.224990844726562,
+            -320.05908203125,
+            688.2274169921875,
+            834.0181884765625
+          ]
+        },
+        {
+          "name": "enter",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 22,
+          "seconds": 0.7333333333333333,
+          "first_bounds": [
+            9.275009155273438,
+            -309.1000061035156,
+            591.8499755859375,
+            812.1000366210938
+          ]
+        },
+        {
+          "name": "sleep_loop",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 65,
+          "seconds": 2.1666666666666665,
+          "first_bounds": [
+            9.275009155273438,
+            -309.1000061035156,
+            591.8499755859375,
+            812.1000366210938
+          ]
+        },
+        {
+          "name": "destroy",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 67,
+          "seconds": 2.2333333333333334,
+          "first_bounds": [
+            9.275009155273438,
+            -309.1000061035156,
+            591.8499755859375,
+            812.1000366210938
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 12,
+          "seconds": 0.4,
+          "first_bounds": [
+            9.275009155273438,
+            -309.1000061035156,
+            591.8499755859375,
+            812.1000366210938
+          ]
+        },
+        {
+          "name": "burnt",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 4,
+          "seconds": 0.13333333333333333,
+          "first_bounds": [
+            8.349990844726562,
+            -337.3500061035156,
+            612.0,
+            737.4999389648438
+          ]
+        },
+        {
+          "name": "place",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 22,
+          "seconds": 0.7333333333333333,
+          "first_bounds": [
+            -20.860498428344727,
+            -681.1092529296875,
+            154.30699157714844,
+            296.235107421875
+          ]
+        },
+        {
+          "name": "misc",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 36,
+          "seconds": 1.2,
+          "first_bounds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "tent_flap",
+          "frames": 4
+        },
+        {
+          "name": "tent_body",
+          "frames": 18
+        },
+        {
+          "name": "tent_shadow",
+          "frames": 1
+        }
+      ],
+      "extra_builds": []
+    },
+    "wall_stone": {
+      "source_prefab": "wall_stone",
+      "package": "wall.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\wall.zip",
+      "source_sha256": "7349d4478668b4ebc24b24b4c9fdaeb00af238de1630b327c71aa3ae9b15373b",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\wall_stone",
+      "bank": "wall",
+      "build": "wall_stone",
+      "members": {
+        "anim.bin": {
+          "bytes": 5754,
+          "sha256": "c210741b21e88ba4321a8ca3699ecd2f0a290d18a57c003a5c5747d0c90b8aaa"
+        }
+      },
+      "clips": [
+        {
+          "name": "fullA",
+          "facing": 240,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -9.425010681152344,
+            -174.45001220703125,
+            303.14996337890625,
+            534.7999877929688
+          ]
+        },
+        {
+          "name": "fullA_hit",
+          "facing": 240,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -9.609756469726562,
+            -168.43380737304688,
+            308.9087219238281,
+            516.398681640625
+          ]
+        },
+        {
+          "name": "fullB",
+          "facing": 240,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -9.425010681152344,
+            -173.70001220703125,
+            303.14996337890625,
+            533.2999877929688
+          ]
+        },
+        {
+          "name": "fullB_hit",
+          "facing": 240,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -9.609756469726562,
+            -167.70962524414062,
+            308.9087219238281,
+            514.9503173828125
+          ]
+        },
+        {
+          "name": "fullC",
+          "facing": 240,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -9.425010681152344,
+            -173.70001220703125,
+            303.14996337890625,
+            533.2999877929688
+          ]
+        },
+        {
+          "name": "fullC_hit",
+          "facing": 240,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -9.609756469726562,
+            -167.70962524414062,
+            308.9087219238281,
+            514.9503173828125
+          ]
+        },
+        {
+          "name": "threequarter",
+          "facing": 240,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -8.800003051757812,
+            -173.70001220703125,
+            304.3999938964844,
+            533.2999877929688
+          ]
+        },
+        {
+          "name": "threequarter_hit",
+          "facing": 240,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -9.219749450683594,
+            -168.1373291015625,
+            318.44073486328125,
+            516.2604370117188
+          ]
+        },
+        {
+          "name": "half",
+          "facing": 240,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -9.425010681152344,
+            -97.32500457763672,
+            303.14996337890625,
+            380.54998779296875
+          ]
+        },
+        {
+          "name": "half_hit",
+          "facing": 240,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -9.810523986816406,
+            -93.35261535644531,
+            315.16717529296875,
+            365.0811462402344
+          ]
+        },
+        {
+          "name": "onequarter",
+          "facing": 240,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -0.5250015258789062,
+            -93.25,
+            320.95001220703125,
+            388.70001220703125
+          ]
+        },
+        {
+          "name": "onequarter_hit",
+          "facing": 240,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -0.5597457885742188,
+            -86.91687774658203,
+            334.4661865234375,
+            362.4139404296875
+          ]
+        },
+        {
+          "name": "broken",
+          "facing": 240,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -9.174999237060547,
+            -3.5374984741210938,
+            258.04998779296875,
+            192.97499084472656
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            -1.8134918212890625,
+            -31.52677345275879,
+            181.68563842773438,
+            152.1028289794922
+          ]
+        },
+        {
+          "name": "fullA",
+          "facing": 15,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            3.8875045776367188,
+            -177.07501220703125,
+            255.3249969482422,
+            537.3500366210938
+          ]
+        },
+        {
+          "name": "fullA_hit",
+          "facing": 15,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            3.9556541442871094,
+            -170.96849060058594,
+            260.17523193359375,
+            518.8609619140625
+          ]
+        },
+        {
+          "name": "fullB",
+          "facing": 15,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            3.8875045776367188,
+            -177.07501220703125,
+            255.3249969482422,
+            537.3500366210938
+          ]
+        },
+        {
+          "name": "fullB_hit",
+          "facing": 15,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            3.9556541442871094,
+            -170.96849060058594,
+            260.17523193359375,
+            518.8609619140625
+          ]
+        },
+        {
+          "name": "fullC",
+          "facing": 15,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            3.8875045776367188,
+            -177.07501220703125,
+            255.3249969482422,
+            537.3500366210938
+          ]
+        },
+        {
+          "name": "fullC_hit",
+          "facing": 15,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            3.9556541442871094,
+            -170.96849060058594,
+            260.17523193359375,
+            518.8609619140625
+          ]
+        },
+        {
+          "name": "threequarter",
+          "facing": 15,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            3.8875045776367188,
+            -175.67501831054688,
+            255.3249969482422,
+            544.1500244140625
+          ]
+        },
+        {
+          "name": "threequarter_hit",
+          "facing": 15,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            4.052978515625,
+            -170.11312866210938,
+            267.1020812988281,
+            526.7637939453125
+          ]
+        },
+        {
+          "name": "half",
+          "facing": 15,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            3.8875045776367188,
+            -105.45001220703125,
+            255.3249969482422,
+            385.20001220703125
+          ]
+        },
+        {
+          "name": "half_hit",
+          "facing": 15,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            4.029716491699219,
+            -101.35060119628906,
+            265.44635009765625,
+            369.5421447753906
+          ]
+        },
+        {
+          "name": "onequarter",
+          "facing": 15,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            3.8875045776367188,
+            -100.32501220703125,
+            255.3249969482422,
+            397.45001220703125
+          ]
+        },
+        {
+          "name": "onequarter_hit",
+          "facing": 15,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            4.0385894775390625,
+            -93.91918182373047,
+            266.0775146484375,
+            370.57220458984375
+          ]
+        },
+        {
+          "name": "broken",
+          "facing": 15,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            0.26250457763671875,
+            -6.049995422363281,
+            248.0749969482422,
+            183.3000030517578
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "wall_segment",
+          "frames": 15
+        }
+      ],
+      "extra_builds": [
+        {
+          "source": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\wall_stone.zip",
+          "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\wall_stone\\wall_stone_build"
+        }
+      ]
+    },
+    "waterpump": {
+      "source_prefab": "waterpump",
+      "package": "boat_waterpump.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\boat_waterpump.zip",
+      "source_sha256": "7562f70ad3276baccc46f7351bc667092a90f9fcdfe4b768c8e6f9b94fd9b6ae",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\waterpump",
+      "bank": "boat_waterpump",
+      "build": "boat_waterpump",
+      "members": {
+        "anim.bin": {
+          "bytes": 24056,
+          "sha256": "a994d691af57faaadd0b39fe40d6bd38d32018bdc62f2e5cd3e143258f71d298"
+        },
+        "atlas-0.tex": {
+          "bytes": 699206,
+          "sha256": "6902c94c885c4920003e92fb96e99d079ae698b29689acd7270008e6ccfd6bbe"
+        },
+        "build.bin": {
+          "bytes": 9213,
+          "sha256": "4ae21fcb06b74ee918d7eb65dea240d9bc097fa1b30bbbc0c8d10d77be29078f"
+        }
+      },
+      "clips": [
+        {
+          "name": "ta",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 4,
+          "seconds": 0.13333333333333333,
+          "first_bounds": [
+            4.606086730957031,
+            -136.52500915527344,
+            245.33204650878906,
+            346.1499938964844
+          ]
+        },
+        {
+          "name": "place",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 22,
+          "seconds": 0.7333333333333333,
+          "first_bounds": [
+            2.033731460571289,
+            -282.8335876464844,
+            114.01466369628906,
+            328.79461669921875
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 2,
+          "seconds": 0.06666666666666667,
+          "first_bounds": [
+            4.606086730957031,
+            -136.52500915527344,
+            245.33204650878906,
+            346.1499938964844
+          ]
+        },
+        {
+          "name": "use_pre",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 10,
+          "seconds": 0.3333333333333333,
+          "first_bounds": [
+            4.606067657470703,
+            -136.5249786376953,
+            245.332275390625,
+            346.1499328613281
+          ]
+        },
+        {
+          "name": "use_loop",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 20,
+          "seconds": 0.6666666666666666,
+          "first_bounds": [
+            -9.018569946289062,
+            -120.52501678466797,
+            274.8836975097656,
+            314.1500244140625
+          ]
+        },
+        {
+          "name": "use_pst",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 22,
+          "seconds": 0.7333333333333333,
+          "first_bounds": [
+            -9.018569946289062,
+            -121.0250473022461,
+            274.88397216796875,
+            315.15008544921875
+          ]
+        },
+        {
+          "name": "burnt",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 10,
+          "seconds": 0.3333333333333333,
+          "first_bounds": [
+            -2.224994659423828,
+            -94.18093872070312,
+            150.85000610351562,
+            261.4618835449219
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "waterpump_shad",
+          "frames": 1
+        },
+        {
+          "name": "fish9_head_spin",
+          "frames": 3
+        },
+        {
+          "name": "waterspray_parts",
+          "frames": 6
+        },
+        {
+          "name": "waterpump_parts",
+          "frames": 1
+        },
+        {
+          "name": "pump_lever",
+          "frames": 2
+        },
+        {
+          "name": "burnt_pump",
+          "frames": 2
+        }
+      ],
+      "extra_builds": []
+    },
+    "decor_chair_classic": {
+      "source_prefab": "decor_chair_classic",
+      "package": "wood_chair.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\wood_chair.zip",
+      "source_sha256": "1f99aab7c3ab64952d9dea2dc9a2006db31d9f5dad4a32af006b8c7cfec13669",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\decor_chair_classic",
+      "bank": "wood_chair",
+      "build": "stone_chair",
+      "members": {
+        "anim.bin": {
+          "bytes": 25891,
+          "sha256": "e1a2afdccb412290f46f11222359a032973a633affd99efcf2c97356f4d83bdc"
+        },
+        "atlas-0.tex": {
+          "bytes": 349660,
+          "sha256": "3dbbb4d6cd143ad3e261af9976bd01f8dbed0a4a702b084f1c5f7a9452544390"
+        },
+        "build.bin": {
+          "bytes": 4817,
+          "sha256": "e7f745ba14ea21bf6e200bd083352e1ca7a782a9b5f3fe8ded066da776e28afa"
+        }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "facing": 5,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -4.7649078369140625,
+            -114.83749389648438,
+            171.60617065429688,
+            258.42498779296875
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 8,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -1.9249992370605469,
+            -112.6875,
+            171.85000610351562,
+            255.125
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 2,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -0.2999992370605469,
+            -103.77500915527344,
+            164.10000610351562,
+            235.29998779296875
+          ]
+        },
+        {
+          "name": "burnt",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -4.7649078369140625,
+            -101.9749984741211,
+            171.60617065429688,
+            233.4499969482422
+          ]
+        },
+        {
+          "name": "place",
+          "facing": 5,
+          "fps": 30.0,
+          "frames": 15,
+          "seconds": 0.5,
+          "first_bounds": [
+            -2.1695327758789062,
+            -13.176190376281738,
+            102.05266571044922,
+            45.296592712402344
+          ]
+        },
+        {
+          "name": "place",
+          "facing": 8,
+          "fps": 30.0,
+          "frames": 15,
+          "seconds": 0.5,
+          "first_bounds": [
+            -1.776397705078125,
+            -8.009203910827637,
+            152.19644165039062,
+            29.08982276916504
+          ]
+        },
+        {
+          "name": "place",
+          "facing": 2,
+          "fps": 30.0,
+          "frames": 15,
+          "seconds": 0.5,
+          "first_bounds": [
+            -0.23774337768554688,
+            -5.702466011047363,
+            143.60812377929688,
+            36.432212829589844
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 5,
+          "fps": 30.0,
+          "frames": 9,
+          "seconds": 0.3,
+          "first_bounds": [
+            -19.741409301757812,
+            -116.20208740234375,
+            201.55917358398438,
+            261.1541442871094
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 8,
+          "fps": 30.0,
+          "frames": 9,
+          "seconds": 0.3,
+          "first_bounds": [
+            -19.999107360839844,
+            -120.36557006835938,
+            194.07321166992188,
+            270.48114013671875
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 2,
+          "fps": 30.0,
+          "frames": 9,
+          "seconds": 0.3,
+          "first_bounds": [
+            -24.036720275878906,
+            -110.93980407714844,
+            202.1484375,
+            249.62960815429688
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "chair01_parts",
+          "frames": 7
+        },
+        {
+          "name": "chair01_leg",
+          "frames": 4
+        }
+      ],
+      "extra_builds": [
+        {
+          "source": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\stone_chair.zip",
+          "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\decor_chair_classic\\stone_chair_build"
+        }
+      ]
+    },
+    "decor_chair_rocking": {
+      "source_prefab": "decor_chair_rocking",
+      "package": "hermit_chair_rocking.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\hermit_chair_rocking.zip",
+      "source_sha256": "166623b758a392e2e6b0ffeefd5c736c27570fa4e598e8f38c24ec28ca7b9e3e",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\decor_chair_rocking",
+      "bank": "hermit_chair_rocking",
+      "build": "hermit_chair_rocking",
+      "members": {
+        "anim.bin": {
+          "bytes": 29725,
+          "sha256": "fa9f496b76fdf61f03258224659424c13eab9d92ca67c082ab484084fc2426d0"
+        },
+        "atlas-0.tex": {
+          "bytes": 699206,
+          "sha256": "86c639ecd4f50f03d9501672691821faf9a71a68eea13eca8f020b33791b0321"
+        },
+        "build.bin": {
+          "bytes": 10097,
+          "sha256": "ff841bced580db49314101b918d3fa66216b22e39e0c4f71881d2157f3908203"
+        }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 4,
+          "seconds": 0.13333333333333333,
+          "first_bounds": [
+            -29.482711791992188,
+            -238.56149291992188,
+            337.4194641113281,
+            601.9376831054688
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 9,
+          "seconds": 0.3,
+          "first_bounds": [
+            -29.482711791992188,
+            -238.56149291992188,
+            337.4194641113281,
+            601.9376831054688
+          ]
+        },
+        {
+          "name": "broken",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 4,
+          "seconds": 0.13333333333333333,
+          "first_bounds": [
+            -29.482711791992188,
+            -238.56149291992188,
+            337.4194641113281,
+            601.9376831054688
+          ]
+        },
+        {
+          "name": "place",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 14,
+          "seconds": 0.4666666666666667,
+          "first_bounds": [
+            -29.482711791992188,
+            -238.56149291992188,
+            337.4194641113281,
+            601.9376831054688
+          ]
+        },
+        {
+          "name": "rocking_pre",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 16,
+          "seconds": 0.5333333333333333,
+          "first_bounds": [
+            -29.482711791992188,
+            -238.56149291992188,
+            337.4194641113281,
+            601.9376831054688
+          ]
+        },
+        {
+          "name": "rocking_loop",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 50,
+          "seconds": 1.6666666666666667,
+          "first_bounds": [
+            -29.482711791992188,
+            -238.56149291992188,
+            337.4194641113281,
+            601.9376831054688
+          ]
+        },
+        {
+          "name": "rocking_pst",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 13,
+          "seconds": 0.43333333333333335,
+          "first_bounds": [
+            -29.482711791992188,
+            -238.56149291992188,
+            337.4194641113281,
+            601.9376831054688
+          ]
+        },
+        {
+          "name": "burnt",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -5.4375,
+            -113.89999389648438,
+            255.47500610351562,
+            302.5999755859375
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "boundingboxforskins",
+          "frames": 1
+        },
+        {
+          "name": "chair_parts",
+          "frames": 9
+        }
+      ],
+      "extra_builds": []
+    },
+    "decor_table_round": {
+      "source_prefab": "decor_table_round",
+      "package": "wood_table.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\wood_table.zip",
+      "source_sha256": "6e2c2a24c2ba74247b06ffce4a11a2ec9bae5bc2bbafbb81c6c0e4f9022a044c",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\decor_table_round",
+      "bank": "wood_table",
+      "build": "stone_table_round",
+      "members": {
+        "anim.bin": {
+          "bytes": 35841,
+          "sha256": "ac69073f42461421caf4bccf64a157e9492d57faeebc4c806adfe1360e724baa"
+        }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "facing": 2,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -0.02500152587890625,
+            -106.62545776367188,
+            378.3499755859375,
+            347.75091552734375
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 8,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -0.02500152587890625,
+            -105.02545928955078,
+            378.3499755859375,
+            350.950927734375
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 5,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            -0.02500152587890625,
+            -106.62545776367188,
+            378.3499755859375,
+            347.75091552734375
+          ]
+        },
+        {
+          "name": "idle",
+          "facing": 240,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            0.0,
+            -120.80046081542969,
+            445.0,
+            319.4009094238281
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 2,
+          "fps": 30.0,
+          "frames": 9,
+          "seconds": 0.3,
+          "first_bounds": [
+            5.2061004638671875,
+            -106.62545013427734,
+            388.81219482421875,
+            347.75103759765625
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 8,
+          "fps": 30.0,
+          "frames": 9,
+          "seconds": 0.3,
+          "first_bounds": [
+            5.2061004638671875,
+            -105.02545166015625,
+            388.81219482421875,
+            350.9510498046875
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 5,
+          "fps": 30.0,
+          "frames": 9,
+          "seconds": 0.3,
+          "first_bounds": [
+            5.2061004638671875,
+            -106.62545013427734,
+            388.81219482421875,
+            347.75103759765625
+          ]
+        },
+        {
+          "name": "hit",
+          "facing": 240,
+          "fps": 30.0,
+          "frames": 9,
+          "seconds": 0.3,
+          "first_bounds": [
+            20.221031188964844,
+            -120.80049133300781,
+            448.14324951171875,
+            319.4009704589844
+          ]
+        },
+        {
+          "name": "burnt",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            7.575004577636719,
+            -89.44999694824219,
+            393.54998779296875,
+            256.6999816894531
+          ]
+        },
+        {
+          "name": "proxy",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 1,
+          "seconds": 0.03333333333333333,
+          "first_bounds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "place",
+          "facing": 2,
+          "fps": 30.0,
+          "frames": 20,
+          "seconds": 0.6666666666666666,
+          "first_bounds": [
+            -0.679779052734375,
+            -297.95758056640625,
+            324.71905517578125,
+            173.91256713867188
+          ]
+        },
+        {
+          "name": "place",
+          "facing": 8,
+          "fps": 30.0,
+          "frames": 20,
+          "seconds": 0.6666666666666666,
+          "first_bounds": [
+            -0.840789794921875,
+            -297.00262451171875,
+            325.04107666015625,
+            175.82247924804688
+          ]
+        },
+        {
+          "name": "place",
+          "facing": 5,
+          "fps": 30.0,
+          "frames": 20,
+          "seconds": 0.6666666666666666,
+          "first_bounds": [
+            -0.679779052734375,
+            -297.95758056640625,
+            324.71905517578125,
+            173.91256713867188
+          ]
+        },
+        {
+          "name": "place",
+          "facing": 240,
+          "fps": 30.0,
+          "frames": 20,
+          "seconds": 0.6666666666666666,
+          "first_bounds": [
+            -0.3249969482421875,
+            -297.458740234375,
+            16.89984130859375,
+            78.03173828125
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "leg02",
+          "frames": 1
+        },
+        {
+          "name": "table01",
+          "frames": 1
+        },
+        {
+          "name": "ground",
+          "frames": 1
+        }
+      ],
+      "extra_builds": [
+        {
+          "source": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\stone_table_round.zip",
+          "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\decor_table_round\\stone_table_round_build"
+        }
+      ]
+    },
+    "chesspiece_bishop": {
+      "source_prefab": "chesspiece_bishop",
+      "package": "chesspiece.zip",
+      "source_path": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\chesspiece.zip",
+      "source_sha256": "67ee70cd52fdecc0cdc298b313f1157407d4a0f0c41b2081d008e1e8e0a402ee",
+      "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\chesspiece_bishop",
+      "bank": "chesspiece",
+      "build": "swap_chesspiece_bishop_stone",
+      "members": {
+        "anim.bin": {
+          "bytes": 2232,
+          "sha256": "ab1f858a34666c0027d150fc69e55d2059333356d273405776004f6fd9aa3530"
+        }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 5,
+          "seconds": 0.16666666666666666,
+          "first_bounds": [
+            -11.249992370605469,
+            -357.17498779296875,
+            481.699951171875,
+            815.25
+          ]
+        },
+        {
+          "name": "jiggle",
+          "facing": 255,
+          "fps": 30.0,
+          "frames": 28,
+          "seconds": 0.9333333333333333,
+          "first_bounds": [
+            -11.250007629394531,
+            -357.17498779296875,
+            481.699951171875,
+            815.25
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "name": "swap_body",
+          "frames": 6
+        }
+      ],
+      "extra_builds": [
+        {
+          "source": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\data\\anim\\swap_chesspiece_bishop_stone.zip",
+          "directory": "D:\\Steam\\steamapps\\common\\Don't Starve Together\\mods\\stella\\tools\\stella_decor\\work\\references_20261103_125113_af9fea\\chesspiece_bishop\\swap_chesspiece_bishop_stone_build"
+        }
+      ]
+    }
+  },
+  "required_clips": {
+    "decor": [
+      "idle"
+    ],
+    "light": [
+      "idle",
+      "idle_off",
+      "idle_on"
+    ],
+    "fence": [
+      "hit",
+      "idle"
+    ],
+    "storage": [
+      "closed",
+      "closing",
+      "hit",
+      "idle",
+      "open",
+      "opening"
+    ],
+    "gate": [
+      "closed",
+      "closing",
+      "hit_closed",
+      "hit_open",
+      "idle",
+      "opened",
+      "opening"
+    ]
+  },
+  "limitations": [
+    "Single input PNG is one registered sprite, not independently hinged/layered artwork.",
+    "Gate opening/closing are synthesized between original poses because fence_gate has no transition clips.",
+    "Catalog conceptual chair/table references are mapped to actual stone/hermit chair/table packages."
+  ]
+}

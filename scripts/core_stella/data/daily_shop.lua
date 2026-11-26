@@ -1,0 +1,280 @@
+local M={revision=1,items={},by_prefab={},regular={},skip_card="stella_task_skip_card"}
+M.rarities={
+    common={name="日常",colour={.30,.43,.35,1}},
+    fine={name="精选",colour={.22,.44,.58,1}},
+    rare={name="稀有",colour={.48,.29,.62,1}},
+    precious={name="珍藏",colour={.66,.39,.10,1}},
+}
+local function Add(rarity,price,lo,hi,names)
+    for _,name in ipairs(names)do
+        local item={prefab=name,rarity=rarity,price=price,stock_min=lo,stock_max=hi}
+        M.items[#M.items+1]=item;M.regular[#M.regular+1]=item;M.by_prefab[name]=item
+    end
+end
+
+Add("common",2,10,20,{
+    "ash","cutgrass","feather_crow","feather_robin","feather_robin_winter",
+    "flint","guano","log","nitre","poop",
+    "rocks","twigs",
+})
+Add("common",5,10,20,{
+    "acorn","acorn_cooked","ancientfruit_nightvision","ancientfruit_nightvision_cooked","asparagus",
+    "asparagus_seeds","asparagussoup","bananapop","barnacle","barnacle_cooked",
+    "batnose","batnose_cooked","batwing","batwing_cooked","berries",
+    "berries_cooked","berries_juicy","berries_juicy_cooked","bird_egg","bird_egg_cooked",
+    "blue_cap","blue_cap_cooked","butterflywings","cactus_flower","cactus_meat",
+    "cactus_meat_cooked","carrot","carrot_cooked","carrot_seeds","cave_banana",
+    "cave_banana_cooked","cookedmonstermeat","cookedsmallmeat","corn_cooked","corn_seeds",
+    "crumbs","cutlichen","dock_kit","dragonfruit","dragonfruit_cooked",
+    "dragonfruit_seeds","drumstick","drumstick_cooked","durian_seeds","eel",
+    "eel_cooked","eggplant_seeds","fence_electric_item","fence_gate_item","fence_item",
+    "fence_rotator","fig","fig_cooked","firenettles","firenettles_dried",
+    "fishmeat_small","fishmeat_small_cooked","fishmeat_small_dried","foliage","foliage_dried",
+    "forgetmelots","forgetmelots_dried","froglegs","froglegs_cooked","frozenbananadaiquiri",
+    "garlic","garlic_cooked","garlic_seeds","goatmilk","green_cap",
+    "green_cap_cooked","halloweencandy_1","halloweencandy_10","halloweencandy_11","halloweencandy_12",
+    "halloweencandy_13","halloweencandy_14","halloweencandy_2","halloweencandy_3","halloweencandy_4",
+    "halloweencandy_5","halloweencandy_6","halloweencandy_7","halloweencandy_8","halloweencandy_9",
+    "halloweenpotion_bravery_large","halloweenpotion_bravery_small","halloweenpotion_health_large","halloweenpotion_health_small","halloweenpotion_sanity_large",
+    "halloweenpotion_sanity_small","hermitcrabtea_firenettles","hermitcrabtea_foliage","hermitcrabtea_forgetmelots","hermitcrabtea_moon_tree_blossom",
+    "hermitcrabtea_petals","hermitcrabtea_petals_evil","hermitcrabtea_succulent_picked","hermitcrabtea_tillweed","honey",
+    "ice","ipecacsyrup","kelp","kelp_cooked","kelp_dried",
+    "lightbulb","manrabbit_tail","milkywhites","mitegland","monstermeat",
+    "monstermeat_dried","moon_cap","moon_cap_cooked","moon_tree_blossom","moon_tree_blossom_dried",
+    "moonbutterflywings","mutator_dropper","mutator_healer","mutator_hider","mutator_moon",
+    "mutator_spitter","mutator_warrior","mutator_water","onion","onion_cooked",
+    "onion_seeds","pepper","pepper_cooked","pepper_seeds","petals",
+    "petals_dried","petals_evil","petals_evil_dried","phlegm","pigskin",
+    "plantmeat","plantmeat_cooked","pomegranate","pomegranate_cooked","pomegranate_seeds",
+    "pondeel","pondfish","potato","potato_seeds","powcake",
+    "pumpkin_seeds","red_cap","red_cap_cooked","rock_avocado_fruit_ripe","rock_avocado_fruit_ripe_cooked",
+    "rottenegg","seeds","seeds_cooked","shroombait","slurper_pelt",
+    "smallmeat","smallmeat_dried","spoiled_fish","spoiled_fish_small","spoiled_food",
+    "stella_rose_flower","succulent_picked","succulent_picked_dried","tillweed","tillweed_dried",
+    "tomato","tomato_cooked","tomato_seeds","trailmix","turf_archive",
+    "turf_beard_rug","turf_carpetfloor","turf_carpetfloor2","turf_cave","turf_checkerfloor",
+    "turf_cotl_brick","turf_cotl_gold","turf_deciduous","turf_desertdirt","turf_dragonfly",
+    "turf_forest","turf_fungus","turf_fungus_green","turf_fungus_moon","turf_fungus_red",
+    "turf_grass","turf_marsh","turf_meteor","turf_monkey_ground","turf_mosaic_blue",
+    "turf_mosaic_grey","turf_mosaic_red","turf_mud","turf_pebblebeach","turf_road",
+    "turf_rocky","turf_ruinsbrick","turf_ruinsbrick_glow","turf_ruinstiles","turf_ruinstiles_glow",
+    "turf_ruinstrim","turf_ruinstrim_glow","turf_savanna","turf_shellbeach","turf_sinkhole",
+    "turf_underrock","turf_woodfloor","wagpunk_floor_kit","wall_dreadstone_item","wall_hay_item",
+    "wall_moonrock_item","wall_ruins_item","wall_scrap_item","wall_stone_item","wall_wood_item",
+    "watermelon","watermelon_cooked","watermelon_seeds","watermelonicle","wetgoop",
+    "wintersfeastfuel","wobster_sheller_dead","wobster_sheller_dead_cooked","woby_treat","wormlight_lesser",
+    "wx78_foodbrick",
+})
+Add("common",6,10,20,{
+    "fx_stella_orange","stella_coffee_fruit","stella_wheat",
+})
+Add("common",8,10,20,{
+    "ancientfruit_gem","antliontrinket","bandage","bandage_butterflywings","bathbomb",
+    "beardhair","bedroll_straw","beefalofeed","beefalotreat","beefalowool",
+    "beeswax","blackflag","boards","boneshard","bootleg",
+    "bundlewrap","charcoal","compost","compostwrap","cookiecuttershell",
+    "coolant","coontail","cotl_trinket","cutreeds","cutstone",
+    "driftwood_log","dug_bananabush","dug_berrybush","dug_berrybush2","dug_berrybush_juicy",
+    "dug_grass","dug_marsh_bush","dug_monkeytail","dug_rock_avocado_bush","dug_sapling",
+    "dug_sapling_moon","dug_trap_starfish","dustmeringue","feather_canary","featherpencil",
+    "firecrackers","fireflies","fossil_piece","furtuft","fx_stella_orange_cooked",
+    "gelblob_bottle","giftwrap","goldnugget","gunpowder","halloweenpotion_embers",
+    "halloweenpotion_moon","halloweenpotion_sparks","healingsalve","healingsalve_acid","healingsalve_fumarole",
+    "hermithouse_ornament","honeycomb","houndstooth","leif_idol","lifeinjector",
+    "lightninggoathorn","livingtree_root","lucky_goldnugget","lureplantbulb","marble",
+    "marblebean","messagebottleempty","moonglass","moonrocknugget","mosquitofertilizer",
+    "mosquitomermsalve","mosquitosack","oceanfishingbobber_ball","oceanfishingbobber_canary","oceanfishingbobber_crow",
+    "oceanfishingbobber_goose","oceanfishingbobber_malbatross","oceanfishingbobber_oval","oceanfishingbobber_robin","oceanfishingbobber_robin_winter",
+    "oceanfishinglure_hermit_drowsy","oceanfishinglure_hermit_heavy","oceanfishinglure_hermit_rain","oceanfishinglure_hermit_snow","oceanfishinglure_spinner_blue",
+    "oceanfishinglure_spinner_green","oceanfishinglure_spinner_red","oceanfishinglure_spoon_blue","oceanfishinglure_spoon_green","oceanfishinglure_spoon_red",
+    "palmcone_scale","palmcone_seed","papyrus","pig_coin","pig_token",
+    "pinecone","refined_dust","rock_avocado_fruit","rock_avocado_fruit_sprout","rope",
+    "saltrock","sewing_tape","silk","slingshotammo_freeze","slingshotammo_gelblob",
+    "slingshotammo_honey","slingshotammo_poop","slurtle_shellpieces","slurtleslime","spice_chili",
+    "spice_garlic","spice_salt","spice_sugar","spidereggsack","spidergland",
+    "spore_medium","spore_small","spore_tall","steelwool","stinger",
+    "tentaclespots","thulecite_pieces","tillweedsalve","townportaltalisman","transistor",
+    "trap_fumarole","treegrowthsolution","twiggy_nut","wagdrone_parts","wagpunk_bits",
+    "waterplant_planter","waxpaper","willow_ember","wortox_soul",
+})
+Add("fine",16,4,10,{
+    "abigail_flower","asparagus_cooked","backpack","balloon","balloonparty",
+    "balloons_empty","balloonspeed","bananajuice","barnaclepita","beef_bell",
+    "beemine","bernie_inactive","bluemooneye","boatpatch_kelp","bunnystew",
+    "butterflymuffin","californiaroll","candybag","carpentry_blade_moonglass","ceviche",
+    "chester_eyebone","chestupgrade_stacksize","cookbook","cookedmeat","corn",
+    "deck_of_cards","decor_centerpiece","decor_flowervase","decor_lamp","decor_pictureframe",
+    "decor_portraitframe","deer_antler1","deer_antler2","deer_antler3","desiccant",
+    "desiccantboosted","dragonchilisalad","durian","durian_cooked","eggplant",
+    "eggplant_cooked","elixir_container","figatoni","figkabab","fishmeat",
+    "fishmeat_cooked","fishmeat_dried","fishtacos","frogfishbowl","frogglebunwich",
+    "frognewton","fruitflyfruit","fruitmedley","gazpacho","glommerflower",
+    "glowberrymousse","grass_umbrella","graveurn","greenmooneye","guacamole",
+    "heatrock","hermit_cracked_pearl","hermithouse_laundry_shorts","hermithouse_laundry_socks","honeynuggets",
+    "hotchili","hutch_fishbowl","icepack","jammypreserves","justeggs",
+    "kabobs","lantern","lavae_cocoon","lavae_egg","lavae_tooth",
+    "leafloaf","leafymeatburger","mashedpotatoes","meat","meat_dried",
+    "megaflare","messagebottle","miniboatlantern","miniflare","mitegland_cooked",
+    "monsterlasagna","moonrockcrater","moonrockidol","moonrockseed","mosquitomusk",
+    "nightmare_timepiece","nightmarepie","nonslipgrit","nonslipgritboosted","oceantreenut",
+    "orangemooneye","pepperpopper","phonograph","piggyback","playing_card",
+    "potato_cooked","potatosack","potatosouffle","potatotornado","pumpkin",
+    "pumpkin_cooked","pumpkincarver1","pumpkincarver2","pumpkincarver3","pumpkincookie",
+    "purplemooneye","ratatouille","razor","record","redlantern",
+    "redmooneye","reskin_tool","reviver","salsa","security_pulse_cage",
+    "seedpouch","shadow_beef_bell","shell_cluster","shroomcake","singingshell_octave3",
+    "singingshell_octave4","singingshell_octave5","slingshot_band_mimic","slingshot_band_pigskin","slingshot_band_tentacle",
+    "slingshot_frame_bone","slingshot_frame_gems","slingshot_frame_wagpunk","slingshot_handle_jelly","slingshot_handle_silk",
+    "slingshot_handle_sticky","slingshot_handle_voidcloth","slingshotammo_container","slingshotmodkit","soil_amender",
+    "spicepack","stuffedeggplant","supertacklecontainer","tacklecontainer","taffy",
+    "tallbirdegg","tallbirdegg_cooked","tallbirdegg_cracked","thurible","trunk_summer",
+    "trunk_winter","umbrella","unagi","veggieomlet","vegstinger",
+    "voltgoatjelly","wagstaff_containment_note","wagstaff_electricity_note","wagstaff_energy_note","wagstaff_materials_note",
+    "wagstaff_mutations_note","wagstaff_thermal_note","walking_stick","waxwelljournal","wereitem_beaver",
+    "wereitem_goose","wereitem_moose","wetpouch","winona_remote","winona_telebrella",
+    "wormlight","wx78_gestalttrapper","wx78_moduleremover",
+})
+Add("fine",24,4,10,{
+    "anchor_item","ancienttree_gem_sapling_item","ancienttree_nightvision_sapling_item","boat_ancient_item","boat_bumper_crabking_kit",
+    "boat_bumper_kelp_kit","boat_bumper_shell_kit","boat_cannon_kit","boat_grass_item","boat_item",
+    "boat_magnet_beacon","boat_magnet_kit","boat_rotator_kit","boatpatch","deerclopseyeball_sentryward_kit",
+    "dock_woodposts_item","flotationcushion","gelblob_storage_kit","hermitcrab_relocation_kit","lunar_forge_kit",
+    "lunarplant_kit","mast_item","mast_malbatross_item","mastupgrade_lamp_item","mastupgrade_lightningrod_item",
+    "minisign_item","ocean_trawler_kit","portableblender_item","portablecookpot_item","portablefirepit_item",
+    "portablespicer_item","rope_bridge_kit","shadow_forge_kit","spider_healer_item","steeringwheel_item",
+    "stella_potion_hunger","wagpunkbits_kit","wx78_scanner_item",
+})
+Add("fine",28,4,10,{
+    "antlionhat","archive_resonator_item","armor_bramble","armor_carrotlure","armor_sanity",
+    "armorgrass","armormarble","armorslurper","armorsnurtleshell","armorwood",
+    "axe","balloonhat","balloonvest","bat_bosscorpsehat","batbat",
+    "batnosehat","beargervest","bedroll_furry","beefalohat","beeswax_spray",
+    "berrysauce","bibingka","birdtrap","blowdart_fire","blowdart_sleep",
+    "blue_mushroomhat","boomerang","brush","bugnet","bullkelp_root",
+    "bushhat","cabbagerolls","cane","catcoonhat","chum",
+    "compass","cookiecutterhat","cutless","deserthat","dragonbodyhat",
+    "dragonheadhat","dragontailhat","dumbbell","dumbbell_bluegem","dumbbell_gem",
+    "dumbbell_golden","dumbbell_heat","dumbbell_marble","dumbbell_redgem","earmuffshat",
+    "eyebrellahat","eyemaskhat","farm_hoe","farm_plow_item","featherfan",
+    "featherhat","fertilizer","festivefish","firepen","firestaff",
+    "fishingrod","flowerhat","footballhat","fumarole_farm_hoe","fumaroleaxe",
+    "fumarolehammer","fumarolepickaxe","fumaroleshovel","gestalt_cage","ghostflowerhat",
+    "gnarwail_horn","goggleshat","golden_farm_hoe","goldenaxe","goldenpickaxe",
+    "goldenpitchfork","goldenshovel","gravy","green_mushroomhat","greenstaff",
+    "hammer","hawaiianshirt","hermitcrab_shell","horn","icehat",
+    "icestaff","inspectacleshat","kelphat","latkes","lighter",
+    "lucy","lutefisk","merm_tool","merm_tool_upgraded","mermarmorhat",
+    "mermarmorupgradedhat","mermhat","minerhat","minifan","molehat",
+    "monkey_mediumhat","monkey_smallhat","moon_mushroomhat","moonglassaxe","moonstorm_goggleshat",
+    "mulleddrink","multitool_axe_pickaxe","nightstick","nutrientsgoggleshat","oar",
+    "oar_driftwood","oceanfishingrod","onemanband","orangestaff","panettone",
+    "pavlova","pickaxe","pickledherring","pitchfork","plantregistryhat",
+    "pocket_scale","polishcookie","polly_rogershat","portabletent_item","premiumwateringcan",
+    "pumpkinhat","pumpkinpie","queen_torch","rabbithat","rabbitkingspear",
+    "raincoat","rainhat","red_mushroomhat","reflectivevest","roastturkey",
+    "roseglasseshat","saddle_basic","saddle_race","saddle_war","saddle_wathgrithr",
+    "saddlehorn","salty_doghat","scrap_monoclehat","scraphat","sewing_kit",
+    "shovel","sleepbomb","slingshot","slingshotammo_gold","slingshotammo_rock",
+    "slingshotammo_scrapfeather","slingshotammo_slow","slingshotammo_stinger","slurtlehat","snowball_item",
+    "soil_amender_fermented","spear","spear_wathgrithr","spear_wathgrithr_lightning","spider_repellent",
+    "spider_whistle","spiderden_bedazzler","spiderhat","strawhat","stuffing",
+    "sweatervest","sweetpotato","tamales","telestaff","thulecitebugnet",
+    "tophat","torch","tourtiere","trap","trap_bramble",
+    "trap_teeth","trident","trunkvest_summer","trunkvest_winter","wagpunkhat",
+    "walterhat","waterballoon","wateringcan","watermelonhat","wathgrithr_improvedhat",
+    "wathgrithrhat","whip","winterhat","witchbroom","wolfgang_whistle",
+    "woodcarvedhat","wortox_nabbag","wortox_souljar","wurt_swampitem_lunar","wurt_swampitem_shadow",
+    "wx78_drone_zap_remote",
+})
+Add("fine",30,4,10,{
+    "baconeggs","barnaclestuffedfishhead","barnaclinguine","bonesoup","bonestew",
+    "honeyham","meatballs","monstertartare","stella_potion_health","turkeydinner",
+})
+Add("rare",70,1,4,{
+    "ancienttree_seed","battlesong_container","battlesong_durability","battlesong_fireresistance","battlesong_healthgain",
+    "battlesong_instant_panic","battlesong_instant_revive","battlesong_instant_taunt","battlesong_lunaraligned","battlesong_sanityaura",
+    "battlesong_sanitygain","battlesong_shadowaligned","bearger_fur","bluegem","book_bees",
+    "book_birds","book_brimstone","book_fire","book_fish","book_horticulture",
+    "book_horticulture_upgraded","book_light","book_light_upgraded","book_moon","book_rain",
+    "book_research_station","book_silviculture","book_sleep","book_temperature","book_tentacles",
+    "book_web","deerclops_eyeball","dragon_scales","dreadstone","gears",
+    "ghostflower","ghostlyelixir_attack","ghostlyelixir_fastregen","ghostlyelixir_lunar","ghostlyelixir_retaliation",
+    "ghostlyelixir_revive","ghostlyelixir_shadow","ghostlyelixir_shield","ghostlyelixir_slowregen","ghostlyelixir_speed",
+    "glommerwings","goose_feather","greengem","horrorfuel","livinglog",
+    "lunarplant_husk","malbatross_feather","malbatross_feathered_weave","moonglass_charged","nightmarefuel",
+    "orangegem","pocketwatch_dismantler","pocketwatch_heal","pocketwatch_parts","pocketwatch_portal",
+    "pocketwatch_recall","pocketwatch_revive","pocketwatch_warp","purebrilliance","purplegem",
+    "redgem","royal_jelly","shadowheart","shroom_skin","thulecite",
+    "voidcloth","walrus_tusk","wx78module_bee","wx78module_chess","wx78module_cold",
+    "wx78module_digestion","wx78module_heat","wx78module_light",
+})
+Add("rare",75,1,4,{
+    "barnaclesushi","butter","cookedmandrake","dragonpie","fishsticks",
+    "flowersalad","freshfruitcrepes","glommerfuel","icecream","jellybean",
+    "koalefig_trunk","leafymeatsouffle","lobsterbisque","lobsterdinner","mandrake",
+    "mandrakesoup","meatysalad","moqueca","perogies","seafoodgumbo",
+    "surfnturf","sweettea","talleggs","trunk_cooked","waffles",
+})
+Add("rare",80,1,4,{
+    "stella_potion_speed",
+})
+Add("rare",90,1,4,{
+    "armor_rocky","armordreadstone","beehat","blowdart_yellow","dreadstonehat",
+    "hambat","lunarplanthat","mosquitobomb","oar_monkey","pumpkin_bomb",
+    "shieldofterror","slingshotammo_gunpowder","slingshotammo_marble","slingshotammo_moonglass","slingshotammo_thulecite",
+    "stella_potion_float","stella_potion_invisible","tentaclespike","voidclothhat","waterplant_bomb",
+    "wathgrithr_shield",
+})
+Add("rare",100,1,4,{
+    "amulet","blueamulet","greenamulet","malbatross_beak","orangeamulet",
+    "purpleamulet","stella_nongsuo","stella_potion_power","stella_potion_starlight","walrushat",
+})
+Add("rare",120,1,4,{
+    "stella_potion_lucky","stella_potion_thunder",
+})
+Add("precious",280,1,1,{
+    "alterguardianhat","alterguardianhatshard","armor_lunarplant","armor_lunarplant_husk","armor_voidcloth",
+    "armordragonfly","armorruins","armorskeleton","armorwagpunk","beargerfur_sack",
+    "bomb_lunarplant","eyeturret_item","hermit_pearl","hivehat","klaussackkey",
+    "krampus_sack","lunar_seed","minotaurhorn","opalpreciousgem","opalstaff",
+    "panflute","rabbitkinghorn","ruinshat","saddle_shadow","shadowheart_infused",
+    "skeletonhat","spear_wathgrithr_lightning_charged","staff_lunarplant","staff_tornado","voidcloth_boomerang",
+    "voidcloth_kit","voidcloth_umbrella","wagboss_robot_constructionsite_kit","wagboss_robot_creation_parts","wortox_reviver",
+})
+Add("precious",350,1,1,{
+    "stella_potion_eternal_life",
+})
+Add("precious",450,1,1,{
+    "blowdart_pipe","cannonball_rock_item","glasscutter","houndstooth_blowpipe","king_cane",
+    "nightsword","pickaxe_lunarplant","pocketwatch_weapon","ruins_bat","shadow_battleaxe",
+    "shovel_lunarplant","slingshotammo_dreadstone","slingshotammo_horrorfuel","slingshotammo_lunarplanthusk","slingshotammo_purebrilliance",
+    "sword_lunarplant","vault_compass","voidcloth_scythe",
+})
+Add("precious",700,1,1,{
+    "stella_kuorong",
+})
+Add("precious",750,1,1,{
+    "stella_amulet","stella_hat",
+})
+Add("precious",800,1,1,{
+    "stella_fork","stella_knife",
+})
+Add("precious",850,1,1,{
+    "stella_hammer","stella_hat2",
+})
+Add("precious",900,1,1,{
+    "stella_book","stella_staff","stella_sword",
+})
+Add("precious",1000,1,1,{
+    "stella_armor","stella_backpack","stella_gun",
+})
+Add("precious",1200,1,1,{
+    "stella_gezhixing_bow","stella_gezhixing_sword",
+})
+Add("precious",1500,1,1,{
+    "stella_hourglass",
+})
+
+local card={prefab=M.skip_card,rarity="rare",price=120,stock_min=1,stock_max=3,special=true}
+M.items[#M.items+1]=card;M.by_prefab[card.prefab]=card
+return M

@@ -1,0 +1,6 @@
+<Atlas>
+  <Texture filename="stella_decor_ruyi_knot_rack.tex" />
+  <Elements>
+    <Element name="stella_decor_ruyi_knot_rack.tex" u1="0.00781250" u2="0.99218750" v1="0.00781250" v2="0.99218750" />
+  </Elements>
+</Atlas>

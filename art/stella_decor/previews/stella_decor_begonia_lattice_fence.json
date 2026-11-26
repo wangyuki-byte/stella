@@ -1,0 +1,427 @@
+{
+  "prefab": "stella_decor_begonia_lattice_fence",
+  "bytes": 533798,
+  "build_version": 6,
+  "anim_version": 4,
+  "texture": {
+    "compression": 2,
+    "mips": [
+      {
+        "width": 2048,
+        "height": 2048,
+        "pitch": 8192,
+        "size": 4194304
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "pitch": 4096,
+        "size": 1048576
+      },
+      {
+        "width": 512,
+        "height": 512,
+        "pitch": 2048,
+        "size": 262144
+      },
+      {
+        "width": 256,
+        "height": 256,
+        "pitch": 1024,
+        "size": 65536
+      },
+      {
+        "width": 128,
+        "height": 128,
+        "pitch": 512,
+        "size": 16384
+      },
+      {
+        "width": 64,
+        "height": 64,
+        "pitch": 256,
+        "size": 4096
+      },
+      {
+        "width": 32,
+        "height": 32,
+        "pitch": 128,
+        "size": 1024
+      },
+      {
+        "width": 16,
+        "height": 16,
+        "pitch": 64,
+        "size": 256
+      },
+      {
+        "width": 8,
+        "height": 8,
+        "pitch": 32,
+        "size": 64
+      },
+      {
+        "width": 4,
+        "height": 4,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 2,
+        "height": 2,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 1,
+        "height": 1,
+        "pitch": 16,
+        "size": 16
+      }
+    ],
+    "header_size": 128
+  },
+  "textures": [
+    {
+      "compression": 2,
+      "mips": [
+        {
+          "width": 2048,
+          "height": 2048,
+          "pitch": 8192,
+          "size": 4194304
+        },
+        {
+          "width": 1024,
+          "height": 1024,
+          "pitch": 4096,
+          "size": 1048576
+        },
+        {
+          "width": 512,
+          "height": 512,
+          "pitch": 2048,
+          "size": 262144
+        },
+        {
+          "width": 256,
+          "height": 256,
+          "pitch": 1024,
+          "size": 65536
+        },
+        {
+          "width": 128,
+          "height": 128,
+          "pitch": 512,
+          "size": 16384
+        },
+        {
+          "width": 64,
+          "height": 64,
+          "pitch": 256,
+          "size": 4096
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "pitch": 128,
+          "size": 1024
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "pitch": 64,
+          "size": 256
+        },
+        {
+          "width": 8,
+          "height": 8,
+          "pitch": 32,
+          "size": 64
+        },
+        {
+          "width": 4,
+          "height": 4,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 2,
+          "height": 2,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 1,
+          "height": 1,
+          "pitch": 16,
+          "size": 16
+        }
+      ],
+      "header_size": 128
+    }
+  ],
+  "atlas_pages": 1,
+  "positive_winding": true,
+  "clips": [
+    {
+      "name": "idle",
+      "facing": 8,
+      "fps": 30.0,
+      "frames": 2,
+      "seconds": 0.06666666666666667,
+      "first_bounds": [
+        0.0,
+        -140.0,
+        270.8074645996094,
+        280.0
+      ]
+    },
+    {
+      "name": "idle",
+      "facing": 192,
+      "fps": 30.0,
+      "frames": 2,
+      "seconds": 0.06666666666666667,
+      "first_bounds": [
+        0.0,
+        -140.0,
+        270.8074645996094,
+        280.0
+      ]
+    },
+    {
+      "name": "idle",
+      "facing": 5,
+      "fps": 30.0,
+      "frames": 2,
+      "seconds": 0.06666666666666667,
+      "first_bounds": [
+        0.0,
+        -140.0,
+        270.8074645996094,
+        280.0
+      ]
+    },
+    {
+      "name": "idle",
+      "facing": 48,
+      "fps": 30.0,
+      "frames": 2,
+      "seconds": 0.06666666666666667,
+      "first_bounds": [
+        0.0,
+        -140.0,
+        270.8074645996094,
+        280.0
+      ]
+    },
+    {
+      "name": "idle",
+      "facing": 2,
+      "fps": 30.0,
+      "frames": 2,
+      "seconds": 0.06666666666666667,
+      "first_bounds": [
+        0.0,
+        -140.0,
+        270.8074645996094,
+        280.0
+      ]
+    },
+    {
+      "name": "hit",
+      "facing": 8,
+      "fps": 30.0,
+      "frames": 5,
+      "seconds": 0.16666666666666666,
+      "first_bounds": [
+        2.386169672012329,
+        -140.0,
+        275.5798034667969,
+        280.0
+      ]
+    },
+    {
+      "name": "hit",
+      "facing": 192,
+      "fps": 30.0,
+      "frames": 5,
+      "seconds": 0.16666666666666666,
+      "first_bounds": [
+        2.435302734375,
+        -140.0,
+        275.6780700683594,
+        280.0
+      ]
+    },
+    {
+      "name": "hit",
+      "facing": 5,
+      "fps": 30.0,
+      "frames": 5,
+      "seconds": 0.16666666666666666,
+      "first_bounds": [
+        1.6854852437973022,
+        -140.0,
+        274.1784362792969,
+        280.0
+      ]
+    },
+    {
+      "name": "hit",
+      "facing": 48,
+      "fps": 30.0,
+      "frames": 5,
+      "seconds": 0.16666666666666666,
+      "first_bounds": [
+        2.123413562774658,
+        -140.0,
+        275.0542907714844,
+        280.0
+      ]
+    },
+    {
+      "name": "hit",
+      "facing": 2,
+      "fps": 30.0,
+      "frames": 5,
+      "seconds": 0.16666666666666666,
+      "first_bounds": [
+        0.0,
+        -140.0,
+        270.8074645996094,
+        280.0
+      ]
+    }
+  ],
+  "kind": "fence",
+  "world_height": 280,
+  "geometry": {
+    "crop": [
+      16,
+      16,
+      1106,
+      1143
+    ],
+    "width": 1090,
+    "height": 1127,
+    "anchor": [
+      561.0,
+      1143
+    ],
+    "states": 1,
+    "symbol": 3030429586,
+    "atlas_pages": 1,
+    "layered": false,
+    "state_bounds": [
+      [
+        16,
+        16,
+        1106,
+        1143
+      ]
+    ],
+    "symbol_bounds": {
+      "furniture": [
+        -545.0,
+        -1127.0,
+        545.0,
+        0.0
+      ]
+    }
+  },
+  "source_rgba_sha256": "3c18e4dcb4ce28963545ac711cf3c5a5d72d3ce8ec6ff8fb80a35b1a2e4f507c",
+  "open_rgba_sha256": null,
+  "provenance": [
+    {
+      "clip": "idle",
+      "source_package": "fence.zip",
+      "source_clip": "idle",
+      "source_facing": 8,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "hit",
+      "source_package": "fence.zip",
+      "source_clip": "hit",
+      "source_facing": 8,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "idle",
+      "source_package": "fence.zip",
+      "source_clip": "idle",
+      "source_facing": 8,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "idle",
+      "source_package": "fence.zip",
+      "source_clip": "idle",
+      "source_facing": 192,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "idle",
+      "source_package": "fence.zip",
+      "source_clip": "idle",
+      "source_facing": 5,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "idle",
+      "source_package": "fence.zip",
+      "source_clip": "idle",
+      "source_facing": 48,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "idle",
+      "source_package": "fence.zip",
+      "source_clip": "idle",
+      "source_facing": 2,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "hit",
+      "source_package": "fence.zip",
+      "source_clip": "hit",
+      "source_facing": 8,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "hit",
+      "source_package": "fence.zip",
+      "source_clip": "hit",
+      "source_facing": 192,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "hit",
+      "source_package": "fence.zip",
+      "source_clip": "hit",
+      "source_facing": 5,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "hit",
+      "source_package": "fence.zip",
+      "source_clip": "hit",
+      "source_facing": 48,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "hit",
+      "source_package": "fence.zip",
+      "source_clip": "hit",
+      "source_facing": 2,
+      "mode": "single_sprite_affine_retarget"
+    }
+  ],
+  "single_sprite_retarget": true,
+  "state_visual": false,
+  "state_mode": "static",
+  "rig_source": null,
+  "limitations": []
+}

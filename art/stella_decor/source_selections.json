@@ -1,0 +1,12 @@
+{
+  "stella_decor_cloud_step_beacon": {
+    "source": "art/stella_decor/runs/20261103-131151-048387/003-stella_decor_cloud_step_beacon/generated.png",
+    "crop": [480, 0, 940, 768],
+    "reason": "The genuine API image returned three separate full instances; keep only the complete central lantern tower. The original generated PNG is retained unchanged."
+  },
+  "stella_decor_grape_swing_arbor": {
+    "source": "art/stella_decor/runs/20261103-131151-048387/009-stella_decor_grape_swing_arbor/generated.png",
+    "crop": [75, 0, 745, 768],
+    "reason": "The genuine API image returned two separate views; keep only the complete left-hand swing arbor. The original generated PNG is retained unchanged."
+  }
+}

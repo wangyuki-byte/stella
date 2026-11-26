@@ -1,0 +1,429 @@
+{
+  "prefab": "stella_decor_lotus_orb_cabinet",
+  "bytes": 3938253,
+  "build_version": 6,
+  "anim_version": 4,
+  "texture": {
+    "compression": 2,
+    "mips": [
+      {
+        "width": 4096,
+        "height": 2048,
+        "pitch": 16384,
+        "size": 8388608
+      },
+      {
+        "width": 2048,
+        "height": 1024,
+        "pitch": 8192,
+        "size": 2097152
+      },
+      {
+        "width": 1024,
+        "height": 512,
+        "pitch": 4096,
+        "size": 524288
+      },
+      {
+        "width": 512,
+        "height": 256,
+        "pitch": 2048,
+        "size": 131072
+      },
+      {
+        "width": 256,
+        "height": 128,
+        "pitch": 1024,
+        "size": 32768
+      },
+      {
+        "width": 128,
+        "height": 64,
+        "pitch": 512,
+        "size": 8192
+      },
+      {
+        "width": 64,
+        "height": 32,
+        "pitch": 256,
+        "size": 2048
+      },
+      {
+        "width": 32,
+        "height": 16,
+        "pitch": 128,
+        "size": 512
+      },
+      {
+        "width": 16,
+        "height": 8,
+        "pitch": 64,
+        "size": 128
+      },
+      {
+        "width": 8,
+        "height": 4,
+        "pitch": 32,
+        "size": 32
+      },
+      {
+        "width": 4,
+        "height": 2,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 2,
+        "height": 1,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 1,
+        "height": 1,
+        "pitch": 16,
+        "size": 16
+      }
+    ],
+    "header_size": 138
+  },
+  "textures": [
+    {
+      "compression": 2,
+      "mips": [
+        {
+          "width": 4096,
+          "height": 2048,
+          "pitch": 16384,
+          "size": 8388608
+        },
+        {
+          "width": 2048,
+          "height": 1024,
+          "pitch": 8192,
+          "size": 2097152
+        },
+        {
+          "width": 1024,
+          "height": 512,
+          "pitch": 4096,
+          "size": 524288
+        },
+        {
+          "width": 512,
+          "height": 256,
+          "pitch": 2048,
+          "size": 131072
+        },
+        {
+          "width": 256,
+          "height": 128,
+          "pitch": 1024,
+          "size": 32768
+        },
+        {
+          "width": 128,
+          "height": 64,
+          "pitch": 512,
+          "size": 8192
+        },
+        {
+          "width": 64,
+          "height": 32,
+          "pitch": 256,
+          "size": 2048
+        },
+        {
+          "width": 32,
+          "height": 16,
+          "pitch": 128,
+          "size": 512
+        },
+        {
+          "width": 16,
+          "height": 8,
+          "pitch": 64,
+          "size": 128
+        },
+        {
+          "width": 8,
+          "height": 4,
+          "pitch": 32,
+          "size": 32
+        },
+        {
+          "width": 4,
+          "height": 2,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 2,
+          "height": 1,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 1,
+          "height": 1,
+          "pitch": 16,
+          "size": 16
+        }
+      ],
+      "header_size": 138
+    }
+  ],
+  "atlas_pages": 1,
+  "positive_winding": true,
+  "clips": [
+    {
+      "name": "idle",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 1,
+      "seconds": 0.03333333333333333,
+      "first_bounds": [
+        0.0,
+        -120.0,
+        228.3333282470703,
+        240.0
+      ]
+    },
+    {
+      "name": "closed",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 1,
+      "seconds": 0.03333333333333333,
+      "first_bounds": [
+        0.0,
+        -120.0,
+        228.3333282470703,
+        240.0
+      ]
+    },
+    {
+      "name": "opening",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 8,
+      "seconds": 0.26666666666666666,
+      "first_bounds": [
+        0.0,
+        -120.0,
+        228.3333282470703,
+        240.0
+      ]
+    },
+    {
+      "name": "open",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 1,
+      "seconds": 0.03333333333333333,
+      "first_bounds": [
+        0.0,
+        -117.5,
+        228.3333282470703,
+        235.0
+      ]
+    },
+    {
+      "name": "closing",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 8,
+      "seconds": 0.26666666666666666,
+      "first_bounds": [
+        0.0,
+        -117.5,
+        228.3333282470703,
+        235.0
+      ]
+    },
+    {
+      "name": "hit",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 13,
+      "seconds": 0.43333333333333335,
+      "first_bounds": [
+        6.06980037689209,
+        -116.077880859375,
+        246.6466064453125,
+        232.15576171875
+      ]
+    },
+    {
+      "name": "close",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 8,
+      "seconds": 0.26666666666666666,
+      "first_bounds": [
+        0.0,
+        -117.5,
+        228.3333282470703,
+        235.0
+      ]
+    },
+    {
+      "name": "place",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 25,
+      "seconds": 0.8333333333333334,
+      "first_bounds": [
+        0.0,
+        -120.0,
+        228.3333282470703,
+        240.0
+      ]
+    }
+  ],
+  "kind": "storage",
+  "world_height": 240,
+  "geometry": {
+    "crop": [
+      16,
+      16,
+      975,
+      1024
+    ],
+    "width": 959,
+    "height": 1008,
+    "anchor": [
+      495.5,
+      1024
+    ],
+    "states": 8,
+    "symbol": 3030429586,
+    "atlas_pages": 1,
+    "layered": false,
+    "state_bounds": [
+      [
+        16,
+        16,
+        975,
+        1024
+      ],
+      [
+        16,
+        16,
+        975,
+        1024
+      ],
+      [
+        16,
+        16,
+        975,
+        1024
+      ],
+      [
+        16,
+        16,
+        975,
+        1024
+      ],
+      [
+        16,
+        16,
+        975,
+        1024
+      ],
+      [
+        16,
+        16,
+        975,
+        1024
+      ],
+      [
+        16,
+        16,
+        975,
+        1024
+      ],
+      [
+        16,
+        37,
+        975,
+        1024
+      ]
+    ],
+    "symbol_bounds": {
+      "furniture": [
+        -479.5,
+        -1008.0,
+        479.5,
+        0.0
+      ]
+    }
+  },
+  "source_rgba_sha256": "b3e53000b850e370f1ef9cc3ca01a8b1c022306a0d996730fed3a8a5a70f918f",
+  "open_rgba_sha256": "a944e66bfaaa0937a7a93b86f688874914658608285cd44adcc16c762e43e7f6",
+  "provenance": [
+    {
+      "clip": "idle",
+      "source_package": "treasure_chest.zip",
+      "source_clip": "closed",
+      "source_facing": 255,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "closed",
+      "source_package": "treasure_chest.zip",
+      "source_clip": "closed",
+      "source_facing": 255,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "opening",
+      "source_package": "treasure_chest.zip",
+      "source_clip": "open",
+      "mode": "registered_local_cross_dissolve",
+      "effective_frames": 8
+    },
+    {
+      "clip": "open",
+      "source_package": "treasure_chest.zip",
+      "source_clip": "open",
+      "source_facing": 255,
+      "mode": "last_frame"
+    },
+    {
+      "clip": "closing",
+      "source_package": "treasure_chest.zip",
+      "source_clip": "close",
+      "mode": "registered_local_cross_dissolve",
+      "effective_frames": 8
+    },
+    {
+      "clip": "hit",
+      "source_package": "treasure_chest.zip",
+      "source_clip": "hit",
+      "source_facing": 255,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "close",
+      "source_package": "treasure_chest.zip",
+      "source_clip": "close",
+      "mode": "registered_local_cross_dissolve",
+      "effective_frames": 8
+    },
+    {
+      "clip": "place",
+      "source_package": "treasure_chest.zip",
+      "source_clip": "place",
+      "source_facing": 255,
+      "mode": "single_sprite_affine_retarget"
+    }
+  ],
+  "single_sprite_retarget": true,
+  "state_visual": true,
+  "state_mode": "registered_local_cross_dissolve",
+  "rig_source": null,
+  "limitations": [
+    "Registered-state transitions are local cross-dissolves, not independently hinged leaves."
+  ]
+}

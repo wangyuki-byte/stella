@@ -1,0 +1,2947 @@
+{
+  "book_base": {
+    "source": "A_book.png",
+    "sha256": "785b3cf2341579fc193025de826cb7cb220a21ee094fbaf9715d6b5b78cb4cad",
+    "crop": [
+      0,
+      0,
+      2048,
+      1280
+    ],
+    "size": [
+      1024,
+      640
+    ],
+    "atlas": "images/journal/book.xml",
+    "packed_xywh": [
+      0,
+      0,
+      2048,
+      1280
+    ]
+  },
+  "panel_wiki": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_24.png",
+    "sha256": "b6702bfee004f3533a409d5fdbd6239a9e23611ee7faea0fc21d4d467ee0704f",
+    "crop": [
+      71,
+      14,
+      562,
+      604
+    ],
+    "size": [
+      360,
+      500
+    ],
+    "atlas": "images/journal/panels.xml",
+    "packed_xywh": [
+      1724,
+      8,
+      720,
+      1000
+    ]
+  },
+  "panel_quest": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_24.png",
+    "sha256": "b6702bfee004f3533a409d5fdbd6239a9e23611ee7faea0fc21d4d467ee0704f",
+    "crop": [
+      666,
+      30,
+      1231,
+      626
+    ],
+    "size": [
+      410,
+      475
+    ],
+    "atlas": "images/journal/panels.xml",
+    "packed_xywh": [
+      2460,
+      8,
+      820,
+      950
+    ]
+  },
+  "panel_reforge": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_24.png",
+    "sha256": "b6702bfee004f3533a409d5fdbd6239a9e23611ee7faea0fc21d4d467ee0704f",
+    "crop": [
+      75,
+      624,
+      544,
+      1189
+    ],
+    "size": [
+      320,
+      460
+    ],
+    "atlas": "images/journal/panels.xml",
+    "packed_xywh": [
+      3296,
+      8,
+      640,
+      920
+    ]
+  },
+  "panel_comparison": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_24.png",
+    "sha256": "b6702bfee004f3533a409d5fdbd6239a9e23611ee7faea0fc21d4d467ee0704f",
+    "crop": [
+      569,
+      741,
+      1298,
+      1086
+    ],
+    "size": [
+      850,
+      510
+    ],
+    "atlas": "images/journal/panels.xml",
+    "packed_xywh": [
+      8,
+      8,
+      1700,
+      1020
+    ]
+  },
+  "tab": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_33.png",
+    "sha256": "b99ac97432913a884df51981460ef95f548c8defd5d99aee801da47d15910d78",
+    "crop": [
+      27,
+      188,
+      500,
+      409
+    ],
+    "size": [
+      208,
+      56
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      1200,
+      416,
+      112
+    ]
+  },
+  "button_primary": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_33.png",
+    "sha256": "b99ac97432913a884df51981460ef95f548c8defd5d99aee801da47d15910d78",
+    "crop": [
+      534,
+      240,
+      1012,
+      366
+    ],
+    "size": [
+      240,
+      40
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1188,
+      2366,
+      480,
+      80
+    ]
+  },
+  "button_secondary": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_33.png",
+    "sha256": "b99ac97432913a884df51981460ef95f548c8defd5d99aee801da47d15910d78",
+    "crop": [
+      1027,
+      238,
+      1462,
+      361
+    ],
+    "size": [
+      228,
+      40
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      504,
+      2570,
+      456,
+      80
+    ]
+  },
+  "button_small": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_33.png",
+    "sha256": "b99ac97432913a884df51981460ef95f548c8defd5d99aee801da47d15910d78",
+    "crop": [
+      1497,
+      241,
+      1747,
+      365
+    ],
+    "size": [
+      116,
+      28
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      3038,
+      232,
+      56
+    ]
+  },
+  "button_filter": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_33.png",
+    "sha256": "b99ac97432913a884df51981460ef95f548c8defd5d99aee801da47d15910d78",
+    "crop": [
+      82,
+      561,
+      369,
+      685
+    ],
+    "size": [
+      77,
+      28
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1496,
+      3038,
+      154,
+      56
+    ]
+  },
+  "button_page": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_33.png",
+    "sha256": "b99ac97432913a884df51981460ef95f548c8defd5d99aee801da47d15910d78",
+    "crop": [
+      477,
+      548,
+      799,
+      680
+    ],
+    "size": [
+      90,
+      30
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      780,
+      2946,
+      180,
+      60
+    ]
+  },
+  "button_icon": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_33.png",
+    "sha256": "b99ac97432913a884df51981460ef95f548c8defd5d99aee801da47d15910d78",
+    "crop": [
+      843,
+      486,
+      1151,
+      722
+    ],
+    "size": [
+      56,
+      56
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      872,
+      1328,
+      112,
+      112
+    ]
+  },
+  "title_plate": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_33.png",
+    "sha256": "b99ac97432913a884df51981460ef95f548c8defd5d99aee801da47d15910d78",
+    "crop": [
+      1203,
+      535,
+      1740,
+      689
+    ],
+    "size": [
+      224,
+      44
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      724,
+      2366,
+      448,
+      88
+    ]
+  },
+  "slot_item": {
+    "source": "ChatGPT 图像 2026年10月9日 19_24_13.png",
+    "sha256": "54af488e09c6f451df7069067de75c6b0eca7995b6762eb49e5e52e1483e4ccb",
+    "crop": [
+      144,
+      75,
+      501,
+      378
+    ],
+    "size": [
+      73,
+      73
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1146,
+      870,
+      146,
+      146
+    ]
+  },
+  "slot_detail": {
+    "source": "ChatGPT 图像 2026年10月9日 19_24_13.png",
+    "sha256": "54af488e09c6f451df7069067de75c6b0eca7995b6762eb49e5e52e1483e4ccb",
+    "crop": [
+      769,
+      72,
+      1101,
+      385
+    ],
+    "size": [
+      110,
+      110
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      800,
+      8,
+      220,
+      220
+    ]
+  },
+  "row_quest": {
+    "source": "ChatGPT 图像 2026年10月9日 19_24_13.png",
+    "sha256": "54af488e09c6f451df7069067de75c6b0eca7995b6762eb49e5e52e1483e4ccb",
+    "crop": [
+      19,
+      460,
+      619,
+      647
+    ],
+    "size": [
+      348,
+      51
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      1456,
+      696,
+      102
+    ]
+  },
+  "row_affix": {
+    "source": "ChatGPT 图像 2026年10月9日 19_24_13.png",
+    "sha256": "54af488e09c6f451df7069067de75c6b0eca7995b6762eb49e5e52e1483e4ccb",
+    "crop": [
+      633,
+      474,
+      1240,
+      636
+    ],
+    "size": [
+      320,
+      56
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1034,
+      1038,
+      640,
+      112
+    ]
+  },
+  "progress_track": {
+    "source": "ChatGPT 图像 2026年10月9日 19_24_13.png",
+    "sha256": "54af488e09c6f451df7069067de75c6b0eca7995b6762eb49e5e52e1483e4ccb",
+    "crop": [
+      38,
+      738,
+      621,
+      807
+    ],
+    "size": [
+      360,
+      16
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      518,
+      3110,
+      720,
+      32
+    ]
+  },
+  "progress_fill": {
+    "source": "ChatGPT 图像 2026年10月9日 19_24_13.png",
+    "sha256": "54af488e09c6f451df7069067de75c6b0eca7995b6762eb49e5e52e1483e4ccb",
+    "crop": [
+      666,
+      750,
+      1212,
+      794
+    ],
+    "size": [
+      344,
+      8
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      3214,
+      688,
+      16
+    ]
+  },
+  "selection_ring": {
+    "source": "ChatGPT 图像 2026年10月9日 19_24_13.png",
+    "sha256": "54af488e09c6f451df7069067de75c6b0eca7995b6762eb49e5e52e1483e4ccb",
+    "crop": [
+      153,
+      877,
+      501,
+      1198
+    ],
+    "size": [
+      73,
+      73
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      984,
+      870,
+      146,
+      146
+    ]
+  },
+  "divider": {
+    "source": "ChatGPT 图像 2026年10月9日 19_24_13.png",
+    "sha256": "54af488e09c6f451df7069067de75c6b0eca7995b6762eb49e5e52e1483e4ccb",
+    "crop": [
+      666,
+      1029,
+      1212,
+      1052
+    ],
+    "size": [
+      360,
+      8
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      3182,
+      720,
+      16
+    ]
+  },
+  "hud_book": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_54.png",
+    "sha256": "a22bee609a9be8ab9f22c6bd28bccc1a1aa424db7c3053247f22935b27e877bc",
+    "crop": [
+      23,
+      41,
+      354,
+      388
+    ],
+    "size": [
+      64,
+      64
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      170,
+      1038,
+      128,
+      128
+    ]
+  },
+  "icon_wiki": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_54.png",
+    "sha256": "a22bee609a9be8ab9f22c6bd28bccc1a1aa424db7c3053247f22935b27e877bc",
+    "crop": [
+      359,
+      104,
+      660,
+      353
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      120,
+      2034,
+      96,
+      96
+    ]
+  },
+  "icon_quest": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_54.png",
+    "sha256": "a22bee609a9be8ab9f22c6bd28bccc1a1aa424db7c3053247f22935b27e877bc",
+    "crop": [
+      662,
+      114,
+      948,
+      347
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1912,
+      1922,
+      96,
+      96
+    ]
+  },
+  "icon_reforge": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_54.png",
+    "sha256": "a22bee609a9be8ab9f22c6bd28bccc1a1aa424db7c3053247f22935b27e877bc",
+    "crop": [
+      979,
+      74,
+      1242,
+      357
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      2034,
+      96,
+      96
+    ]
+  },
+  "category_equip": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_54.png",
+    "sha256": "a22bee609a9be8ab9f22c6bd28bccc1a1aa424db7c3053247f22935b27e877bc",
+    "crop": [
+      62,
+      404,
+      344,
+      659
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      568,
+      1922,
+      96,
+      96
+    ]
+  },
+  "category_item": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_54.png",
+    "sha256": "a22bee609a9be8ab9f22c6bd28bccc1a1aa424db7c3053247f22935b27e877bc",
+    "crop": [
+      366,
+      410,
+      660,
+      659
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      792,
+      1922,
+      96,
+      96
+    ]
+  },
+  "category_build": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_54.png",
+    "sha256": "a22bee609a9be8ab9f22c6bd28bccc1a1aa424db7c3053247f22935b27e877bc",
+    "crop": [
+      660,
+      399,
+      942,
+      652
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      456,
+      1922,
+      96,
+      96
+    ]
+  },
+  "category_food": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_54.png",
+    "sha256": "a22bee609a9be8ab9f22c6bd28bccc1a1aa424db7c3053247f22935b27e877bc",
+    "crop": [
+      974,
+      425,
+      1242,
+      658
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      680,
+      1922,
+      96,
+      96
+    ]
+  },
+  "category_turf": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_54.png",
+    "sha256": "a22bee609a9be8ab9f22c6bd28bccc1a1aa424db7c3053247f22935b27e877bc",
+    "crop": [
+      48,
+      732,
+      339,
+      932
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1016,
+      1922,
+      96,
+      96
+    ]
+  },
+  "category_other": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_54.png",
+    "sha256": "a22bee609a9be8ab9f22c6bd28bccc1a1aa424db7c3053247f22935b27e877bc",
+    "crop": [
+      379,
+      715,
+      625,
+      939
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      904,
+      1922,
+      96,
+      96
+    ]
+  },
+  "quest_main": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_54.png",
+    "sha256": "a22bee609a9be8ab9f22c6bd28bccc1a1aa424db7c3053247f22935b27e877bc",
+    "crop": [
+      698,
+      675,
+      919,
+      943
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      456,
+      2146,
+      96,
+      96
+    ]
+  },
+  "quest_side": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_54.png",
+    "sha256": "a22bee609a9be8ab9f22c6bd28bccc1a1aa424db7c3053247f22935b27e877bc",
+    "crop": [
+      1007,
+      681,
+      1222,
+      946
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      568,
+      2146,
+      96,
+      96
+    ]
+  },
+  "quest_daily": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_54.png",
+    "sha256": "a22bee609a9be8ab9f22c6bd28bccc1a1aa424db7c3053247f22935b27e877bc",
+    "crop": [
+      57,
+      954,
+      316,
+      1196
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      344,
+      2146,
+      96,
+      96
+    ]
+  },
+  "status_ready": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_54.png",
+    "sha256": "a22bee609a9be8ab9f22c6bd28bccc1a1aa424db7c3053247f22935b27e877bc",
+    "crop": [
+      368,
+      976,
+      645,
+      1194
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1912,
+      2146,
+      96,
+      96
+    ]
+  },
+  "lock_closed": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_54.png",
+    "sha256": "a22bee609a9be8ab9f22c6bd28bccc1a1aa424db7c3053247f22935b27e877bc",
+    "crop": [
+      723,
+      968,
+      900,
+      1194
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      232,
+      2034,
+      96,
+      96
+    ]
+  },
+  "lock_open": {
+    "source": "ChatGPT 图像 2026年10月9日 19_20_54.png",
+    "sha256": "a22bee609a9be8ab9f22c6bd28bccc1a1aa424db7c3053247f22935b27e877bc",
+    "crop": [
+      1012,
+      963,
+      1233,
+      1194
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      904,
+      2034,
+      96,
+      96
+    ]
+  },
+  "arrow_left": {
+    "source": "ChatGPT 图像 2026年10月9日 19_21_16.png",
+    "sha256": "d0a7116b3657deac9c8c52b2deaed2d82846c4d3e3e9a9f863b93090e2c65eda",
+    "crop": [
+      77,
+      71,
+      315,
+      268
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      456,
+      1810,
+      96,
+      96
+    ]
+  },
+  "arrow_right": {
+    "source": "ChatGPT 图像 2026年10月9日 19_21_16.png",
+    "sha256": "d0a7116b3657deac9c8c52b2deaed2d82846c4d3e3e9a9f863b93090e2c65eda",
+    "crop": [
+      406,
+      74,
+      642,
+      269
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1128,
+      1810,
+      96,
+      96
+    ]
+  },
+  "arrow_up": {
+    "source": "ChatGPT 图像 2026年10月9日 19_21_16.png",
+    "sha256": "d0a7116b3657deac9c8c52b2deaed2d82846c4d3e3e9a9f863b93090e2c65eda",
+    "crop": [
+      740,
+      43,
+      946,
+      287
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1800,
+      1810,
+      96,
+      96
+    ]
+  },
+  "arrow_down": {
+    "source": "ChatGPT 图像 2026年10月9日 19_21_16.png",
+    "sha256": "d0a7116b3657deac9c8c52b2deaed2d82846c4d3e3e9a9f863b93090e2c65eda",
+    "crop": [
+      1088,
+      42,
+      1297,
+      281
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1768,
+      1692,
+      96,
+      96
+    ]
+  },
+  "close": {
+    "source": "ChatGPT 图像 2026年10月9日 19_21_16.png",
+    "sha256": "d0a7116b3657deac9c8c52b2deaed2d82846c4d3e3e9a9f863b93090e2c65eda",
+    "crop": [
+      81,
+      332,
+      289,
+      553
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1128,
+      1922,
+      96,
+      96
+    ]
+  },
+  "refresh": {
+    "source": "ChatGPT 图像 2026年10月9日 19_21_16.png",
+    "sha256": "d0a7116b3657deac9c8c52b2deaed2d82846c4d3e3e9a9f863b93090e2c65eda",
+    "crop": [
+      400,
+      331,
+      630,
+      556
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      680,
+      2146,
+      96,
+      96
+    ]
+  },
+  "pin": {
+    "source": "ChatGPT 图像 2026年10月9日 19_21_16.png",
+    "sha256": "d0a7116b3657deac9c8c52b2deaed2d82846c4d3e3e9a9f863b93090e2c65eda",
+    "crop": [
+      763,
+      338,
+      953,
+      553
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1688,
+      2034,
+      96,
+      96
+    ]
+  },
+  "reward": {
+    "source": "ChatGPT 图像 2026年10月9日 19_21_16.png",
+    "sha256": "d0a7116b3657deac9c8c52b2deaed2d82846c4d3e3e9a9f863b93090e2c65eda",
+    "crop": [
+      1075,
+      320,
+      1323,
+      569
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1352,
+      2146,
+      96,
+      96
+    ]
+  },
+  "scroll_track": {
+    "source": "ChatGPT 图像 2026年10月9日 19_21_16.png",
+    "sha256": "d0a7116b3657deac9c8c52b2deaed2d82846c4d3e3e9a9f863b93090e2c65eda",
+    "crop": [
+      156,
+      572,
+      212,
+      849
+    ],
+    "size": [
+      12,
+      330
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      8,
+      24,
+      660
+    ]
+  },
+  "scroll_handle": {
+    "source": "ChatGPT 图像 2026年10月9日 19_21_16.png",
+    "sha256": "d0a7116b3657deac9c8c52b2deaed2d82846c4d3e3e9a9f863b93090e2c65eda",
+    "crop": [
+      377,
+      660,
+      666,
+      762
+    ],
+    "size": [
+      28,
+      14
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1254,
+      3110,
+      56,
+      28
+    ]
+  },
+  "empty_placeholder": {
+    "source": "ChatGPT 图像 2026年10月9日 19_21_16.png",
+    "sha256": "d0a7116b3657deac9c8c52b2deaed2d82846c4d3e3e9a9f863b93090e2c65eda",
+    "crop": [
+      748,
+      604,
+      987,
+      837
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1800,
+      1922,
+      96,
+      96
+    ]
+  },
+  "status_available": {
+    "source": "ChatGPT 图像 2026年10月9日 19_21_16.png",
+    "sha256": "d0a7116b3657deac9c8c52b2deaed2d82846c4d3e3e9a9f863b93090e2c65eda",
+    "crop": [
+      1153,
+      599,
+      1239,
+      831
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1576,
+      2146,
+      96,
+      96
+    ]
+  },
+  "status_active": {
+    "source": "ChatGPT 图像 2026年10月9日 19_21_16.png",
+    "sha256": "d0a7116b3657deac9c8c52b2deaed2d82846c4d3e3e9a9f863b93090e2c65eda",
+    "crop": [
+      90,
+      871,
+      284,
+      1103
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1464,
+      2146,
+      96,
+      96
+    ]
+  },
+  "status_complete": {
+    "source": "ChatGPT 图像 2026年10月9日 19_21_16.png",
+    "sha256": "d0a7116b3657deac9c8c52b2deaed2d82846c4d3e3e9a9f863b93090e2c65eda",
+    "crop": [
+      408,
+      905,
+      659,
+      1080
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1688,
+      2146,
+      96,
+      96
+    ]
+  },
+  "status_cooldown": {
+    "source": "ChatGPT 图像 2026年10月9日 19_21_16.png",
+    "sha256": "d0a7116b3657deac9c8c52b2deaed2d82846c4d3e3e9a9f863b93090e2c65eda",
+    "crop": [
+      742,
+      872,
+      944,
+      1101
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1800,
+      2146,
+      96,
+      96
+    ]
+  },
+  "luck": {
+    "source": "ChatGPT 图像 2026年10月9日 19_21_16.png",
+    "sha256": "d0a7116b3657deac9c8c52b2deaed2d82846c4d3e3e9a9f863b93090e2c65eda",
+    "crop": [
+      1085,
+      872,
+      1312,
+      1098
+    ],
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1576,
+      2034,
+      96,
+      96
+    ]
+  },
+  "notice": {
+    "source": "ChatGPT 图像 2026年10月9日 19_24_05.png",
+    "sha256": "2ba35baec764a711ab4f91877ef60276f183444581fdc6d8dffe857627fdcaf7",
+    "crop": [
+      29,
+      85,
+      947,
+      311
+    ],
+    "size": [
+      480,
+      76
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      870,
+      960,
+      152
+    ]
+  },
+  "tracker_header": {
+    "source": "ChatGPT 图像 2026年10月9日 19_24_05.png",
+    "sha256": "2ba35baec764a711ab4f91877ef60276f183444581fdc6d8dffe857627fdcaf7",
+    "crop": [
+      1010,
+      121,
+      1744,
+      271
+    ],
+    "size": [
+      350,
+      46
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      724,
+      2258,
+      700,
+      92
+    ]
+  },
+  "tracker_row": {
+    "source": "ChatGPT 图像 2026年10月9日 19_24_05.png",
+    "sha256": "2ba35baec764a711ab4f91877ef60276f183444581fdc6d8dffe857627fdcaf7",
+    "crop": [
+      96,
+      426,
+      898,
+      550
+    ],
+    "size": [
+      350,
+      46
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      2366,
+      700,
+      92
+    ]
+  },
+  "tooltip": {
+    "source": "ChatGPT 图像 2026年10月9日 19_24_05.png",
+    "sha256": "2ba35baec764a711ab4f91877ef60276f183444581fdc6d8dffe857627fdcaf7",
+    "crop": [
+      977,
+      335,
+      1766,
+      615
+    ],
+    "size": [
+      350,
+      96
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1036,
+      8,
+      700,
+      192
+    ]
+  },
+  "luck_plate": {
+    "source": "ChatGPT 图像 2026年10月9日 19_24_05.png",
+    "sha256": "2ba35baec764a711ab4f91877ef60276f183444581fdc6d8dffe857627fdcaf7",
+    "crop": [
+      207,
+      669,
+      735,
+      816
+    ],
+    "size": [
+      160,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1432,
+      1692,
+      320,
+      96
+    ]
+  },
+  "tracker_focus": {
+    "source": "ChatGPT 图像 2026年10月9日 19_24_05.png",
+    "sha256": "2ba35baec764a711ab4f91877ef60276f183444581fdc6d8dffe857627fdcaf7",
+    "crop": [
+      972,
+      675,
+      1731,
+      825
+    ],
+    "size": [
+      350,
+      46
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      2258,
+      700,
+      92
+    ]
+  },
+  "decor_bear": {
+    "source": "ChatGPT 图像 2026年10月9日 19_23_53.png",
+    "sha256": "a8f6f832120f4191c5e32dd3c5761ca324ac110303f8f22ef62f857c214c813b",
+    "crop": [
+      158,
+      98,
+      782,
+      577
+    ],
+    "size": [
+      180,
+      130
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      48,
+      8,
+      360,
+      260
+    ]
+  },
+  "decor_rabbit": {
+    "source": "ChatGPT 图像 2026年10月9日 19_23_53.png",
+    "sha256": "a8f6f832120f4191c5e32dd3c5761ca324ac110303f8f22ef62f857c214c813b",
+    "crop": [
+      1027,
+      87,
+      1646,
+      575
+    ],
+    "size": [
+      180,
+      130
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      424,
+      8,
+      360,
+      260
+    ]
+  },
+  "decor_forest": {
+    "source": "ChatGPT 图像 2026年10月9日 19_23_53.png",
+    "sha256": "a8f6f832120f4191c5e32dd3c5761ca324ac110303f8f22ef62f857c214c813b",
+    "crop": [
+      38,
+      625,
+      928,
+      844
+    ],
+    "size": [
+      340,
+      85
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      704,
+      684,
+      680,
+      170
+    ]
+  },
+  "decor_botanical": {
+    "source": "ChatGPT 图像 2026年10月9日 19_23_53.png",
+    "sha256": "a8f6f832120f4191c5e32dd3c5761ca324ac110303f8f22ef62f857c214c813b",
+    "crop": [
+      965,
+      712,
+      1746,
+      842
+    ],
+    "size": [
+      340,
+      85
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      684,
+      680,
+      170
+    ]
+  },
+  "button_action": {
+    "derived_from": "button_primary",
+    "size": [
+      185,
+      38
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      474,
+      2854,
+      370,
+      76
+    ]
+  },
+  "button_decision": {
+    "derived_from": "button_secondary",
+    "size": [
+      225,
+      38
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1424,
+      2666,
+      450,
+      76
+    ]
+  },
+  "progress_thin": {
+    "derived_from": "progress_fill",
+    "size": [
+      260,
+      3
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      760,
+      3214,
+      520,
+      6
+    ]
+  },
+  "quest_track": {
+    "derived_from": "progress_track",
+    "size": [
+      350,
+      8
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      744,
+      3182,
+      700,
+      16
+    ]
+  },
+  "solid": {
+    "size": [
+      8,
+      8
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      736,
+      3214,
+      8,
+      8
+    ]
+  },
+  "blank": {
+    "size": [
+      8,
+      8
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      712,
+      3214,
+      8,
+      8
+    ]
+  },
+  "tab_outline": {
+    "derived_from": "tab",
+    "size": [
+      208,
+      56
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      1328,
+      416,
+      112
+    ]
+  },
+  "tab_focus": {
+    "derived_from": "tab",
+    "size": [
+      208,
+      56
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1304,
+      1200,
+      416,
+      112
+    ]
+  },
+  "tab_down": {
+    "derived_from": "tab",
+    "size": [
+      208,
+      56
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      872,
+      1200,
+      416,
+      112
+    ]
+  },
+  "tab_disabled": {
+    "derived_from": "tab",
+    "size": [
+      208,
+      56
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      440,
+      1200,
+      416,
+      112
+    ]
+  },
+  "tab_selected": {
+    "derived_from": "tab",
+    "size": [
+      208,
+      56
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      440,
+      1328,
+      416,
+      112
+    ]
+  },
+  "button_primary_outline": {
+    "derived_from": "button_primary",
+    "size": [
+      240,
+      40
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1496,
+      2474,
+      480,
+      80
+    ]
+  },
+  "button_primary_focus": {
+    "derived_from": "button_primary",
+    "size": [
+      240,
+      40
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1000,
+      2474,
+      480,
+      80
+    ]
+  },
+  "button_primary_down": {
+    "derived_from": "button_primary",
+    "size": [
+      240,
+      40
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      504,
+      2474,
+      480,
+      80
+    ]
+  },
+  "button_primary_disabled": {
+    "derived_from": "button_primary",
+    "size": [
+      240,
+      40
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      2474,
+      480,
+      80
+    ]
+  },
+  "button_primary_selected": {
+    "derived_from": "button_primary",
+    "size": [
+      240,
+      40
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      2570,
+      480,
+      80
+    ]
+  },
+  "button_secondary_outline": {
+    "derived_from": "button_secondary",
+    "size": [
+      228,
+      40
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      480,
+      2666,
+      456,
+      80
+    ]
+  },
+  "button_secondary_focus": {
+    "derived_from": "button_secondary",
+    "size": [
+      228,
+      40
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      2666,
+      456,
+      80
+    ]
+  },
+  "button_secondary_down": {
+    "derived_from": "button_secondary",
+    "size": [
+      228,
+      40
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1448,
+      2570,
+      456,
+      80
+    ]
+  },
+  "button_secondary_disabled": {
+    "derived_from": "button_secondary",
+    "size": [
+      228,
+      40
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      976,
+      2570,
+      456,
+      80
+    ]
+  },
+  "button_secondary_selected": {
+    "derived_from": "button_secondary",
+    "size": [
+      228,
+      40
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      952,
+      2666,
+      456,
+      80
+    ]
+  },
+  "button_small_outline": {
+    "derived_from": "button_small",
+    "size": [
+      116,
+      28
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1000,
+      3038,
+      232,
+      56
+    ]
+  },
+  "button_small_focus": {
+    "derived_from": "button_small",
+    "size": [
+      116,
+      28
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      752,
+      3038,
+      232,
+      56
+    ]
+  },
+  "button_small_down": {
+    "derived_from": "button_small",
+    "size": [
+      116,
+      28
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      504,
+      3038,
+      232,
+      56
+    ]
+  },
+  "button_small_disabled": {
+    "derived_from": "button_small",
+    "size": [
+      116,
+      28
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      256,
+      3038,
+      232,
+      56
+    ]
+  },
+  "button_small_selected": {
+    "derived_from": "button_small",
+    "size": [
+      116,
+      28
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1248,
+      3038,
+      232,
+      56
+    ]
+  },
+  "button_filter_outline": {
+    "derived_from": "button_filter",
+    "size": [
+      77,
+      28
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      178,
+      3110,
+      154,
+      56
+    ]
+  },
+  "button_filter_focus": {
+    "derived_from": "button_filter",
+    "size": [
+      77,
+      28
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      3110,
+      154,
+      56
+    ]
+  },
+  "button_filter_down": {
+    "derived_from": "button_filter",
+    "size": [
+      77,
+      28
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1836,
+      3038,
+      154,
+      56
+    ]
+  },
+  "button_filter_disabled": {
+    "derived_from": "button_filter",
+    "size": [
+      77,
+      28
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1666,
+      3038,
+      154,
+      56
+    ]
+  },
+  "button_filter_selected": {
+    "derived_from": "button_filter",
+    "size": [
+      77,
+      28
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      348,
+      3110,
+      154,
+      56
+    ]
+  },
+  "button_page_outline": {
+    "derived_from": "button_page",
+    "size": [
+      90,
+      30
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1564,
+      2946,
+      180,
+      60
+    ]
+  },
+  "button_page_focus": {
+    "derived_from": "button_page",
+    "size": [
+      90,
+      30
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1368,
+      2946,
+      180,
+      60
+    ]
+  },
+  "button_page_down": {
+    "derived_from": "button_page",
+    "size": [
+      90,
+      30
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1172,
+      2946,
+      180,
+      60
+    ]
+  },
+  "button_page_disabled": {
+    "derived_from": "button_page",
+    "size": [
+      90,
+      30
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      976,
+      2946,
+      180,
+      60
+    ]
+  },
+  "button_page_selected": {
+    "derived_from": "button_page",
+    "size": [
+      90,
+      30
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1760,
+      2946,
+      180,
+      60
+    ]
+  },
+  "button_icon_outline": {
+    "derived_from": "button_icon",
+    "size": [
+      56,
+      56
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1384,
+      1328,
+      112,
+      112
+    ]
+  },
+  "button_icon_focus": {
+    "derived_from": "button_icon",
+    "size": [
+      56,
+      56
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1256,
+      1328,
+      112,
+      112
+    ]
+  },
+  "button_icon_down": {
+    "derived_from": "button_icon",
+    "size": [
+      56,
+      56
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1128,
+      1328,
+      112,
+      112
+    ]
+  },
+  "button_icon_disabled": {
+    "derived_from": "button_icon",
+    "size": [
+      56,
+      56
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1000,
+      1328,
+      112,
+      112
+    ]
+  },
+  "button_icon_selected": {
+    "derived_from": "button_icon",
+    "size": [
+      56,
+      56
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1512,
+      1328,
+      112,
+      112
+    ]
+  },
+  "slot_item_outline": {
+    "derived_from": "slot_item",
+    "size": [
+      73,
+      73
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1794,
+      870,
+      146,
+      146
+    ]
+  },
+  "slot_item_focus": {
+    "derived_from": "slot_item",
+    "size": [
+      73,
+      73
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1632,
+      870,
+      146,
+      146
+    ]
+  },
+  "slot_item_down": {
+    "derived_from": "slot_item",
+    "size": [
+      73,
+      73
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1470,
+      870,
+      146,
+      146
+    ]
+  },
+  "slot_item_disabled": {
+    "derived_from": "slot_item",
+    "size": [
+      73,
+      73
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1308,
+      870,
+      146,
+      146
+    ]
+  },
+  "slot_item_selected": {
+    "derived_from": "slot_item",
+    "size": [
+      73,
+      73
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      1038,
+      146,
+      146
+    ]
+  },
+  "row_quest_outline": {
+    "derived_from": "row_quest",
+    "size": [
+      348,
+      51
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      1692,
+      696,
+      102
+    ]
+  },
+  "row_quest_focus": {
+    "derived_from": "row_quest",
+    "size": [
+      348,
+      51
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      720,
+      1574,
+      696,
+      102
+    ]
+  },
+  "row_quest_down": {
+    "derived_from": "row_quest",
+    "size": [
+      348,
+      51
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      1574,
+      696,
+      102
+    ]
+  },
+  "row_quest_disabled": {
+    "derived_from": "row_quest",
+    "size": [
+      348,
+      51
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      720,
+      1456,
+      696,
+      102
+    ]
+  },
+  "row_quest_selected": {
+    "derived_from": "row_quest",
+    "size": [
+      348,
+      51
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      720,
+      1692,
+      696,
+      102
+    ]
+  },
+  "hud_book_outline": {
+    "derived_from": "hud_book",
+    "size": [
+      64,
+      64
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      746,
+      1038,
+      128,
+      128
+    ]
+  },
+  "hud_book_focus": {
+    "derived_from": "hud_book",
+    "size": [
+      64,
+      64
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      602,
+      1038,
+      128,
+      128
+    ]
+  },
+  "hud_book_down": {
+    "derived_from": "hud_book",
+    "size": [
+      64,
+      64
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      458,
+      1038,
+      128,
+      128
+    ]
+  },
+  "hud_book_disabled": {
+    "derived_from": "hud_book",
+    "size": [
+      64,
+      64
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      314,
+      1038,
+      128,
+      128
+    ]
+  },
+  "hud_book_selected": {
+    "derived_from": "hud_book",
+    "size": [
+      64,
+      64
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      890,
+      1038,
+      128,
+      128
+    ]
+  },
+  "lock_closed_outline": {
+    "derived_from": "lock_closed",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      680,
+      2034,
+      96,
+      96
+    ]
+  },
+  "lock_closed_focus": {
+    "derived_from": "lock_closed",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      568,
+      2034,
+      96,
+      96
+    ]
+  },
+  "lock_closed_down": {
+    "derived_from": "lock_closed",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      456,
+      2034,
+      96,
+      96
+    ]
+  },
+  "lock_closed_disabled": {
+    "derived_from": "lock_closed",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      344,
+      2034,
+      96,
+      96
+    ]
+  },
+  "lock_closed_selected": {
+    "derived_from": "lock_closed",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      792,
+      2034,
+      96,
+      96
+    ]
+  },
+  "lock_open_outline": {
+    "derived_from": "lock_open",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1352,
+      2034,
+      96,
+      96
+    ]
+  },
+  "lock_open_focus": {
+    "derived_from": "lock_open",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1240,
+      2034,
+      96,
+      96
+    ]
+  },
+  "lock_open_down": {
+    "derived_from": "lock_open",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1128,
+      2034,
+      96,
+      96
+    ]
+  },
+  "lock_open_disabled": {
+    "derived_from": "lock_open",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1016,
+      2034,
+      96,
+      96
+    ]
+  },
+  "lock_open_selected": {
+    "derived_from": "lock_open",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1464,
+      2034,
+      96,
+      96
+    ]
+  },
+  "arrow_left_outline": {
+    "derived_from": "arrow_left",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      904,
+      1810,
+      96,
+      96
+    ]
+  },
+  "arrow_left_focus": {
+    "derived_from": "arrow_left",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      792,
+      1810,
+      96,
+      96
+    ]
+  },
+  "arrow_left_down": {
+    "derived_from": "arrow_left",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      680,
+      1810,
+      96,
+      96
+    ]
+  },
+  "arrow_left_disabled": {
+    "derived_from": "arrow_left",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      568,
+      1810,
+      96,
+      96
+    ]
+  },
+  "arrow_left_selected": {
+    "derived_from": "arrow_left",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1016,
+      1810,
+      96,
+      96
+    ]
+  },
+  "arrow_right_outline": {
+    "derived_from": "arrow_right",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1576,
+      1810,
+      96,
+      96
+    ]
+  },
+  "arrow_right_focus": {
+    "derived_from": "arrow_right",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1464,
+      1810,
+      96,
+      96
+    ]
+  },
+  "arrow_right_down": {
+    "derived_from": "arrow_right",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1352,
+      1810,
+      96,
+      96
+    ]
+  },
+  "arrow_right_disabled": {
+    "derived_from": "arrow_right",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1240,
+      1810,
+      96,
+      96
+    ]
+  },
+  "arrow_right_selected": {
+    "derived_from": "arrow_right",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1688,
+      1810,
+      96,
+      96
+    ]
+  },
+  "arrow_up_outline": {
+    "derived_from": "arrow_up",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      232,
+      1922,
+      96,
+      96
+    ]
+  },
+  "arrow_up_focus": {
+    "derived_from": "arrow_up",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      120,
+      1922,
+      96,
+      96
+    ]
+  },
+  "arrow_up_down": {
+    "derived_from": "arrow_up",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      1922,
+      96,
+      96
+    ]
+  },
+  "arrow_up_disabled": {
+    "derived_from": "arrow_up",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1912,
+      1810,
+      96,
+      96
+    ]
+  },
+  "arrow_up_selected": {
+    "derived_from": "arrow_up",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      344,
+      1922,
+      96,
+      96
+    ]
+  },
+  "arrow_down_outline": {
+    "derived_from": "arrow_down",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      232,
+      1810,
+      96,
+      96
+    ]
+  },
+  "arrow_down_focus": {
+    "derived_from": "arrow_down",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      120,
+      1810,
+      96,
+      96
+    ]
+  },
+  "arrow_down_down": {
+    "derived_from": "arrow_down",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      1810,
+      96,
+      96
+    ]
+  },
+  "arrow_down_disabled": {
+    "derived_from": "arrow_down",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1880,
+      1692,
+      96,
+      96
+    ]
+  },
+  "arrow_down_selected": {
+    "derived_from": "arrow_down",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      344,
+      1810,
+      96,
+      96
+    ]
+  },
+  "close_outline": {
+    "derived_from": "close",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1576,
+      1922,
+      96,
+      96
+    ]
+  },
+  "close_focus": {
+    "derived_from": "close",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1464,
+      1922,
+      96,
+      96
+    ]
+  },
+  "close_down": {
+    "derived_from": "close",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1352,
+      1922,
+      96,
+      96
+    ]
+  },
+  "close_disabled": {
+    "derived_from": "close",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1240,
+      1922,
+      96,
+      96
+    ]
+  },
+  "close_selected": {
+    "derived_from": "close",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1688,
+      1922,
+      96,
+      96
+    ]
+  },
+  "refresh_outline": {
+    "derived_from": "refresh",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1128,
+      2146,
+      96,
+      96
+    ]
+  },
+  "refresh_focus": {
+    "derived_from": "refresh",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1016,
+      2146,
+      96,
+      96
+    ]
+  },
+  "refresh_down": {
+    "derived_from": "refresh",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      904,
+      2146,
+      96,
+      96
+    ]
+  },
+  "refresh_disabled": {
+    "derived_from": "refresh",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      792,
+      2146,
+      96,
+      96
+    ]
+  },
+  "refresh_selected": {
+    "derived_from": "refresh",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1240,
+      2146,
+      96,
+      96
+    ]
+  },
+  "pin_outline": {
+    "derived_from": "pin",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      120,
+      2146,
+      96,
+      96
+    ]
+  },
+  "pin_focus": {
+    "derived_from": "pin",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      2146,
+      96,
+      96
+    ]
+  },
+  "pin_down": {
+    "derived_from": "pin",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1912,
+      2034,
+      96,
+      96
+    ]
+  },
+  "pin_disabled": {
+    "derived_from": "pin",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1800,
+      2034,
+      96,
+      96
+    ]
+  },
+  "pin_selected": {
+    "derived_from": "pin",
+    "size": [
+      48,
+      48
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      232,
+      2146,
+      96,
+      96
+    ]
+  },
+  "scroll_handle_outline": {
+    "derived_from": "scroll_handle",
+    "size": [
+      28,
+      14
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1542,
+      3110,
+      56,
+      28
+    ]
+  },
+  "scroll_handle_focus": {
+    "derived_from": "scroll_handle",
+    "size": [
+      28,
+      14
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1470,
+      3110,
+      56,
+      28
+    ]
+  },
+  "scroll_handle_down": {
+    "derived_from": "scroll_handle",
+    "size": [
+      28,
+      14
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1398,
+      3110,
+      56,
+      28
+    ]
+  },
+  "scroll_handle_disabled": {
+    "derived_from": "scroll_handle",
+    "size": [
+      28,
+      14
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1326,
+      3110,
+      56,
+      28
+    ]
+  },
+  "scroll_handle_selected": {
+    "derived_from": "scroll_handle",
+    "size": [
+      28,
+      14
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1614,
+      3110,
+      56,
+      28
+    ]
+  },
+  "button_action_outline": {
+    "derived_from": "button_action",
+    "size": [
+      185,
+      38
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      2946,
+      370,
+      76
+    ]
+  },
+  "button_action_focus": {
+    "derived_from": "button_action",
+    "size": [
+      185,
+      38
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1632,
+      2854,
+      370,
+      76
+    ]
+  },
+  "button_action_down": {
+    "derived_from": "button_action",
+    "size": [
+      185,
+      38
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1246,
+      2854,
+      370,
+      76
+    ]
+  },
+  "button_action_disabled": {
+    "derived_from": "button_action",
+    "size": [
+      185,
+      38
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      860,
+      2854,
+      370,
+      76
+    ]
+  },
+  "button_action_selected": {
+    "derived_from": "button_action",
+    "size": [
+      185,
+      38
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      394,
+      2946,
+      370,
+      76
+    ]
+  },
+  "button_decision_outline": {
+    "derived_from": "button_decision",
+    "size": [
+      225,
+      38
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      1406,
+      2762,
+      450,
+      76
+    ]
+  },
+  "button_decision_focus": {
+    "derived_from": "button_decision",
+    "size": [
+      225,
+      38
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      940,
+      2762,
+      450,
+      76
+    ]
+  },
+  "button_decision_down": {
+    "derived_from": "button_decision",
+    "size": [
+      225,
+      38
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      474,
+      2762,
+      450,
+      76
+    ]
+  },
+  "button_decision_disabled": {
+    "derived_from": "button_decision",
+    "size": [
+      225,
+      38
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      2762,
+      450,
+      76
+    ]
+  },
+  "button_decision_selected": {
+    "derived_from": "button_decision",
+    "size": [
+      225,
+      38
+    ],
+    "atlas": "images/journal/ui.xml",
+    "packed_xywh": [
+      8,
+      2854,
+      450,
+      76
+    ]
+  }
+}

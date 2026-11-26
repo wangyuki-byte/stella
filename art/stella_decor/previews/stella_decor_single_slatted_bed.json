@@ -1,0 +1,241 @@
+{
+  "prefab": "stella_decor_single_slatted_bed",
+  "bytes": 175056,
+  "build_version": 6,
+  "anim_version": 4,
+  "texture": {
+    "compression": 2,
+    "mips": [
+      {
+        "width": 1024,
+        "height": 1024,
+        "pitch": 4096,
+        "size": 1048576
+      },
+      {
+        "width": 512,
+        "height": 512,
+        "pitch": 2048,
+        "size": 262144
+      },
+      {
+        "width": 256,
+        "height": 256,
+        "pitch": 1024,
+        "size": 65536
+      },
+      {
+        "width": 128,
+        "height": 128,
+        "pitch": 512,
+        "size": 16384
+      },
+      {
+        "width": 64,
+        "height": 64,
+        "pitch": 256,
+        "size": 4096
+      },
+      {
+        "width": 32,
+        "height": 32,
+        "pitch": 128,
+        "size": 1024
+      },
+      {
+        "width": 16,
+        "height": 16,
+        "pitch": 64,
+        "size": 256
+      },
+      {
+        "width": 8,
+        "height": 8,
+        "pitch": 32,
+        "size": 64
+      },
+      {
+        "width": 4,
+        "height": 4,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 2,
+        "height": 2,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 1,
+        "height": 1,
+        "pitch": 16,
+        "size": 16
+      }
+    ],
+    "header_size": 118
+  },
+  "textures": [
+    {
+      "compression": 2,
+      "mips": [
+        {
+          "width": 1024,
+          "height": 1024,
+          "pitch": 4096,
+          "size": 1048576
+        },
+        {
+          "width": 512,
+          "height": 512,
+          "pitch": 2048,
+          "size": 262144
+        },
+        {
+          "width": 256,
+          "height": 256,
+          "pitch": 1024,
+          "size": 65536
+        },
+        {
+          "width": 128,
+          "height": 128,
+          "pitch": 512,
+          "size": 16384
+        },
+        {
+          "width": 64,
+          "height": 64,
+          "pitch": 256,
+          "size": 4096
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "pitch": 128,
+          "size": 1024
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "pitch": 64,
+          "size": 256
+        },
+        {
+          "width": 8,
+          "height": 8,
+          "pitch": 32,
+          "size": 64
+        },
+        {
+          "width": 4,
+          "height": 4,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 2,
+          "height": 2,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 1,
+          "height": 1,
+          "pitch": 16,
+          "size": 16
+        }
+      ],
+      "header_size": 118
+    }
+  ],
+  "atlas_pages": 1,
+  "positive_winding": true,
+  "clips": [
+    {
+      "name": "idle",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 55,
+      "seconds": 1.8333333333333333,
+      "first_bounds": [
+        0.0,
+        -325.0,
+        866.9924926757812,
+        650.0
+      ]
+    },
+    {
+      "name": "hit",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 12,
+      "seconds": 0.4,
+      "first_bounds": [
+        0.0,
+        -325.0,
+        866.9924926757812,
+        650.0
+      ]
+    }
+  ],
+  "kind": "decor",
+  "world_height": 650,
+  "geometry": {
+    "crop": [
+      16,
+      16,
+      903,
+      681
+    ],
+    "width": 887,
+    "height": 665,
+    "anchor": [
+      459.5,
+      681
+    ],
+    "states": 1,
+    "symbol": 3030429586,
+    "atlas_pages": 1,
+    "layered": false,
+    "state_bounds": [
+      [
+        16,
+        16,
+        903,
+        681
+      ]
+    ],
+    "symbol_bounds": {
+      "furniture": [
+        -443.5,
+        -665.0,
+        443.5,
+        0.0
+      ]
+    }
+  },
+  "source_rgba_sha256": "f19188deab8d3f9f6f3a908f5db753dfcb013a4d37b176047aef661db0cba82b",
+  "open_rgba_sha256": null,
+  "provenance": [
+    {
+      "clip": "idle",
+      "source_package": "tent.zip",
+      "source_clip": "idle",
+      "source_facing": 255,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "hit",
+      "source_package": "tent.zip",
+      "source_clip": "hit",
+      "source_facing": 255,
+      "mode": "single_sprite_affine_retarget"
+    }
+  ],
+  "single_sprite_retarget": true,
+  "state_visual": false,
+  "state_mode": "static",
+  "rig_source": null,
+  "limitations": []
+}

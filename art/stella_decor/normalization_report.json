@@ -1,0 +1,2151 @@
+{
+  "sprites": [
+    {
+      "prefab": "stella_decor_peach_petal_fence",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_peach_petal_fence.png",
+      "original": "art\\stella_decor\\runs\\20261103-124455-389833\\001-stella_decor_peach_petal_fence\\generated.png",
+      "dimensions": [
+        1179,
+        890
+      ],
+      "content_dimensions": [
+        1147,
+        858
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        176,
+        118,
+        1323,
+        976
+      ]
+    },
+    {
+      "prefab": "stella_decor_lotus_orb_cabinet",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_lotus_orb_cabinet.png",
+      "original": "art\\stella_decor\\runs\\20261103-124455-389833\\002-stella_decor_lotus_orb_cabinet\\generated.png",
+      "dimensions": [
+        991,
+        1040
+      ],
+      "content_dimensions": [
+        959,
+        1008
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        168,
+        103,
+        1127,
+        1111
+      ]
+    },
+    {
+      "prefab": "stella_decor_begonia_armchair",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_begonia_armchair.png",
+      "original": "art\\stella_decor\\runs\\20261103-124455-389833\\003-stella_decor_begonia_armchair\\generated.png",
+      "dimensions": [
+        872,
+        1167
+      ],
+      "content_dimensions": [
+        840,
+        1135
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        206,
+        35,
+        1046,
+        1170
+      ]
+    },
+    {
+      "prefab": "stella_decor_rabbit_lotus_lamp",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_rabbit_lotus_lamp.png",
+      "original": "art\\stella_decor\\runs\\20261103-124455-389833\\004-stella_decor_rabbit_lotus_lamp\\generated.png",
+      "dimensions": [
+        774,
+        1065
+      ],
+      "content_dimensions": [
+        742,
+        1033
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        237,
+        59,
+        979,
+        1092
+      ]
+    },
+    {
+      "prefab": "stella_decor_plum_bonsai",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_plum_bonsai.png",
+      "original": "art\\stella_decor\\runs\\20261103-124455-389833\\005-stella_decor_plum_bonsai\\generated.png",
+      "dimensions": [
+        1014,
+        1108
+      ],
+      "content_dimensions": [
+        982,
+        1076
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        253,
+        60,
+        1235,
+        1136
+      ]
+    },
+    {
+      "prefab": "stella_decor_apricot_rain_inn",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_apricot_rain_inn.png",
+      "original": "art\\stella_decor\\runs\\20261103-124455-389833\\006-stella_decor_apricot_rain_inn\\generated.png",
+      "dimensions": [
+        1009,
+        1121
+      ],
+      "content_dimensions": [
+        977,
+        1089
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        164,
+        66,
+        1141,
+        1155
+      ]
+    },
+    {
+      "prefab": "stella_decor_ruyi_knot_fence",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_ruyi_knot_fence.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\001-stella_decor_ruyi_knot_fence\\generated.png",
+      "dimensions": [
+        1218,
+        797
+      ],
+      "content_dimensions": [
+        1186,
+        765
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        147,
+        162,
+        1333,
+        927
+      ]
+    },
+    {
+      "prefab": "stella_decor_begonia_lattice_fence",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_begonia_lattice_fence.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\002-stella_decor_begonia_lattice_fence\\generated.png",
+      "dimensions": [
+        1122,
+        1159
+      ],
+      "content_dimensions": [
+        1090,
+        1127
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0001,
+      "source_bounds": [
+        98,
+        39,
+        1188,
+        1166
+      ]
+    },
+    {
+      "prefab": "stella_decor_bamboo_fan_fence",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_bamboo_fan_fence.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\003-stella_decor_bamboo_fan_fence\\generated.png",
+      "dimensions": [
+        1587,
+        725
+      ],
+      "content_dimensions": [
+        1555,
+        693
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        97,
+        133,
+        1652,
+        826
+      ]
+    },
+    {
+      "prefab": "stella_decor_cloud_tile_fence",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_cloud_tile_fence.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\004-stella_decor_cloud_tile_fence\\generated.png",
+      "dimensions": [
+        1029,
+        873
+      ],
+      "content_dimensions": [
+        997,
+        841
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        259,
+        98,
+        1256,
+        939
+      ]
+    },
+    {
+      "prefab": "stella_decor_moon_rabbit_gate",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_moon_rabbit_gate.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\005-stella_decor_moon_rabbit_gate\\generated.png",
+      "dimensions": [
+        1025,
+        1180
+      ],
+      "content_dimensions": [
+        993,
+        1148
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        138,
+        20,
+        1131,
+        1168
+      ]
+    },
+    {
+      "prefab": "stella_decor_twin_fish_gate",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_twin_fish_gate.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\006-stella_decor_twin_fish_gate\\generated.png",
+      "dimensions": [
+        1005,
+        1111
+      ],
+      "content_dimensions": [
+        973,
+        1079
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        143,
+        86,
+        1116,
+        1165
+      ]
+    },
+    {
+      "prefab": "stella_decor_peach_lattice_gate",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_peach_lattice_gate.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\007-stella_decor_peach_lattice_gate\\generated.png",
+      "dimensions": [
+        1066,
+        1148
+      ],
+      "content_dimensions": [
+        1034,
+        1116
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        136,
+        33,
+        1170,
+        1149
+      ]
+    },
+    {
+      "prefab": "stella_decor_begonia_branch_screen",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_begonia_branch_screen.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\008-stella_decor_begonia_branch_screen\\generated.png",
+      "dimensions": [
+        1080,
+        1034
+      ],
+      "content_dimensions": [
+        1048,
+        1002
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        109,
+        132,
+        1157,
+        1134
+      ]
+    },
+    {
+      "prefab": "stella_decor_moon_fan_screen",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_moon_fan_screen.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\009-stella_decor_moon_fan_screen\\generated.png",
+      "dimensions": [
+        923,
+        1215
+      ],
+      "content_dimensions": [
+        891,
+        1183
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        149,
+        40,
+        1040,
+        1223
+      ]
+    },
+    {
+      "prefab": "stella_decor_begonia_wardrobe",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_begonia_wardrobe.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\010-stella_decor_begonia_wardrobe\\generated.png",
+      "dimensions": [
+        785,
+        1188
+      ],
+      "content_dimensions": [
+        753,
+        1156
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        270,
+        23,
+        1023,
+        1179
+      ]
+    },
+    {
+      "prefab": "stella_decor_herb_apothecary",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_herb_apothecary.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\011-stella_decor_herb_apothecary\\generated.png",
+      "dimensions": [
+        981,
+        1113
+      ],
+      "content_dimensions": [
+        949,
+        1081
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        178,
+        74,
+        1127,
+        1155
+      ]
+    },
+    {
+      "prefab": "stella_decor_cloud_sewing_chest",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_cloud_sewing_chest.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\012-stella_decor_cloud_sewing_chest\\generated.png",
+      "dimensions": [
+        1272,
+        989
+      ],
+      "content_dimensions": [
+        1240,
+        957
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        36,
+        144,
+        1276,
+        1101
+      ]
+    },
+    {
+      "prefab": "stella_decor_bamboo_sachet_trunk",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_bamboo_sachet_trunk.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\013-stella_decor_bamboo_sachet_trunk\\generated.png",
+      "dimensions": [
+        1096,
+        1006
+      ],
+      "content_dimensions": [
+        1064,
+        974
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        104,
+        139,
+        1168,
+        1113
+      ]
+    },
+    {
+      "prefab": "stella_decor_jade_lute_case",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_jade_lute_case.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\014-stella_decor_jade_lute_case\\generated.png",
+      "dimensions": [
+        571,
+        1278
+      ],
+      "content_dimensions": [
+        539,
+        1246
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        297,
+        26,
+        836,
+        1272
+      ]
+    },
+    {
+      "prefab": "stella_decor_butterfly_vanity_chest",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_butterfly_vanity_chest.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\015-stella_decor_butterfly_vanity_chest\\generated.png",
+      "dimensions": [
+        1093,
+        1106
+      ],
+      "content_dimensions": [
+        1061,
+        1074
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        137,
+        69,
+        1198,
+        1143
+      ]
+    },
+    {
+      "prefab": "stella_decor_lotus_tea_cupboard",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_lotus_tea_cupboard.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\016-stella_decor_lotus_tea_cupboard\\generated.png",
+      "dimensions": [
+        1197,
+        865
+      ],
+      "content_dimensions": [
+        1165,
+        833
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        178,
+        96,
+        1343,
+        929
+      ]
+    },
+    {
+      "prefab": "stella_decor_silk_scroll_cabinet",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_silk_scroll_cabinet.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\017-stella_decor_silk_scroll_cabinet\\generated.png",
+      "dimensions": [
+        761,
+        1252
+      ],
+      "content_dimensions": [
+        729,
+        1220
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        221,
+        47,
+        950,
+        1267
+      ]
+    },
+    {
+      "prefab": "stella_decor_peach_grain_bin",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_peach_grain_bin.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\018-stella_decor_peach_grain_bin\\generated.png",
+      "dimensions": [
+        885,
+        1096
+      ],
+      "content_dimensions": [
+        853,
+        1064
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        213,
+        88,
+        1066,
+        1152
+      ]
+    },
+    {
+      "prefab": "stella_decor_crescent_rocker",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_crescent_rocker.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\019-stella_decor_crescent_rocker\\generated.png",
+      "dimensions": [
+        937,
+        1109
+      ],
+      "content_dimensions": [
+        905,
+        1077
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        172,
+        66,
+        1077,
+        1143
+      ]
+    },
+    {
+      "prefab": "stella_decor_folding_bamboo_stool",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_folding_bamboo_stool.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\020-stella_decor_folding_bamboo_stool\\generated.png",
+      "dimensions": [
+        920,
+        997
+      ],
+      "content_dimensions": [
+        888,
+        965
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        206,
+        148,
+        1094,
+        1113
+      ]
+    },
+    {
+      "prefab": "stella_decor_jade_drum_stool",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_jade_drum_stool.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\021-stella_decor_jade_drum_stool\\generated.png",
+      "dimensions": [
+        837,
+        987
+      ],
+      "content_dimensions": [
+        805,
+        955
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        236,
+        169,
+        1041,
+        1124
+      ]
+    },
+    {
+      "prefab": "stella_decor_lotus_daybed",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_lotus_daybed.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\022-stella_decor_lotus_daybed\\generated.png",
+      "dimensions": [
+        1422,
+        731
+      ],
+      "content_dimensions": [
+        1390,
+        699
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        73,
+        184,
+        1463,
+        883
+      ]
+    },
+    {
+      "prefab": "stella_decor_silk_canopy_bed",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_silk_canopy_bed.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\023-stella_decor_silk_canopy_bed\\generated.png",
+      "dimensions": [
+        1114,
+        1149
+      ],
+      "content_dimensions": [
+        1082,
+        1117
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        113,
+        53,
+        1195,
+        1170
+      ]
+    },
+    {
+      "prefab": "stella_decor_winding_cup_table",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_winding_cup_table.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\024-stella_decor_winding_cup_table\\generated.png",
+      "dimensions": [
+        1191,
+        815
+      ],
+      "content_dimensions": [
+        1159,
+        783
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        165,
+        145,
+        1324,
+        928
+      ]
+    },
+    {
+      "prefab": "stella_decor_cloud_eight_immortals_table",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_cloud_eight_immortals_table.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\025-stella_decor_cloud_eight_immortals_table\\generated.png",
+      "dimensions": [
+        1123,
+        1056
+      ],
+      "content_dimensions": [
+        1091,
+        1024
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        77,
+        147,
+        1168,
+        1171
+      ]
+    },
+    {
+      "prefab": "stella_decor_painted_fan_desk",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_painted_fan_desk.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\026-stella_decor_painted_fan_desk\\generated.png",
+      "dimensions": [
+        1313,
+        984
+      ],
+      "content_dimensions": [
+        1281,
+        952
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        110,
+        47,
+        1391,
+        999
+      ]
+    },
+    {
+      "prefab": "stella_decor_moon_zither_table",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_moon_zither_table.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\027-stella_decor_moon_zither_table\\generated.png",
+      "dimensions": [
+        1442,
+        817
+      ],
+      "content_dimensions": [
+        1410,
+        785
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        63,
+        169,
+        1473,
+        954
+      ]
+    },
+    {
+      "prefab": "stella_decor_peach_bell_lantern",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_peach_bell_lantern.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\033-stella_decor_peach_bell_lantern\\generated.png",
+      "dimensions": [
+        804,
+        1249
+      ],
+      "content_dimensions": [
+        772,
+        1217
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0001,
+      "source_bounds": [
+        216,
+        20,
+        988,
+        1237
+      ]
+    },
+    {
+      "prefab": "stella_decor_mandarin_duck_basin_lamp",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_mandarin_duck_basin_lamp.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\034-stella_decor_mandarin_duck_basin_lamp\\generated.png",
+      "dimensions": [
+        1104,
+        784
+      ],
+      "content_dimensions": [
+        1072,
+        752
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        220,
+        177,
+        1292,
+        929
+      ]
+    },
+    {
+      "prefab": "stella_decor_jade_chime_stand",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_jade_chime_stand.png",
+      "original": "art\\stella_decor\\runs\\20261103-125255-648141\\035-stella_decor_jade_chime_stand\\generated.png",
+      "dimensions": [
+        751,
+        1189
+      ],
+      "content_dimensions": [
+        719,
+        1157
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.0,
+      "source_bounds": [
+        259,
+        32,
+        978,
+        1189
+      ]
+    },
+    {
+      "prefab": "stella_decor_hydrangea_palace_lantern",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_hydrangea_palace_lantern.png",
+      "original": "art\\stella_decor\\runs\\20261103-130735-433e69\\001-stella_decor_hydrangea_palace_lantern\\generated.png",
+      "dimensions": [
+        465,
+        711
+      ],
+      "content_dimensions": [
+        433,
+        679
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.8585,
+      "source_bounds": [
+        471,
+        55,
+        904,
+        734
+      ]
+    },
+    {
+      "prefab": "stella_decor_lotus_leaf_floor_lamp",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_lotus_leaf_floor_lamp.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\001-stella_decor_lotus_leaf_floor_lamp\\generated.png",
+      "dimensions": [
+        384,
+        670
+      ],
+      "content_dimensions": [
+        352,
+        638
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.9284,
+      "source_bounds": [
+        493,
+        65,
+        845,
+        703
+      ]
+    },
+    {
+      "prefab": "stella_decor_butterfly_gauze_lamp",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_butterfly_gauze_lamp.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\002-stella_decor_butterfly_gauze_lamp\\generated.png",
+      "dimensions": [
+        696,
+        692
+      ],
+      "content_dimensions": [
+        664,
+        660
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.7841,
+      "source_bounds": [
+        372,
+        54,
+        1036,
+        714
+      ]
+    },
+    {
+      "prefab": "stella_decor_cloud_step_beacon",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_cloud_step_beacon.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\003-stella_decor_cloud_step_beacon\\generated.png",
+      "dimensions": [
+        392,
+        736
+      ],
+      "content_dimensions": [
+        360,
+        704
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.5822,
+      "source_bounds": [
+        46,
+        37,
+        406,
+        741
+      ],
+      "source_selection": {
+        "source": "art/stella_decor/runs/20261103-131151-048387/003-stella_decor_cloud_step_beacon/generated.png",
+        "crop": [
+          480,
+          0,
+          940,
+          768
+        ],
+        "reason": "The genuine API image returned three separate full instances; keep only the complete central lantern tower. The original generated PNG is retained unchanged."
+      }
+    },
+    {
+      "prefab": "stella_decor_ginkgo_paper_lamp",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_ginkgo_paper_lamp.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\004-stella_decor_ginkgo_paper_lamp\\generated.png",
+      "dimensions": [
+        583,
+        712
+      ],
+      "content_dimensions": [
+        551,
+        680
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.8098,
+      "source_bounds": [
+        429,
+        44,
+        980,
+        724
+      ]
+    },
+    {
+      "prefab": "stella_decor_ruyi_knot_rack",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_ruyi_knot_rack.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\005-stella_decor_ruyi_knot_rack\\generated.png",
+      "dimensions": [
+        402,
+        721
+      ],
+      "content_dimensions": [
+        370,
+        689
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.87,
+      "source_bounds": [
+        538,
+        56,
+        908,
+        745
+      ]
+    },
+    {
+      "prefab": "stella_decor_lotus_water_jar",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_lotus_water_jar.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\006-stella_decor_lotus_water_jar\\generated.png",
+      "dimensions": [
+        523,
+        655
+      ],
+      "content_dimensions": [
+        491,
+        623
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.8127,
+      "source_bounds": [
+        460,
+        61,
+        951,
+        684
+      ]
+    },
+    {
+      "prefab": "stella_decor_peony_footed_planter",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_peony_footed_planter.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\007-stella_decor_peony_footed_planter\\generated.png",
+      "dimensions": [
+        710,
+        736
+      ],
+      "content_dimensions": [
+        678,
+        704
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.7362,
+      "source_bounds": [
+        366,
+        42,
+        1044,
+        746
+      ]
+    },
+    {
+      "prefab": "stella_decor_bamboo_moon_planter",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_bamboo_moon_planter.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\008-stella_decor_bamboo_moon_planter\\generated.png",
+      "dimensions": [
+        552,
+        704
+      ],
+      "content_dimensions": [
+        520,
+        672
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.8123,
+      "source_bounds": [
+        434,
+        51,
+        954,
+        723
+      ]
+    },
+    {
+      "prefab": "stella_decor_grape_swing_arbor",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_grape_swing_arbor.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\009-stella_decor_grape_swing_arbor\\generated.png",
+      "dimensions": [
+        620,
+        738
+      ],
+      "content_dimensions": [
+        588,
+        706
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.692,
+      "source_bounds": [
+        49,
+        34,
+        637,
+        740
+      ],
+      "source_selection": {
+        "source": "art/stella_decor/runs/20261103-131151-048387/009-stella_decor_grape_swing_arbor/generated.png",
+        "crop": [
+          75,
+          0,
+          745,
+          768
+        ],
+        "reason": "The genuine API image returned two separate views; keep only the complete left-hand swing arbor. The original generated PNG is retained unchanged."
+      }
+    },
+    {
+      "prefab": "stella_decor_begonia_flower_cart",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_begonia_flower_cart.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\010-stella_decor_begonia_flower_cart\\generated.png",
+      "dimensions": [
+        1347,
+        682
+      ],
+      "content_dimensions": [
+        1315,
+        650
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.6414,
+      "source_bounds": [
+        47,
+        67,
+        1362,
+        717
+      ]
+    },
+    {
+      "prefab": "stella_decor_cloud_birdbath",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_cloud_birdbath.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\011-stella_decor_cloud_birdbath\\generated.png",
+      "dimensions": [
+        612,
+        716
+      ],
+      "content_dimensions": [
+        580,
+        684
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.8108,
+      "source_bounds": [
+        414,
+        44,
+        994,
+        728
+      ]
+    },
+    {
+      "prefab": "stella_decor_osmanthus_scholar_rock",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_osmanthus_scholar_rock.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\012-stella_decor_osmanthus_scholar_rock\\generated.png",
+      "dimensions": [
+        546,
+        704
+      ],
+      "content_dimensions": [
+        514,
+        672
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.8337,
+      "source_bounds": [
+        456,
+        49,
+        970,
+        721
+      ]
+    },
+    {
+      "prefab": "stella_decor_diamond_seedling_bench",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_diamond_seedling_bench.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\013-stella_decor_diamond_seedling_bench\\generated.png",
+      "dimensions": [
+        1260,
+        753
+      ],
+      "content_dimensions": [
+        1228,
+        721
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.5043,
+      "source_bounds": [
+        99,
+        33,
+        1327,
+        754
+      ]
+    },
+    {
+      "prefab": "stella_decor_bamboo_spout_fountain",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_bamboo_spout_fountain.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\014-stella_decor_bamboo_spout_fountain\\generated.png",
+      "dimensions": [
+        611,
+        677
+      ],
+      "content_dimensions": [
+        579,
+        645
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.7967,
+      "source_bounds": [
+        412,
+        53,
+        991,
+        698
+      ]
+    },
+    {
+      "prefab": "stella_decor_lotus_breeze_tea_pavilion",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_lotus_breeze_tea_pavilion.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\015-stella_decor_lotus_breeze_tea_pavilion\\generated.png",
+      "dimensions": [
+        836,
+        700
+      ],
+      "content_dimensions": [
+        804,
+        668
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.7205,
+      "source_bounds": [
+        302,
+        54,
+        1106,
+        722
+      ]
+    },
+    {
+      "prefab": "stella_decor_peach_pastry_shop",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_peach_pastry_shop.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\016-stella_decor_peach_pastry_shop\\generated.png",
+      "dimensions": [
+        1134,
+        765
+      ],
+      "content_dimensions": [
+        1102,
+        733
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.4808,
+      "source_bounds": [
+        152,
+        26,
+        1254,
+        759
+      ]
+    },
+    {
+      "prefab": "stella_decor_silk_blossom_shop",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_silk_blossom_shop.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\017-stella_decor_silk_blossom_shop\\generated.png",
+      "dimensions": [
+        1305,
+        720
+      ],
+      "content_dimensions": [
+        1273,
+        688
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.423,
+      "source_bounds": [
+        74,
+        42,
+        1347,
+        730
+      ]
+    },
+    {
+      "prefab": "stella_decor_jade_cup_teashop",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_jade_cup_teashop.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\018-stella_decor_jade_cup_teashop\\generated.png",
+      "dimensions": [
+        601,
+        748
+      ],
+      "content_dimensions": [
+        569,
+        716
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.7429,
+      "source_bounds": [
+        420,
+        27,
+        989,
+        743
+      ]
+    },
+    {
+      "prefab": "stella_decor_rain_listening_pavilion",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_rain_listening_pavilion.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\019-stella_decor_rain_listening_pavilion\\generated.png",
+      "dimensions": [
+        986,
+        725
+      ],
+      "content_dimensions": [
+        954,
+        693
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.6558,
+      "source_bounds": [
+        222,
+        40,
+        1176,
+        733
+      ]
+    },
+    {
+      "prefab": "stella_decor_twin_cloud_archway",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_twin_cloud_archway.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\020-stella_decor_twin_cloud_archway\\generated.png",
+      "dimensions": [
+        755,
+        743
+      ],
+      "content_dimensions": [
+        723,
+        711
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.8288,
+      "source_bounds": [
+        342,
+        26,
+        1065,
+        737
+      ]
+    },
+    {
+      "prefab": "stella_decor_blossom_post_kiosk",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_blossom_post_kiosk.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\021-stella_decor_blossom_post_kiosk\\generated.png",
+      "dimensions": [
+        1090,
+        744
+      ],
+      "content_dimensions": [
+        1058,
+        712
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.5306,
+      "source_bounds": [
+        174,
+        26,
+        1232,
+        738
+      ]
+    },
+    {
+      "prefab": "stella_decor_embroidered_fan_shop",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_embroidered_fan_shop.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\022-stella_decor_embroidered_fan_shop\\generated.png",
+      "dimensions": [
+        1347,
+        703
+      ],
+      "content_dimensions": [
+        1315,
+        671
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.4146,
+      "source_bounds": [
+        44,
+        56,
+        1359,
+        727
+      ]
+    },
+    {
+      "prefab": "stella_decor_koi_spirit_wall",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_koi_spirit_wall.png",
+      "original": "art\\stella_decor\\runs\\20261103-131151-048387\\023-stella_decor_koi_spirit_wall\\generated.png",
+      "dimensions": [
+        865,
+        740
+      ],
+      "content_dimensions": [
+        833,
+        708
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.6246,
+      "source_bounds": [
+        281,
+        36,
+        1114,
+        744
+      ]
+    },
+    {
+      "prefab": "stella_decor_apricot_reception_desk",
+      "status": "existing",
+      "path": "art\\stella_decor\\sprites\\stella_decor_apricot_reception_desk.png",
+      "api_original": "art/stella_town/runs/20261103-165731-034871/001-stella_decor_apricot_reception_desk/generated.png",
+      "background_repair": "neutral_checker"
+    },
+    {
+      "prefab": "stella_decor_peony_banquet_table",
+      "status": "existing",
+      "path": "art\\stella_decor\\sprites\\stella_decor_peony_banquet_table.png",
+      "api_original": "art/stella_town/runs/20261103-165731-034871/002-stella_decor_peony_banquet_table/generated.png",
+      "background_repair": "neutral_checker"
+    },
+    {
+      "prefab": "stella_decor_shared_feast_table",
+      "status": "existing",
+      "path": "art\\stella_decor\\sprites\\stella_decor_shared_feast_table.png",
+      "api_original": "art/stella_town/runs/20261103-165731-034871/003-stella_decor_shared_feast_table/generated.png",
+      "background_repair": "neutral_checker"
+    },
+    {
+      "prefab": "stella_decor_guest_bedside_table",
+      "status": "existing",
+      "path": "art\\stella_decor\\sprites\\stella_decor_guest_bedside_table.png",
+      "api_original": "art/stella_town/runs/20261103-165731-034871/004-stella_decor_guest_bedside_table/generated.png",
+      "background_repair": "neutral_checker"
+    },
+    {
+      "prefab": "stella_decor_halfmoon_tea_table",
+      "status": "existing",
+      "path": "art\\stella_decor\\sprites\\stella_decor_halfmoon_tea_table.png",
+      "api_original": "art/stella_town/runs/20261103-165731-034871/005-stella_decor_halfmoon_tea_table/generated.png",
+      "background_repair": "neutral_checker"
+    },
+    {
+      "prefab": "stella_decor_tea_tasting_counter",
+      "status": "existing",
+      "path": "art\\stella_decor\\sprites\\stella_decor_tea_tasting_counter.png",
+      "api_original": "art/stella_town/runs/20261103-165731-034871/006-stella_decor_tea_tasting_counter/generated.png",
+      "background_repair": "neutral_checker"
+    },
+    {
+      "prefab": "stella_decor_silk_sales_counter",
+      "status": "existing",
+      "path": "art\\stella_decor\\sprites\\stella_decor_silk_sales_counter.png",
+      "api_original": "art/stella_town/runs/20261103-165731-034871/007-stella_decor_silk_sales_counter/generated.png",
+      "background_repair": "neutral_checker"
+    },
+    {
+      "prefab": "stella_decor_material_scales_counter",
+      "status": "existing",
+      "path": "art\\stella_decor\\sprites\\stella_decor_material_scales_counter.png",
+      "api_original": "art/stella_town/runs/20261103-165731-034871/008-stella_decor_material_scales_counter/generated.png",
+      "background_repair": "neutral_checker"
+    },
+    {
+      "prefab": "stella_decor_pastry_display_stall",
+      "status": "existing",
+      "path": "art\\stella_decor\\sprites\\stella_decor_pastry_display_stall.png",
+      "api_original": "art/stella_town/runs/20261103-165731-034871/009-stella_decor_pastry_display_stall/generated.png",
+      "background_repair": "neutral_checker"
+    },
+    {
+      "prefab": "stella_decor_petal_dining_chair",
+      "status": "existing",
+      "path": "art\\stella_decor\\sprites\\stella_decor_petal_dining_chair.png",
+      "api_original": "art/stella_town/runs/20261103-165731-034871/010-stella_decor_petal_dining_chair/generated.png",
+      "background_repair": "neutral_checker"
+    },
+    {
+      "prefab": "stella_decor_spindle_guest_chair",
+      "status": "existing",
+      "path": "art\\stella_decor\\sprites\\stella_decor_spindle_guest_chair.png",
+      "api_original": "art/stella_town/runs/20261103-165731-034871/011-stella_decor_spindle_guest_chair/generated.png",
+      "background_repair": "neutral_checker"
+    },
+    {
+      "prefab": "stella_decor_ribbon_lounge_chair",
+      "status": "existing",
+      "path": "art\\stella_decor\\sprites\\stella_decor_ribbon_lounge_chair.png",
+      "api_original": "art/stella_town/runs/20261103-165731-034871/012-stella_decor_ribbon_lounge_chair/generated.png",
+      "background_repair": "neutral_checker"
+    },
+    {
+      "prefab": "stella_decor_woven_window_bench",
+      "status": "existing",
+      "path": "art\\stella_decor\\sprites\\stella_decor_woven_window_bench.png",
+      "api_original": "art/stella_town/runs/20261103-165731-034871/013-stella_decor_woven_window_bench/generated.png",
+      "background_repair": "neutral_checker"
+    },
+    {
+      "prefab": "stella_decor_peony_reclining_chaise",
+      "status": "existing",
+      "path": "art\\stella_decor\\sprites\\stella_decor_peony_reclining_chaise.png",
+      "api_original": "art/stella_town/runs/20261103-165731-034871/014-stella_decor_peony_reclining_chaise/generated.png",
+      "background_repair": "neutral_checker"
+    },
+    {
+      "prefab": "stella_decor_single_slatted_bed",
+      "status": "existing",
+      "path": "art\\stella_decor\\sprites\\stella_decor_single_slatted_bed.png",
+      "api_original": "art/stella_town/runs/20261103-165731-034871/015-stella_decor_single_slatted_bed/generated.png",
+      "background_repair": "neutral_checker"
+    },
+    {
+      "prefab": "stella_decor_twin_bolster_bed",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_twin_bolster_bed.png",
+      "original": "art\\stella_town\\runs\\20261103-175126-3b6213\\001-stella_decor_twin_bolster_bed\\generated.png",
+      "dimensions": [
+        1372,
+        950
+      ],
+      "content_dimensions": [
+        1340,
+        918
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.4992,
+      "source_bounds": [
+        88,
+        52,
+        1428,
+        970
+      ],
+      "api_original": "art/stella_town/runs/20261103-175126-3b6213/001-stella_decor_twin_bolster_bed/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_carved_alcove_bed",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_carved_alcove_bed.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\001-stella_decor_carved_alcove_bed\\generated.png",
+      "dimensions": [
+        1212,
+        1214
+      ],
+      "content_dimensions": [
+        1180,
+        1182
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.3317,
+      "source_bounds": [
+        63,
+        4,
+        1243,
+        1186
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/001-stella_decor_carved_alcove_bed/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_oval_guest_vanity",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_oval_guest_vanity.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\002-stella_decor_oval_guest_vanity\\generated.png",
+      "dimensions": [
+        829,
+        1302
+      ],
+      "content_dimensions": [
+        797,
+        1270
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.6785,
+      "source_bounds": [
+        190,
+        11,
+        987,
+        1281
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/002-stella_decor_oval_guest_vanity/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_cloud_wedding_bed",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_cloud_wedding_bed.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\003-stella_decor_cloud_wedding_bed\\generated.png",
+      "dimensions": [
+        1440,
+        1034
+      ],
+      "content_dimensions": [
+        1408,
+        1002
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.3884,
+      "source_bounds": [
+        36,
+        8,
+        1444,
+        1010
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/003-stella_decor_cloud_wedding_bed/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_cedar_guest_wardrobe",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_cedar_guest_wardrobe.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\004-stella_decor_cedar_guest_wardrobe\\generated.png",
+      "dimensions": [
+        776,
+        1273
+      ],
+      "content_dimensions": [
+        744,
+        1241
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.5135,
+      "source_bounds": [
+        219,
+        35,
+        963,
+        1276
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/004-stella_decor_cedar_guest_wardrobe/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_lattice_wine_rack",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_lattice_wine_rack.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\005-stella_decor_lattice_wine_rack\\generated.png",
+      "dimensions": [
+        919,
+        1316
+      ],
+      "content_dimensions": [
+        887,
+        1284
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.4291,
+      "source_bounds": [
+        157,
+        17,
+        1044,
+        1301
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/005-stella_decor_lattice_wine_rack/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_brass_travel_chest",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_brass_travel_chest.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\006-stella_decor_brass_travel_chest\\generated.png",
+      "dimensions": [
+        1266,
+        885
+      ],
+      "content_dimensions": [
+        1234,
+        853
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.4736,
+      "source_bounds": [
+        147,
+        109,
+        1381,
+        962
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/006-stella_decor_brass_travel_chest/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_linen_drawer_chest",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_linen_drawer_chest.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\007-stella_decor_linen_drawer_chest\\generated.png",
+      "dimensions": [
+        844,
+        1275
+      ],
+      "content_dimensions": [
+        812,
+        1243
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.4681,
+      "source_bounds": [
+        194,
+        22,
+        1006,
+        1265
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/007-stella_decor_linen_drawer_chest/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_tea_leaf_urn_cabinet",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_tea_leaf_urn_cabinet.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\008-stella_decor_tea_leaf_urn_cabinet\\generated.png",
+      "dimensions": [
+        896,
+        1320
+      ],
+      "content_dimensions": [
+        864,
+        1288
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.4006,
+      "source_bounds": [
+        157,
+        12,
+        1021,
+        1300
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/008-stella_decor_tea_leaf_urn_cabinet/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_fabric_bolt_shelf",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_fabric_bolt_shelf.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\009-stella_decor_fabric_bolt_shelf\\generated.png",
+      "dimensions": [
+        1320,
+        1210
+      ],
+      "content_dimensions": [
+        1288,
+        1178
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.2438,
+      "source_bounds": [
+        12,
+        12,
+        1300,
+        1190
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/009-stella_decor_fabric_bolt_shelf/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_pantry_larder",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_pantry_larder.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\010-stella_decor_pantry_larder\\generated.png",
+      "dimensions": [
+        970,
+        1311
+      ],
+      "content_dimensions": [
+        938,
+        1279
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.4864,
+      "source_bounds": [
+        135,
+        12,
+        1073,
+        1291
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/010-stella_decor_pantry_larder/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_porcelain_tea_tray",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_porcelain_tea_tray.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\011-stella_decor_porcelain_tea_tray\\generated.png",
+      "dimensions": [
+        1356,
+        994
+      ],
+      "content_dimensions": [
+        1324,
+        962
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.4752,
+      "source_bounds": [
+        98,
+        34,
+        1422,
+        996
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/011-stella_decor_porcelain_tea_tray/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_gaiwan_tasting_set",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_gaiwan_tasting_set.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\012-stella_decor_gaiwan_tasting_set\\generated.png",
+      "dimensions": [
+        1057,
+        1033
+      ],
+      "content_dimensions": [
+        1025,
+        1001
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.5811,
+      "source_bounds": [
+        130,
+        100,
+        1155,
+        1101
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/012-stella_decor_gaiwan_tasting_set/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_bamboo_dimsum_basket",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_bamboo_dimsum_basket.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\013-stella_decor_bamboo_dimsum_basket\\generated.png",
+      "dimensions": [
+        1202,
+        1166
+      ],
+      "content_dimensions": [
+        1170,
+        1134
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.4092,
+      "source_bounds": [
+        85,
+        34,
+        1255,
+        1168
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/013-stella_decor_bamboo_dimsum_basket/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_family_meal_platter",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_family_meal_platter.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\014-stella_decor_family_meal_platter\\generated.png",
+      "dimensions": [
+        1505,
+        880
+      ],
+      "content_dimensions": [
+        1473,
+        848
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.4227,
+      "source_bounds": [
+        21,
+        93,
+        1494,
+        941
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/014-stella_decor_family_meal_platter/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_peach_pastry_stand",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_peach_pastry_stand.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\015-stella_decor_peach_pastry_stand\\generated.png",
+      "dimensions": [
+        1025,
+        1126
+      ],
+      "content_dimensions": [
+        993,
+        1094
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.5521,
+      "source_bounds": [
+        139,
+        51,
+        1132,
+        1145
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/015-stella_decor_peach_pastry_stand/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_blossom_fruit_bowl",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_blossom_fruit_bowl.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\016-stella_decor_blossom_fruit_bowl\\generated.png",
+      "dimensions": [
+        1298,
+        1181
+      ],
+      "content_dimensions": [
+        1266,
+        1149
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.4249,
+      "source_bounds": [
+        23,
+        25,
+        1289,
+        1174
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/016-stella_decor_blossom_fruit_bowl/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_ceramic_soup_tureen",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_ceramic_soup_tureen.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\017-stella_decor_ceramic_soup_tureen\\generated.png",
+      "dimensions": [
+        1319,
+        1207
+      ],
+      "content_dimensions": [
+        1287,
+        1175
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.45,
+      "source_bounds": [
+        12,
+        12,
+        1299,
+        1187
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/017-stella_decor_ceramic_soup_tureen/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_liquor_jug_tray",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_liquor_jug_tray.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\018-stella_decor_liquor_jug_tray\\generated.png",
+      "dimensions": [
+        1179,
+        989
+      ],
+      "content_dimensions": [
+        1147,
+        957
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.6786,
+      "source_bounds": [
+        176,
+        33,
+        1323,
+        990
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/018-stella_decor_liquor_jug_tray/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_apricot_straight_stair",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_apricot_straight_stair.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\019-stella_decor_apricot_straight_stair\\generated.png",
+      "dimensions": [
+        1059,
+        1203
+      ],
+      "content_dimensions": [
+        1027,
+        1171
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.545,
+      "source_bounds": [
+        127,
+        13,
+        1154,
+        1184
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/019-stella_decor_apricot_straight_stair/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_moon_spiral_stair",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_moon_spiral_stair.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\020-stella_decor_moon_spiral_stair\\generated.png",
+      "dimensions": [
+        961,
+        1298
+      ],
+      "content_dimensions": [
+        929,
+        1266
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.5877,
+      "source_bounds": [
+        153,
+        23,
+        1082,
+        1289
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/020-stella_decor_moon_spiral_stair/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_petal_wayfinding_sign",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_petal_wayfinding_sign.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\021-stella_decor_petal_wayfinding_sign\\generated.png",
+      "dimensions": [
+        1085,
+        1308
+      ],
+      "content_dimensions": [
+        1053,
+        1276
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.7025,
+      "source_bounds": [
+        65,
+        13,
+        1118,
+        1289
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/021-stella_decor_petal_wayfinding_sign/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_begonia_room_door",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_begonia_room_door.png",
+      "original": "art\\stella_town\\runs\\20261103-193020-e0efaf\\001-stella_decor_begonia_room_door\\generated.png",
+      "dimensions": [
+        1137,
+        1299
+      ],
+      "content_dimensions": [
+        1105,
+        1267
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.2871,
+      "source_bounds": [
+        22,
+        21,
+        1127,
+        1288
+      ],
+      "api_original": "art/stella_town/runs/20261103-193020-e0efaf/001-stella_decor_begonia_room_door/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_silk_fitting_screen",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_silk_fitting_screen.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\023-stella_decor_silk_fitting_screen\\generated.png",
+      "dimensions": [
+        1103,
+        1221
+      ],
+      "content_dimensions": [
+        1071,
+        1189
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.4956,
+      "source_bounds": [
+        96,
+        25,
+        1167,
+        1214
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/023-stella_decor_silk_fitting_screen/generated.png",
+      "background_repair": null
+    },
+    {
+      "prefab": "stella_decor_lotus_wall_sconce",
+      "status": "normalized",
+      "path": "art\\stella_decor\\sprites\\stella_decor_lotus_wall_sconce.png",
+      "original": "art\\stella_town\\runs\\20261103-175656-3af8da\\024-stella_decor_lotus_wall_sconce\\generated.png",
+      "dimensions": [
+        1156,
+        1129
+      ],
+      "content_dimensions": [
+        1124,
+        1097
+      ],
+      "resolution_policy": "native_original_pixels",
+      "color_profile": "sweet_dst_soft_highlights_v1",
+      "chroma_coverage": 0.6317,
+      "source_bounds": [
+        84,
+        54,
+        1208,
+        1151
+      ],
+      "api_original": "art/stella_town/runs/20261103-175656-3af8da/024-stella_decor_lotus_wall_sconce/generated.png",
+      "background_repair": null
+    }
+  ],
+  "previews": [
+    "art\\stella_decor\\previews\\contact-01.png",
+    "art\\stella_decor\\previews\\contact-02.png",
+    "art\\stella_decor\\previews\\contact-03.png",
+    "art\\stella_decor\\previews\\contact-04.png",
+    "art\\stella_decor\\previews\\contact-05.png",
+    "art\\stella_decor\\previews\\contact-06.png",
+    "art\\stella_decor\\previews\\contact-07.png",
+    "art\\stella_decor\\previews\\contact-08.png",
+    "art\\stella_decor\\previews\\contact-09.png",
+    "art\\stella_decor\\previews\\contact-10.png"
+  ],
+  "complete_sprites": 100,
+  "catalog_count": 100,
+  "world_bitmap_resample_count": 0,
+  "resolution_policy": "native_original_pixels",
+  "color_profile": "sweet_dst_soft_highlights_v1"
+}

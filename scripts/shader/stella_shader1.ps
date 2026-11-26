@@ -1,0 +1,16 @@
+#ifdef GL_ES
+precision mediump float;
+#endif
+
+uniform sampler2D tex;
+varying vec3 PS_TEXCOORD;
+uniform vec4 TIMEPARAMS;
+#define TIME TIMEPARAMS.x
+
+void main() {
+    float fade = clamp(TIME * 0.5, 0.0, 1.0); // 渐变速度可调
+    vec4 orig = texture2D(tex, PS_TEXCOORD.xy);
+    vec4 white = vec4(1.0, 1.0, 1.0, fade);   // 白色光效，alpha随fade变化
+    // 先用原贴图，叠加白色光效
+    gl_FragColor = mix(orig, white, fade);
+}

@@ -1,0 +1,253 @@
+{
+  "prefab": "stella_decor_begonia_armchair",
+  "bytes": 427023,
+  "build_version": 6,
+  "anim_version": 4,
+  "texture": {
+    "compression": 2,
+    "mips": [
+      {
+        "width": 1024,
+        "height": 2048,
+        "pitch": 4096,
+        "size": 2097152
+      },
+      {
+        "width": 512,
+        "height": 1024,
+        "pitch": 2048,
+        "size": 524288
+      },
+      {
+        "width": 256,
+        "height": 512,
+        "pitch": 1024,
+        "size": 131072
+      },
+      {
+        "width": 128,
+        "height": 256,
+        "pitch": 512,
+        "size": 32768
+      },
+      {
+        "width": 64,
+        "height": 128,
+        "pitch": 256,
+        "size": 8192
+      },
+      {
+        "width": 32,
+        "height": 64,
+        "pitch": 128,
+        "size": 2048
+      },
+      {
+        "width": 16,
+        "height": 32,
+        "pitch": 64,
+        "size": 512
+      },
+      {
+        "width": 8,
+        "height": 16,
+        "pitch": 32,
+        "size": 128
+      },
+      {
+        "width": 4,
+        "height": 8,
+        "pitch": 16,
+        "size": 32
+      },
+      {
+        "width": 2,
+        "height": 4,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 1,
+        "height": 2,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 1,
+        "height": 1,
+        "pitch": 16,
+        "size": 16
+      }
+    ],
+    "header_size": 128
+  },
+  "textures": [
+    {
+      "compression": 2,
+      "mips": [
+        {
+          "width": 1024,
+          "height": 2048,
+          "pitch": 4096,
+          "size": 2097152
+        },
+        {
+          "width": 512,
+          "height": 1024,
+          "pitch": 2048,
+          "size": 524288
+        },
+        {
+          "width": 256,
+          "height": 512,
+          "pitch": 1024,
+          "size": 131072
+        },
+        {
+          "width": 128,
+          "height": 256,
+          "pitch": 512,
+          "size": 32768
+        },
+        {
+          "width": 64,
+          "height": 128,
+          "pitch": 256,
+          "size": 8192
+        },
+        {
+          "width": 32,
+          "height": 64,
+          "pitch": 128,
+          "size": 2048
+        },
+        {
+          "width": 16,
+          "height": 32,
+          "pitch": 64,
+          "size": 512
+        },
+        {
+          "width": 8,
+          "height": 16,
+          "pitch": 32,
+          "size": 128
+        },
+        {
+          "width": 4,
+          "height": 8,
+          "pitch": 16,
+          "size": 32
+        },
+        {
+          "width": 2,
+          "height": 4,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 1,
+          "height": 2,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 1,
+          "height": 1,
+          "pitch": 16,
+          "size": 16
+        }
+      ],
+      "header_size": 128
+    }
+  ],
+  "atlas_pages": 1,
+  "positive_winding": true,
+  "clips": [
+    {
+      "name": "idle",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 1,
+      "seconds": 0.03333333333333333,
+      "first_bounds": [
+        0.0,
+        -140.0,
+        207.22467041015625,
+        280.0
+      ]
+    },
+    {
+      "name": "hit",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 9,
+      "seconds": 0.3,
+      "first_bounds": [
+        -24.278324127197266,
+        -155.84681701660156,
+        252.64144897460938,
+        311.6936340332031
+      ]
+    }
+  ],
+  "kind": "decor",
+  "world_height": 280,
+  "geometry": {
+    "crop": [
+      16,
+      16,
+      856,
+      1151
+    ],
+    "width": 840,
+    "height": 1135,
+    "anchor": [
+      436.0,
+      1151
+    ],
+    "states": 1,
+    "symbol": 3030429586,
+    "atlas_pages": 1,
+    "layered": false,
+    "state_bounds": [
+      [
+        16,
+        16,
+        856,
+        1151
+      ]
+    ],
+    "symbol_bounds": {
+      "furniture": [
+        -420.0,
+        -1135.0,
+        420.0,
+        0.0
+      ]
+    }
+  },
+  "source_rgba_sha256": "87b2b0906b8cb8458a3feac05bc5390490a6b1ab10c678b53947b62a32e3a5f1",
+  "open_rgba_sha256": null,
+  "provenance": [
+    {
+      "clip": "idle",
+      "source_package": "wood_chair.zip",
+      "source_clip": "idle",
+      "source_facing": 5,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "hit",
+      "source_package": "wood_chair.zip",
+      "source_clip": "hit",
+      "source_facing": 5,
+      "mode": "single_sprite_affine_retarget"
+    }
+  ],
+  "single_sprite_retarget": true,
+  "state_visual": false,
+  "state_mode": "static",
+  "rig_source": null,
+  "limitations": []
+}

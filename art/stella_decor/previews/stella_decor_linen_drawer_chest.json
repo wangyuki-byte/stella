@@ -1,0 +1,429 @@
+{
+  "prefab": "stella_decor_linen_drawer_chest",
+  "bytes": 3931633,
+  "build_version": 6,
+  "anim_version": 4,
+  "texture": {
+    "compression": 2,
+    "mips": [
+      {
+        "width": 4096,
+        "height": 4096,
+        "pitch": 16384,
+        "size": 16777216
+      },
+      {
+        "width": 2048,
+        "height": 2048,
+        "pitch": 8192,
+        "size": 4194304
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "pitch": 4096,
+        "size": 1048576
+      },
+      {
+        "width": 512,
+        "height": 512,
+        "pitch": 2048,
+        "size": 262144
+      },
+      {
+        "width": 256,
+        "height": 256,
+        "pitch": 1024,
+        "size": 65536
+      },
+      {
+        "width": 128,
+        "height": 128,
+        "pitch": 512,
+        "size": 16384
+      },
+      {
+        "width": 64,
+        "height": 64,
+        "pitch": 256,
+        "size": 4096
+      },
+      {
+        "width": 32,
+        "height": 32,
+        "pitch": 128,
+        "size": 1024
+      },
+      {
+        "width": 16,
+        "height": 16,
+        "pitch": 64,
+        "size": 256
+      },
+      {
+        "width": 8,
+        "height": 8,
+        "pitch": 32,
+        "size": 64
+      },
+      {
+        "width": 4,
+        "height": 4,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 2,
+        "height": 2,
+        "pitch": 16,
+        "size": 16
+      },
+      {
+        "width": 1,
+        "height": 1,
+        "pitch": 16,
+        "size": 16
+      }
+    ],
+    "header_size": 138
+  },
+  "textures": [
+    {
+      "compression": 2,
+      "mips": [
+        {
+          "width": 4096,
+          "height": 4096,
+          "pitch": 16384,
+          "size": 16777216
+        },
+        {
+          "width": 2048,
+          "height": 2048,
+          "pitch": 8192,
+          "size": 4194304
+        },
+        {
+          "width": 1024,
+          "height": 1024,
+          "pitch": 4096,
+          "size": 1048576
+        },
+        {
+          "width": 512,
+          "height": 512,
+          "pitch": 2048,
+          "size": 262144
+        },
+        {
+          "width": 256,
+          "height": 256,
+          "pitch": 1024,
+          "size": 65536
+        },
+        {
+          "width": 128,
+          "height": 128,
+          "pitch": 512,
+          "size": 16384
+        },
+        {
+          "width": 64,
+          "height": 64,
+          "pitch": 256,
+          "size": 4096
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "pitch": 128,
+          "size": 1024
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "pitch": 64,
+          "size": 256
+        },
+        {
+          "width": 8,
+          "height": 8,
+          "pitch": 32,
+          "size": 64
+        },
+        {
+          "width": 4,
+          "height": 4,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 2,
+          "height": 2,
+          "pitch": 16,
+          "size": 16
+        },
+        {
+          "width": 1,
+          "height": 1,
+          "pitch": 16,
+          "size": 16
+        }
+      ],
+      "header_size": 138
+    }
+  ],
+  "atlas_pages": 1,
+  "positive_winding": true,
+  "clips": [
+    {
+      "name": "idle",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 1,
+      "seconds": 0.03333333333333333,
+      "first_bounds": [
+        0.0,
+        -220.0,
+        287.4336242675781,
+        440.0
+      ]
+    },
+    {
+      "name": "closed",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 1,
+      "seconds": 0.03333333333333333,
+      "first_bounds": [
+        0.0,
+        -220.0,
+        287.4336242675781,
+        440.0
+      ]
+    },
+    {
+      "name": "opening",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 8,
+      "seconds": 0.26666666666666666,
+      "first_bounds": [
+        0.0,
+        -220.0,
+        287.4336242675781,
+        440.0
+      ]
+    },
+    {
+      "name": "open",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 1,
+      "seconds": 0.03333333333333333,
+      "first_bounds": [
+        0.0,
+        -218.7610626220703,
+        287.4336242675781,
+        437.5221252441406
+      ]
+    },
+    {
+      "name": "closing",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 8,
+      "seconds": 0.26666666666666666,
+      "first_bounds": [
+        0.0,
+        -218.7610626220703,
+        287.4336242675781,
+        437.5221252441406
+      ]
+    },
+    {
+      "name": "hit",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 13,
+      "seconds": 0.43333333333333335,
+      "first_bounds": [
+        11.127967834472656,
+        -212.8094482421875,
+        317.461181640625,
+        425.618896484375
+      ]
+    },
+    {
+      "name": "close",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 8,
+      "seconds": 0.26666666666666666,
+      "first_bounds": [
+        0.0,
+        -218.7610626220703,
+        287.4336242675781,
+        437.5221252441406
+      ]
+    },
+    {
+      "name": "place",
+      "facing": 255,
+      "fps": 30.0,
+      "frames": 25,
+      "seconds": 0.8333333333333334,
+      "first_bounds": [
+        0.0,
+        -220.0,
+        287.4336242675781,
+        440.0
+      ]
+    }
+  ],
+  "kind": "storage",
+  "world_height": 440,
+  "geometry": {
+    "crop": [
+      16,
+      16,
+      828,
+      1259
+    ],
+    "width": 812,
+    "height": 1243,
+    "anchor": [
+      422.0,
+      1259
+    ],
+    "states": 8,
+    "symbol": 3030429586,
+    "atlas_pages": 1,
+    "layered": false,
+    "state_bounds": [
+      [
+        16,
+        16,
+        828,
+        1259
+      ],
+      [
+        16,
+        16,
+        828,
+        1259
+      ],
+      [
+        16,
+        16,
+        828,
+        1259
+      ],
+      [
+        16,
+        16,
+        828,
+        1259
+      ],
+      [
+        16,
+        16,
+        828,
+        1259
+      ],
+      [
+        16,
+        16,
+        828,
+        1259
+      ],
+      [
+        16,
+        16,
+        828,
+        1259
+      ],
+      [
+        16,
+        23,
+        828,
+        1259
+      ]
+    ],
+    "symbol_bounds": {
+      "furniture": [
+        -406.0,
+        -1243.0,
+        406.0,
+        0.0
+      ]
+    }
+  },
+  "source_rgba_sha256": "92ac07632b54dedf4fed1c27d6bb2446e7a05fe1e6effaea03546afb33ca0e9c",
+  "open_rgba_sha256": "56fd334c2c6d258f02dae2c77aa9516e772c6155fc5c5e6be9b2139db5718916",
+  "provenance": [
+    {
+      "clip": "idle",
+      "source_package": "treasure_chest.zip",
+      "source_clip": "closed",
+      "source_facing": 255,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "closed",
+      "source_package": "treasure_chest.zip",
+      "source_clip": "closed",
+      "source_facing": 255,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "opening",
+      "source_package": "treasure_chest.zip",
+      "source_clip": "open",
+      "mode": "registered_local_cross_dissolve",
+      "effective_frames": 8
+    },
+    {
+      "clip": "open",
+      "source_package": "treasure_chest.zip",
+      "source_clip": "open",
+      "source_facing": 255,
+      "mode": "last_frame"
+    },
+    {
+      "clip": "closing",
+      "source_package": "treasure_chest.zip",
+      "source_clip": "close",
+      "mode": "registered_local_cross_dissolve",
+      "effective_frames": 8
+    },
+    {
+      "clip": "hit",
+      "source_package": "treasure_chest.zip",
+      "source_clip": "hit",
+      "source_facing": 255,
+      "mode": "single_sprite_affine_retarget"
+    },
+    {
+      "clip": "close",
+      "source_package": "treasure_chest.zip",
+      "source_clip": "close",
+      "mode": "registered_local_cross_dissolve",
+      "effective_frames": 8
+    },
+    {
+      "clip": "place",
+      "source_package": "treasure_chest.zip",
+      "source_clip": "place",
+      "source_facing": 255,
+      "mode": "single_sprite_affine_retarget"
+    }
+  ],
+  "single_sprite_retarget": true,
+  "state_visual": true,
+  "state_mode": "registered_local_cross_dissolve",
+  "rig_source": null,
+  "limitations": [
+    "Registered-state transitions are local cross-dissolves, not independently hinged leaves."
+  ]
+}

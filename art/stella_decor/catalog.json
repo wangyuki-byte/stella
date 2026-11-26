@@ -1,0 +1,2653 @@
+[
+  {
+    "id": "sd01",
+    "prefab": "stella_decor_peach_petal_fence",
+    "name": "桃瓣矮篱",
+    "category": "庭院栅栏/门/屏风",
+    "kind": "fence",
+    "function": "decor",
+    "description": "交错桃瓣形竖板与花苞柱头形成起伏矮篱，空隙清楚，适合花圃边界。",
+    "prompt": "One short Chinese garden fence section with five overlapping peach-petal pickets, two blossom-bud post finials and a curved lower rail. Pale wood grain shows beneath blush petal tips and cream collars. Small gold pins join the rails; open gaps clearly separate the pickets. Include both complete grounded posts, not an entire enclosure. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "fence",
+    "width": 1179,
+    "height": 890,
+    "world_height": 250,
+    "pickup_materials": [
+      [
+        "boards",
+        2
+      ],
+      [
+        "twigs",
+        2
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 135,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd02",
+    "prefab": "stella_decor_ruyi_knot_fence",
+    "name": "如意绦结栏",
+    "category": "庭院栅栏/门/屏风",
+    "kind": "fence",
+    "function": "decor",
+    "description": "双如意木曲线被绦结浮雕束起，圆柱脚与通透曲线区别于普通竖板篱。",
+    "prompt": "One low Chinese railing made of two mirrored ruyi-shaped wooden curves joined by a carved braided-knot medallion. Round end posts and a straight lower stretcher rest on squat cylindrical feet. Blush cord relief and cream cuffs soften pale timber. Keep large open spaces inside the curves; no adjoining fence sections. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "fence",
+    "width": 1218,
+    "height": 797,
+    "world_height": 240,
+    "pickup_materials": [
+      [
+        "boards",
+        2
+      ],
+      [
+        "rope",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 140,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd03",
+    "prefab": "stella_decor_begonia_lattice_fence",
+    "name": "海棠漏窗栏",
+    "category": "庭院栅栏/门/屏风",
+    "kind": "fence",
+    "function": "decor",
+    "description": "奶白矩框嵌四瓣海棠漏窗，中心浅木斜格留出花瓣形空隙。",
+    "prompt": "One rectangular Chinese fence panel built around a large four-lobed begonia opening. Pale wooden diagonal lattice fills only its center, leaving open petal-shaped gaps. Cream outer rails, blush inner molding, square end posts and broad low foot blocks give it a crisp silhouette. Use tiny gold corner pegs, never written ornament. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "fence",
+    "width": 1122,
+    "height": 1159,
+    "world_height": 280,
+    "pickup_materials": [
+      [
+        "boards",
+        3
+      ],
+      [
+        "twigs",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 155,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd04",
+    "prefab": "stella_decor_bamboo_fan_fence",
+    "name": "竹节团扇篱",
+    "category": "庭院栅栏/门/屏风",
+    "kind": "fence",
+    "function": "decor",
+    "description": "三片半圆扇形竹编片跨在竹节柱之间，宽绳绑扎与放射扇骨清楚可辨。",
+    "prompt": "One Chinese bamboo fence section with three semicircular woven fan inserts along a horizontal rail. Broad radial ribs replace ordinary pickets. Segmented pale bamboo posts carry thick blush silk ties, cream woven fan faces and small gold binding studs. A continuous lower rail and flat post feet keep all pieces connected and grounded. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "fence",
+    "width": 1587,
+    "height": 725,
+    "world_height": 220,
+    "pickup_materials": [
+      [
+        "twigs",
+        4
+      ],
+      [
+        "rope",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 145,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd05",
+    "prefab": "stella_decor_cloud_tile_fence",
+    "name": "云头瓦檐栏",
+    "category": "庭院栅栏/门/屏风",
+    "kind": "fence",
+    "function": "decor",
+    "description": "奶白实心矮墙覆樱粉瓦帽，卷云收头与浅木云纹墙心形成小巧边栏。",
+    "prompt": "One short solid Chinese courtyard boundary panel, not a whole enclosure: cream plaster on a narrow stone plinth, a shallow blush tile cap and curled cloud end crests. A recessed pale-wood cloud medallion decorates the center. Keep the mass compact, with the entire capped top visible and sparse tiny gold fasteners. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "wall_stone",
+    "width": 1029,
+    "height": 873,
+    "world_height": 260,
+    "pickup_materials": [
+      [
+        "cutstone",
+        2
+      ],
+      [
+        "boards",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 150,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd09",
+    "prefab": "stella_decor_begonia_branch_screen",
+    "name": "折枝海棠屏",
+    "category": "庭院栅栏/门/屏风",
+    "kind": "decor",
+    "function": "decor",
+    "description": "三折绢屏呈浅折线，一枝海棠跨过三扇，圆木框与云脚强调独立落地。",
+    "prompt": "One freestanding three-panel Chinese folding screen in a shallow zigzag, with rounded pale-wood frames and short cloud feet. A single flowering begonia branch crosses all cream silk panels, using broad blush blossoms and slender brown twigs without calligraphy. Clearly show hinges, frame thickness and each supporting foot; the botanical painting is integral. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "fence",
+    "width": 1080,
+    "height": 1034,
+    "world_height": 410,
+    "pickup_materials": [
+      [
+        "boards",
+        3
+      ],
+      [
+        "silk",
+        2
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 230,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd10",
+    "prefab": "stella_decor_moon_fan_screen",
+    "name": "漏月团扇屏",
+    "category": "庭院栅栏/门/屏风",
+    "kind": "decor",
+    "function": "decor",
+    "description": "巨型绢团扇固定在弯月木托上，荷叶绣面与双宽脚区别于空心月门。",
+    "prompt": "One oversized circular Chinese silk-fan screen fixed in a crescent-shaped pale wooden cradle with two broad feet. Its cream translucent membrane bears sparse blush lotus-leaf embroidery, a thick rim and tiny gold hub. Offset the cradle below the circle. The fan center is solid silk, not a passage or a floating wall picture. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "fence",
+    "width": 923,
+    "height": 1215,
+    "world_height": 380,
+    "pickup_materials": [
+      [
+        "boards",
+        2
+      ],
+      [
+        "silk",
+        2
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 220,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd11",
+    "prefab": "stella_decor_lotus_orb_cabinet",
+    "name": "莲瓣抱珠柜",
+    "category": "储物/衣柜/柜",
+    "kind": "storage",
+    "function": "storage",
+    "gate_visual": false,
+    "state_visual": true,
+    "door_animation": {
+      "mode": "registered",
+      "frames": 8
+    },
+    "description": "鼓腹双门柜像收拢莲瓣，中央圆珠扣连起弧面门，四只短足托住柜身。",
+    "prompt": "One squat Chinese storage cabinet shaped like closed lotus petals, with a gently bulging body. Curved cream double doors meet beneath a pearl-shaped latch held by pale wooden petal moldings. Blush edge inlays, a broad flat top and four curled short feet define its silhouette. Keep the doors shut, without loose contents or neighboring furniture. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "treasurechest",
+    "width": 991,
+    "height": 1040,
+    "world_height": 240,
+    "pickup_materials": [
+      [
+        "boards",
+        3
+      ],
+      [
+        "goldnugget",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 9,
+    "world_height_before_fix": 150,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd12",
+    "prefab": "stella_decor_begonia_wardrobe",
+    "name": "海棠圆角衣橱",
+    "category": "储物/衣柜/柜",
+    "kind": "storage",
+    "function": "storage",
+    "gate_visual": false,
+    "state_visual": true,
+    "door_animation": {
+      "mode": "registered",
+      "frames": 8
+    },
+    "description": "海棠四瓣拱顶、绢面双门和下方横抽屉组成圆角高衣橱，区别现有粉色衣柜。",
+    "prompt": "One tall Chinese wardrobe with rounded shoulders and a four-lobed begonia crown. Closed pale wooden doors contain cream silk inserts edged in blush scalloped molding. A broad lower drawer sits above short bracket feet, with restrained gold ring handles. Make the center seam and crown clear; avoid a Western rectangular armoire or exposed clothing. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "treasurechest",
+    "width": 785,
+    "height": 1188,
+    "world_height": 520,
+    "pickup_materials": [
+      [
+        "boards",
+        5
+      ],
+      [
+        "silk",
+        2
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 9,
+    "world_height_before_fix": 260,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd13",
+    "prefab": "stella_decor_herb_apothecary",
+    "name": "九格药香柜",
+    "category": "储物/衣柜/柜",
+    "kind": "storage",
+    "function": "storage",
+    "gate_visual": false,
+    "state_visual": true,
+    "door_animation": {
+      "mode": "registered",
+      "frames": 8
+    },
+    "description": "三乘三抽屉药柜用瓷花拉手代替药名标签，弧檐与短托脚形成紧凑轮廓。",
+    "prompt": "One compact Chinese apothecary cabinet with exactly nine drawers in a readable three-by-three grid. Each cream drawer has a petal-shaped ceramic pull, never a label. Pale wooden dividers, blush wave-shaped top molding and sturdy bracket feet frame the grid. Use tiny gold joint dots and no loose jars or medicine around the cabinet. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "treasurechest",
+    "width": 981,
+    "height": 1113,
+    "world_height": 360,
+    "pickup_materials": [
+      [
+        "boards",
+        4
+      ],
+      [
+        "rocks",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 9,
+    "world_height_before_fix": 190,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd14",
+    "prefab": "stella_decor_cloud_sewing_chest",
+    "name": "云匣绣线柜",
+    "category": "储物/衣柜/柜",
+    "kind": "storage",
+    "function": "storage",
+    "gate_visual": false,
+    "state_visual": true,
+    "door_animation": {
+      "mode": "registered",
+      "frames": 8
+    },
+    "description": "云头拱盖绣线箱带短足、线轴侧把和针脚浮雕，保持箱体闭合。",
+    "prompt": "One low Chinese embroidery chest with a domed cloud-shaped lift lid and four tiny feet. Broad blush stitched-border relief ornaments the cream lid; attached pale wooden side handles resemble thread spools. A tiny gold needle-shaped latch sits at the front. Keep the case closed and all handles connected, without detached sewing supplies. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "treasurechest",
+    "width": 1272,
+    "height": 989,
+    "world_height": 210,
+    "pickup_materials": [
+      [
+        "boards",
+        2
+      ],
+      [
+        "silk",
+        2
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 9,
+    "world_height_before_fix": 140,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd15",
+    "prefab": "stella_decor_bamboo_sachet_trunk",
+    "name": "竹编香囊箱",
+    "category": "储物/衣柜/柜",
+    "kind": "storage",
+    "function": "storage",
+    "gate_visual": false,
+    "state_visual": true,
+    "door_animation": {
+      "mode": "registered",
+      "frames": 8
+    },
+    "description": "椭圆竹编箱配奶白包角、樱粉束带和固定侧香囊，不借用现有木桶外形。",
+    "prompt": "One oval Chinese woven-bamboo trunk with a closed rounded lid, broad cream corner protectors and a blush silk belt. A single embroidered sachet is tied securely to its side handle. Coarse diagonal weave, pale wooden skid feet and a small gold buckle establish texture. All details belong to the trunk; no loose contents. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "treasurechest",
+    "width": 1096,
+    "height": 1006,
+    "world_height": 200,
+    "pickup_materials": [
+      [
+        "twigs",
+        4
+      ],
+      [
+        "silk",
+        1
+      ],
+      [
+        "rope",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 9,
+    "world_height_before_fix": 135,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd16",
+    "prefab": "stella_decor_jade_lute_case",
+    "name": "玉扣琴囊柜",
+    "category": "储物/衣柜/柜",
+    "kind": "storage",
+    "function": "storage",
+    "gate_visual": false,
+    "state_visual": true,
+    "door_animation": {
+      "mode": "registered",
+      "frames": 8
+    },
+    "description": "琵琶轮廓立柜下宽上收，闭合软面配双玉扣，下方云头座保证稳定接地。",
+    "prompt": "One upright Chinese instrument-case cabinet shaped like a pipa: pear-shaped lower body, narrow rounded neck and closed cream front panel. Pale wooden edging, blush padded relief and two jade-like clasps suggest a protective case. A broad cloud-shaped base supports it. Depict a closed cabinet, not an exposed musical instrument or a performer. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "treasurechest",
+    "width": 571,
+    "height": 1278,
+    "world_height": 430,
+    "pickup_materials": [
+      [
+        "boards",
+        3
+      ],
+      [
+        "silk",
+        2
+      ],
+      [
+        "goldnugget",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 9,
+    "world_height_before_fix": 240,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd17",
+    "prefab": "stella_decor_butterfly_vanity_chest",
+    "name": "蝶翅妆奁柜",
+    "category": "储物/衣柜/柜",
+    "kind": "storage",
+    "function": "storage",
+    "gate_visual": false,
+    "state_visual": true,
+    "door_animation": {
+      "mode": "registered",
+      "frames": 8
+    },
+    "description": "双蝶翅盖半展开包住固定小镜，下座抽屉与短足相连，不复制现有梳妆台。",
+    "prompt": "One low Chinese cosmetic chest with butterfly-wing lid panels slightly opened around a fixed oval mirror. Cream wings carry broad blush vein inlays. A pale wooden lower drawer box rests on four short curled feet, with a tiny gold pull. Mirror, wings and case form one connected furniture assembly; no separate cosmetics or reflections of people. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "treasurechest",
+    "width": 1093,
+    "height": 1106,
+    "world_height": 310,
+    "pickup_materials": [
+      [
+        "boards",
+        3
+      ],
+      [
+        "goldnugget",
+        1
+      ],
+      [
+        "silk",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 9,
+    "world_height_before_fix": 175,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd18",
+    "prefab": "stella_decor_lotus_tea_cupboard",
+    "name": "莲叶茶器柜",
+    "category": "储物/衣柜/柜",
+    "kind": "storage",
+    "function": "storage",
+    "gate_visual": false,
+    "state_visual": true,
+    "door_animation": {
+      "mode": "registered",
+      "frames": 8
+    },
+    "description": "莲叶圆门夹住中央茶壶展示格，柜体宽而低，茶壶固定内嵌而非散置。",
+    "prompt": "One Chinese tea cupboard with rounded lotus-leaf doors flanking a recessed central niche. One cream teapot is permanently secured inside that niche, not a detached prop. Blush leaf-vein relief, pale shelf edges, a shallow overhanging top and splayed short feet create a broad silhouette. Tiny gold door studs replace labels; no external tableware. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "treasurechest",
+    "width": 1197,
+    "height": 865,
+    "world_height": 260,
+    "pickup_materials": [
+      [
+        "boards",
+        4
+      ],
+      [
+        "rocks",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 9,
+    "world_height_before_fix": 185,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd19",
+    "prefab": "stella_decor_silk_scroll_cabinet",
+    "name": "绫罗卷轴柜",
+    "category": "储物/衣柜/柜",
+    "kind": "storage",
+    "function": "storage",
+    "gate_visual": false,
+    "state_visual": true,
+    "door_animation": {
+      "mode": "registered",
+      "frames": 8
+    },
+    "description": "窄高卷轴柜采用上部菱格、下部双门，无字绫罗卷固定在收纳格内。",
+    "prompt": "One tall narrow Chinese scroll cabinet with diamond pigeonholes above a closed double-door base. Several blank cream and blush silk rolls are secured inside, showing broad spiral ends without writing. Pale wooden sides curve like folded ribbons beneath a rounded crest. Short bracket feet and small gold door rings complete it; no external books or scrolls. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "treasurechest",
+    "width": 761,
+    "height": 1252,
+    "world_height": 480,
+    "pickup_materials": [
+      [
+        "boards",
+        4
+      ],
+      [
+        "papyrus",
+        2
+      ],
+      [
+        "silk",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 9,
+    "world_height_before_fix": 255,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd20",
+    "prefab": "stella_decor_peach_grain_bin",
+    "name": "福桃粮囤",
+    "category": "储物/衣柜/柜",
+    "kind": "storage",
+    "function": "storage",
+    "gate_visual": false,
+    "state_visual": true,
+    "door_animation": {
+      "mode": "registered",
+      "frames": 8
+    },
+    "description": "寿桃形瓷粮囤配浅木箍、叶柄盖与三短足，以桃形寓福，不写福字。",
+    "prompt": "One closed Chinese grain bin shaped like a plump longevity peach, with a cream ceramic belly, blush peach seam and pale wooden reinforcing hoops. A carved leaf forms the lid handle; a tiny gold clasp closes it. Three short wooden feet support the body. Convey good fortune through shape alone, without written characters or exposed grain. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "treasurechest",
+    "width": 885,
+    "height": 1096,
+    "world_height": 220,
+    "pickup_materials": [
+      [
+        "boards",
+        2
+      ],
+      [
+        "rocks",
+        3
+      ],
+      [
+        "rope",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 9,
+    "world_height_before_fix": 165,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd21",
+    "prefab": "stella_decor_begonia_armchair",
+    "name": "海棠扶手椅",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "seat",
+    "description": "四瓣海棠靠背、弯木扶手和薄软垫组成中式单椅，非现有沙发换色。",
+    "prompt": "One Chinese armchair with a four-lobed begonia back, continuous curved arms and a thin cream cushion with blush piping. A carved petal opening pierces the pale wooden back; bowed legs meet simple lower stretchers. Tiny gold joint caps provide restrained accents. Show the empty seat and complete frame, not a sofa or seating set. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "decor_chair_classic",
+    "width": 872,
+    "height": 1167,
+    "world_height": 280,
+    "pickup_materials": [
+      [
+        "boards",
+        3
+      ],
+      [
+        "silk",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 160,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd22",
+    "prefab": "stella_decor_crescent_rocker",
+    "name": "弦月摇椅",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "seat",
+    "description": "双弦月摇轨托起竹编椅面，云头窄靠背与丝绑接点呈现轻巧空架。",
+    "prompt": "One Chinese-inspired rocking chair with two crescent runners, a cream woven seat and a narrow cloud-crested back in pale bamboo-like wood. Blush silk bindings secure its joints; a slim bolster is sewn into the seat edge. Emphasize curved runners and the airy open frame, with tiny gold pins. No occupant or detached cushions. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "decor_chair_rocking",
+    "width": 937,
+    "height": 1109,
+    "world_height": 340,
+    "pickup_materials": [
+      [
+        "boards",
+        3
+      ],
+      [
+        "twigs",
+        2
+      ],
+      [
+        "silk",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 170,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd23",
+    "prefab": "stella_decor_folding_bamboo_stool",
+    "name": "竹韵交杌",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "seat",
+    "description": "交叉竹腿与方形绢坐面组成交杌，中央转轴和下横撑清楚可辨。",
+    "prompt": "One compact Chinese folding stool with crossed X-shaped bamboo legs, a square cream woven seat and blush corner ties. A small gold central pivot explains its construction, and a pale wooden lower crossbar stabilizes it. Keep the silhouette low and airy, exposing the crossed leg ends. No backrest, occupant or extra stools. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "decor_chair_classic",
+    "width": 920,
+    "height": 997,
+    "world_height": 160,
+    "pickup_materials": [
+      [
+        "twigs",
+        4
+      ],
+      [
+        "silk",
+        1
+      ],
+      [
+        "rope",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 120,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd24",
+    "prefab": "stella_decor_jade_drum_stool",
+    "name": "软玉鼓墩",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "seat",
+    "description": "鼓腹瓷墩覆薄软垫，梅花透孔与环形浮点表现中式瓷凳，不作储物罐。",
+    "prompt": "One Chinese porcelain drum stool with a bulging cream body, a flat blush quilted cushion fixed on top and a pale wooden foot ring. Broad plum-blossom side perforations and sparse raised gold nail-like dots suggest traditional garden seating. Keep the cushion shallow and omit lid seams; clearly a seat, not a jar or container. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "decor_chair_classic",
+    "width": 837,
+    "height": 987,
+    "world_height": 160,
+    "pickup_materials": [
+      [
+        "rocks",
+        3
+      ],
+      [
+        "silk",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 125,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd25",
+    "prefab": "stella_decor_lotus_daybed",
+    "name": "莲蓬小坐榻",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "seat",
+    "description": "低长坐榻用莲蓬圆孔裙板、薄垫和两端固定卷枕形成独有休憩轮廓。",
+    "prompt": "One low elongated Chinese daybed with rounded lotus-seedpod end rails, a thin cream mattress and two small blush bolsters sewn to its ends. Large round seed-like cutouts pierce the pale wooden apron above four squat curled feet. Keep the middle seating surface open. No canopy, sleeper, separate pillows or neighboring furniture. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "siestahut",
+    "width": 1422,
+    "height": 731,
+    "world_height": 280,
+    "pickup_materials": [
+      [
+        "boards",
+        4
+      ],
+      [
+        "silk",
+        2
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 145,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd26",
+    "prefab": "stella_decor_silk_canopy_bed",
+    "name": "合欢纱帐床",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "bed",
+    "description": "四细柱撑合欢花形帐顶，纱帷束到柱侧，整床独立而非房间内景。",
+    "prompt": "One freestanding Chinese canopy bed with four slender pale wooden posts, a shallow cream silk canopy and mimosa-petal finials. Blush gauze curtains tie back to each post, revealing a cream mattress and low pierced frame. Show all feet and the full canopy edge. One empty furniture asset, not a room, interior or building cutaway. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "tent",
+    "width": 1114,
+    "height": 1149,
+    "world_height": 650,
+    "pickup_materials": [
+      [
+        "boards",
+        5
+      ],
+      [
+        "silk",
+        4
+      ],
+      [
+        "rope",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 275,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd27",
+    "prefab": "stella_decor_winding_cup_table",
+    "name": "曲水流杯案",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "table",
+    "table_slots": 4,
+    "description": "椭圆案内嵌曲水浅槽，小杯固定槽边，水意象只留在桌体中。",
+    "prompt": "One oval Chinese low table with an inset winding cream ceramic water channel across its pale wooden top. One tiny blush cup is fixed to the channel edge; water remains entirely inside the tabletop. Curved legs, a scalloped apron and tiny gold joint dots complete it. No surrounding stream, chairs or detached tableware. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "decor_table_round",
+    "width": 1191,
+    "height": 815,
+    "world_height": 270,
+    "pickup_materials": [
+      [
+        "boards",
+        3
+      ],
+      [
+        "cutstone",
+        2
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 145,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd28",
+    "prefab": "stella_decor_cloud_eight_immortals_table",
+    "name": "云肩八仙桌",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "table",
+    "table_slots": 4,
+    "description": "方形八仙桌配云肩包角与樱粉细裙边，保留宽桌面和四足，不摆餐椅填数。",
+    "prompt": "One square Chinese Eight Immortals dining table with a broad cream top, pale wooden straight legs and a blush carved apron. Cloud-shoulder corner brackets wrap the upper joints with tiny gold caps; plain lower stretchers keep it sturdy. Show an empty tabletop and complete visible leg structure. No chair set, dishes or dining room. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "decor_table_round",
+    "width": 1123,
+    "height": 1056,
+    "world_height": 260,
+    "pickup_materials": [
+      [
+        "boards",
+        4
+      ],
+      [
+        "goldnugget",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 170,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd29",
+    "prefab": "stella_decor_painted_fan_desk",
+    "name": "画扇书案",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "table",
+    "table_slots": 4,
+    "description": "展开折扇形桌面带放射木嵌纹，固定笔托与无字卷面点出书画用途。",
+    "prompt": "One Chinese writing desk shaped like an opened folding fan, with a curved front edge and radial pale-wood tabletop inlays. Cream panels, blush fretwork apron and two curved trestle feet define it. A brush rest and blank rolled silk surface are built into one rear recess. No writing, loose stationery or external furniture. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "decor_table_round",
+    "width": 1313,
+    "height": 984,
+    "world_height": 260,
+    "pickup_materials": [
+      [
+        "boards",
+        4
+      ],
+      [
+        "papyrus",
+        2
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 165,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd30",
+    "prefab": "stella_decor_moon_zither_table",
+    "name": "琴弦抚月案",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "table",
+    "table_slots": 2,
+    "description": "七弦面直接嵌入细长琴案，月牙托脚、弦尾金扣与月形音孔形成一体家具。",
+    "prompt": "One long narrow Chinese zither table with a seven-string guqin playing surface built into its cream top, not a detached instrument. Pale wooden crescent trestle feet support the blush-edged frame. Seven readable strings end in tiny gold tuning dots beside a moon-shaped sound opening. No performer, chair, notation or additional instrument. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "decor_table_round",
+    "width": 1442,
+    "height": 817,
+    "world_height": 220,
+    "pickup_materials": [
+      [
+        "boards",
+        4
+      ],
+      [
+        "silk",
+        2
+      ],
+      [
+        "goldnugget",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 150,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd31",
+    "prefab": "stella_decor_rabbit_lotus_lamp",
+    "name": "玉兔莲灯",
+    "category": "灯笼/灯具/挂饰",
+    "kind": "light",
+    "function": "light",
+    "description": "奶白雕兔托起透亮莲瓣灯，兔与莲花同落圆木座，非活体动物或星星灯换色。",
+    "prompt": "One Chinese lotus lamp held by a small carved cream rabbit on a round pale wooden base. The rabbit is an attached ceramic sculpture, not a living animal. Broad translucent blush lotus petals surround a warm ivory light core above its paws. Tiny gold petal tips accent the compact silhouette; keep all glow within the lamp. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "nightlight",
+    "width": 774,
+    "height": 1065,
+    "world_height": 260,
+    "pickup_materials": [
+      [
+        "rocks",
+        3
+      ],
+      [
+        "petals",
+        2
+      ],
+      [
+        "lightbulb",
+        1
+      ]
+    ],
+    "light_radius": 2,
+    "storage_slots": 0,
+    "world_height_before_fix": 150,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd32",
+    "prefab": "stella_decor_hydrangea_palace_lantern",
+    "name": "绣球宫灯",
+    "category": "灯笼/灯具/挂饰",
+    "kind": "light",
+    "function": "light",
+    "description": "球形分瓣宫灯悬在弯木托架上，花簇绢面、上下小金帽和圆脚组成完整灯体。",
+    "prompt": "One spherical Chinese palace lantern hanging from its own arched pale wooden stand with a broad round foot. Segmented cream silk panels carry large blush hydrangea-petal motifs; small gold caps and a short attached tassel frame the shade. Show the connecting hook and full stand. Warm light stays inside the silk globe, without detached lanterns. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "redlantern",
+    "width": 465,
+    "height": 711,
+    "world_height": 380,
+    "pickup_materials": [
+      [
+        "boards",
+        2
+      ],
+      [
+        "silk",
+        2
+      ],
+      [
+        "lightbulb",
+        1
+      ]
+    ],
+    "light_radius": 3,
+    "storage_slots": 0,
+    "world_height_before_fix": 225,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd33",
+    "prefab": "stella_decor_lotus_leaf_floor_lamp",
+    "name": "荷叶行灯",
+    "category": "灯笼/灯具/挂饰",
+    "kind": "light",
+    "function": "light",
+    "description": "弯荷梗立灯用叶形底座承重，大荷叶檐下悬一枚棱面柔光灯罩。",
+    "prompt": "One tall Chinese floor lamp with a curved pale wooden lotus-stem post, broad cream lotus-leaf canopy and a single faceted blush shade beneath it. A flattened leaf-shaped base supports the stem. Tiny gold vein joints and soft ivory light distinguish the lamp. Include the canopy, attached shade and entire grounded base; no plants beside it. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "nightlight",
+    "width": 384,
+    "height": 670,
+    "world_height": 380,
+    "pickup_materials": [
+      [
+        "boards",
+        2
+      ],
+      [
+        "silk",
+        2
+      ],
+      [
+        "lightbulb",
+        1
+      ]
+    ],
+    "light_radius": 3,
+    "storage_slots": 0,
+    "world_height_before_fix": 240,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd34",
+    "prefab": "stella_decor_butterfly_gauze_lamp",
+    "name": "双蝶纱灯",
+    "category": "灯笼/灯具/挂饰",
+    "kind": "light",
+    "function": "light",
+    "description": "双层蝶翼纱面交错成一只灯罩，短竹座与微小金脉让低矮灯具轮廓清楚。",
+    "prompt": "One low Chinese gauze lamp whose single shade is formed by two overlapping sculpted butterfly-wing layers. Cream inner wings and blush translucent outer wings carry broad gold vein tips around a warm ivory core. A short segmented pale bamboo pedestal ends in a flat circular foot. Wings are fixed lamp panels, not insects or flying decorations. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "nightlight",
+    "width": 696,
+    "height": 692,
+    "world_height": 300,
+    "pickup_materials": [
+      [
+        "twigs",
+        3
+      ],
+      [
+        "silk",
+        2
+      ],
+      [
+        "lightbulb",
+        1
+      ]
+    ],
+    "light_radius": 2,
+    "storage_slots": 0,
+    "world_height_before_fix": 160,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd35",
+    "prefab": "stella_decor_cloud_step_beacon",
+    "name": "云阶灯塔",
+    "category": "灯笼/灯具/挂饰",
+    "kind": "light",
+    "function": "light",
+    "description": "三级错落云阶形成小型灯塔，每层暖窗只在灯体内发亮，完整瓦檐不裁切。",
+    "prompt": "One compact Chinese garden beacon shaped like three staggered cloud-edged pagoda tiers on a single stone foot. Cream bodies contain broad warm ivory windows; shallow blush tile caps and pale wooden brackets step upward to one rounded gold finial. Keep every eave visible and light confined to the windows. This is a lamp, not a full building. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "nightlight",
+    "width": 392,
+    "height": 736,
+    "world_height": 390,
+    "pickup_materials": [
+      [
+        "cutstone",
+        3
+      ],
+      [
+        "goldnugget",
+        1
+      ],
+      [
+        "lightbulb",
+        2
+      ]
+    ],
+    "light_radius": 4,
+    "storage_slots": 0,
+    "world_height_before_fix": 250,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd36",
+    "prefab": "stella_decor_ginkgo_paper_lamp",
+    "name": "银杏纸灯",
+    "category": "灯笼/灯具/挂饰",
+    "kind": "light",
+    "function": "light",
+    "description": "银杏扇叶形折纸灯罩立在椭圆木座上，宽折纹与奶白内光突出纸灯结构。",
+    "prompt": "One Chinese paper lamp with an upright fan-shaped ginkgo-leaf shade, wide folded pleats and a gently notched top edge. Cream inner paper glows warmly through blush outer folds. A short pale wooden neck joins an oval grounded base, with one small gold collar. Keep the shade leaf-shaped rather than spherical; no loose paper or surrounding foliage. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "nightlight",
+    "width": 583,
+    "height": 712,
+    "world_height": 300,
+    "pickup_materials": [
+      [
+        "boards",
+        1
+      ],
+      [
+        "papyrus",
+        2
+      ],
+      [
+        "lightbulb",
+        1
+      ]
+    ],
+    "light_radius": 2,
+    "storage_slots": 0,
+    "world_height_before_fix": 175,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd37",
+    "prefab": "stella_decor_peach_bell_lantern",
+    "name": "桃铃串灯",
+    "category": "灯笼/灯具/挂饰",
+    "kind": "light",
+    "function": "light",
+    "description": "三枚桃铃形小灯错落系在卷枝架上，完整支架与脚座保持落地，不画悬空串灯。",
+    "prompt": "One Chinese standing string-lantern assembly with three peach-bell-shaped glowing silk shades at staggered heights. Each hangs by a visible short cord from the same curling pale wooden branch support. Cream rims, blush bell bodies and tiny gold clappers surround ivory light. A broad three-lobed foot grounds the stand; no detached shades or extra lamps. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "redlantern",
+    "width": 804,
+    "height": 1249,
+    "world_height": 390,
+    "pickup_materials": [
+      [
+        "boards",
+        2
+      ],
+      [
+        "silk",
+        3
+      ],
+      [
+        "rope",
+        1
+      ],
+      [
+        "lightbulb",
+        2
+      ]
+    ],
+    "light_radius": 3,
+    "storage_slots": 0,
+    "world_height_before_fix": 230,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd38",
+    "prefab": "stella_decor_mandarin_duck_basin_lamp",
+    "name": "鸳鸯水盏",
+    "category": "灯笼/灯具/挂饰",
+    "kind": "light",
+    "function": "light",
+    "description": "浅瓷盏中的雕刻鸳鸯共托单枚莲芯灯，水纹与鸟形均为灯体部件而非池塘场景。",
+    "prompt": "One low Chinese basin lamp: two small carved mandarin-duck sculptures support a single luminous lotus core inside a shallow cream ceramic bowl. Blush wing relief, contained ripple marks, a pale wooden foot ring and tiny gold beaks add sweetness. The ducks and water are fixed lamp details, never living birds, a pond or a garden scene. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "nightlight",
+    "width": 1104,
+    "height": 784,
+    "world_height": 200,
+    "pickup_materials": [
+      [
+        "rocks",
+        3
+      ],
+      [
+        "goldnugget",
+        1
+      ],
+      [
+        "lightbulb",
+        1
+      ]
+    ],
+    "light_radius": 2,
+    "storage_slots": 0,
+    "world_height_before_fix": 130,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd39",
+    "prefab": "stella_decor_jade_chime_stand",
+    "name": "玉珮风铃",
+    "category": "灯笼/灯具/挂饰",
+    "kind": "decor",
+    "function": "decor",
+    "description": "弧木风铃架悬三枚玉珮圆片与小铃，脚座自包含；不设发光，也不承诺声音逻辑。",
+    "prompt": "One freestanding Chinese wind-chime ornament with an arched pale wooden support and broad crescent foot. Three cream jade-like discs hang on blush cords beside one tiny gold bell; disc surfaces show simple petal relief without characters or numerals. Clearly connect every cord to the arch. Non-luminous, with no wall, floating parts or external hanging point. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "homesign",
+    "width": 751,
+    "height": 1189,
+    "world_height": 350,
+    "pickup_materials": [
+      [
+        "boards",
+        2
+      ],
+      [
+        "rope",
+        1
+      ],
+      [
+        "goldnugget",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 205,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd40",
+    "prefab": "stella_decor_ruyi_knot_rack",
+    "name": "如意结饰架",
+    "category": "灯笼/灯具/挂饰",
+    "kind": "decor",
+    "function": "decor",
+    "description": "独立窄架托起大如意编结、珠坠与双穗，挂饰自带木脚，非灯具。",
+    "prompt": "One tall narrow Chinese decorative knot rack with a pale wooden lattice frame and two curved feet. A large blush braided ruyi knot hangs centrally from the crossbar, ending in one cream pearl drop and two thick silk tassels. Tiny gold cord collars accent the braid. Include its complete support structure; non-luminous, without lettering or a wall backdrop. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "homesign",
+    "width": 402,
+    "height": 721,
+    "world_height": 350,
+    "pickup_materials": [
+      [
+        "boards",
+        2
+      ],
+      [
+        "silk",
+        2
+      ],
+      [
+        "rope",
+        2
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 220,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd41",
+    "prefab": "stella_decor_plum_bonsai",
+    "name": "梅影盆景",
+    "category": "园艺陈设",
+    "kind": "decor",
+    "function": "decor",
+    "description": "弯梅干与稀疏粉花立在扁瓷盆中，浅木托足和大枝势区别于现有紫藤。",
+    "prompt": "One Chinese plum bonsai with a strongly bent brown trunk, three readable branching arms and sparse broad blush blossoms. A shallow oval cream porcelain pot contains the entire root base and rests on pale wooden feet. Tiny gold rim studs are restrained. Keep every branch attached, no surrounding trees, falling petals, landscape or duplicate bonsai. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "pottedfern",
+    "width": 1014,
+    "height": 1108,
+    "world_height": 230,
+    "pickup_materials": [
+      [
+        "twigs",
+        3
+      ],
+      [
+        "rocks",
+        2
+      ],
+      [
+        "petals",
+        2
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 190,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd42",
+    "prefab": "stella_decor_lotus_water_jar",
+    "name": "莲芯水缸",
+    "category": "园艺陈设",
+    "kind": "decor",
+    "function": "decor",
+    "description": "鼓腹开口水缸养一株莲，宽莲叶和花苞均从缸内长出，水面仅留在缸口。",
+    "prompt": "One Chinese lotus water jar with a broad cream ceramic belly, open round mouth, blush lotus medallion and a pale wooden foot ring. One rooted lotus plant grows from the contained water: two large leaves and one closed pink bud. Sparse gold rim accents complete it. No external pond, loose pots, fish or luminous flower. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "pottedfern",
+    "width": 523,
+    "height": 655,
+    "world_height": 240,
+    "pickup_materials": [
+      [
+        "rocks",
+        3
+      ],
+      [
+        "petals",
+        2
+      ],
+      [
+        "seeds",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 170,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd43",
+    "prefab": "stella_decor_peony_footed_planter",
+    "name": "牡丹花钵",
+    "category": "园艺陈设",
+    "kind": "decor",
+    "function": "decor",
+    "description": "高足花钵盛三朵层瓣牡丹，瓷碗、云脚和宽叶形成一体，避免重复花盆填数。",
+    "prompt": "One Chinese footed peony planter with a wide cream ceramic bowl, pale wooden cloud-scroll pedestal and three large layered blush peony blooms. Broad muted leaves cluster tightly within the bowl. Tiny gold curls mark the foot, not the petals. Show all flowers fully attached and the whole supporting pedestal; no surrounding flowerbed or extra vessels. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "pottedfern",
+    "width": 710,
+    "height": 736,
+    "world_height": 240,
+    "pickup_materials": [
+      [
+        "rocks",
+        3
+      ],
+      [
+        "petals",
+        3
+      ],
+      [
+        "twigs",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 185,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd44",
+    "prefab": "stella_decor_bamboo_moon_planter",
+    "name": "翠竹月窗架",
+    "category": "园艺陈设",
+    "kind": "decor",
+    "function": "decor",
+    "description": "方形长槽固定竹丛与圆月攀架，底槽占住开口，清楚区别于可通行月门。",
+    "prompt": "One Chinese bamboo planter with a rectangular cream trough and a circular pale wooden moon trellis rising from its back. A small rooted bamboo cluster crosses the ring with broad muted leaves; blush bindings and tiny gold joints ornament the support. The trough blocks the bottom opening, clearly making a planter rather than a gate. No surrounding grove. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "pottedfern",
+    "width": 552,
+    "height": 704,
+    "world_height": 420,
+    "pickup_materials": [
+      [
+        "boards",
+        3
+      ],
+      [
+        "twigs",
+        4
+      ],
+      [
+        "rope",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 255,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd45",
+    "prefab": "stella_decor_grape_swing_arbor",
+    "name": "葡枝秋千架",
+    "category": "园艺陈设",
+    "kind": "decor",
+    "function": "seat",
+    "description": "葡藤缠绕浅木小架，空秋千连在顶梁，根部嵌入双底槽；仅规划装饰外形。",
+    "prompt": "One Chinese garden swing arbor with two pale wooden posts, a curved top beam and an empty cream swing seat suspended on visible blush ropes. Rooted grape vines climb from two troughs integrated into its feet, bearing broad leaves and a few pale-pink grape clusters. Tiny gold joint caps accent the frame. No occupant, separate planters or landscape. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "pottedfern",
+    "width": 620,
+    "height": 738,
+    "world_height": 620,
+    "pickup_materials": [
+      [
+        "boards",
+        4
+      ],
+      [
+        "rope",
+        2
+      ],
+      [
+        "twigs",
+        3
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 280,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd46",
+    "prefab": "stella_decor_begonia_flower_cart",
+    "name": "海棠藤车",
+    "category": "园艺陈设",
+    "kind": "decor",
+    "function": "decor",
+    "description": "单前轮花车配长木柄与海棠藤，后撑脚保证独立站稳，不用商铺或多盆花拼数。",
+    "prompt": "One Chinese ornamental flower wheelbarrow with one large pale wooden spoked front wheel, two long handles and two short rear support feet. A cream scalloped planting box holds attached trailing begonia stems with broad blush blooms. Tiny gold wheel-hub accents complete its asymmetrical silhouette. No vendor, goods, extra pots or detached flowers. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "pottedfern",
+    "width": 1347,
+    "height": 682,
+    "world_height": 235,
+    "pickup_materials": [
+      [
+        "boards",
+        3
+      ],
+      [
+        "twigs",
+        2
+      ],
+      [
+        "petals",
+        3
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 185,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd47",
+    "prefab": "stella_decor_cloud_birdbath",
+    "name": "云纹鸟饮台",
+    "category": "园艺陈设",
+    "kind": "decor",
+    "function": "decor",
+    "description": "云纹立柱承浅鸟饮盆，整盆水纹内收，无活鸟或水景场景。",
+    "prompt": "One Chinese garden birdbath with a shallow cream scalloped basin on a carved cloud-scroll column and broad pale stone foot. Contained water uses two simple blush-tinted ripple lines; tiny gold rim pins add warmth beside pale wooden inset bands. Show the entire column and basin. No birds, fountain spray, surrounding garden or additional basins. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "chesspiece_bishop",
+    "width": 612,
+    "height": 716,
+    "world_height": 290,
+    "pickup_materials": [
+      [
+        "cutstone",
+        3
+      ],
+      [
+        "rocks",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 180,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd48",
+    "prefab": "stella_decor_osmanthus_scholar_rock",
+    "name": "桂香太湖石",
+    "category": "园艺陈设",
+    "kind": "decor",
+    "function": "decor",
+    "description": "穿孔太湖石与一枝桂花共落浅盘，花枝从石缝扎根，不扩展成山水盆景组。",
+    "prompt": "One Chinese scholar-rock planter: a tall pierced cream Taihu stone with three large irregular openings rises from a shallow pale wooden tray. One small rooted osmanthus branch emerges from a crevice, carrying broad muted leaves and sparse blush-gold buds. A pink rim band ties the composition together. No mountains, loose rocks or surrounding plants. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "chesspiece_bishop",
+    "width": 546,
+    "height": 704,
+    "world_height": 290,
+    "pickup_materials": [
+      [
+        "rocks",
+        4
+      ],
+      [
+        "twigs",
+        2
+      ],
+      [
+        "petals",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 205,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd49",
+    "prefab": "stella_decor_diamond_seedling_bench",
+    "name": "菱格育苗台",
+    "category": "园艺陈设",
+    "kind": "decor",
+    "function": "decor",
+    "description": "三阶育苗台用菱格背板与固定浅育苗格成形，幼叶稀疏可辨，不另设储物格。",
+    "prompt": "One Chinese seedling bench with three stepped pale wooden tiers and a diamond-lattice back. Each tier has one built-in cream shallow planting trough holding a few distinct broad seedlings, not many detached pots. Blush shelf lips, splayed feet and tiny gold corner caps soften the structure. Keep the seedlings sparse and the complete bench visible; no greenhouse scene. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "pottedfern",
+    "width": 1260,
+    "height": 753,
+    "world_height": 280,
+    "pickup_materials": [
+      [
+        "boards",
+        3
+      ],
+      [
+        "twigs",
+        2
+      ],
+      [
+        "seeds",
+        2
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 210,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd50",
+    "prefab": "stella_decor_bamboo_spout_fountain",
+    "name": "竹节滴泉台",
+    "category": "园艺陈设",
+    "kind": "decor",
+    "function": "decor",
+    "description": "固定竹节出水嘴立在八角浅盆内，细水线不越盆沿，不采用日式摆动竹筒结构。",
+    "prompt": "One Chinese ornamental bamboo-spout fountain built into a cream octagonal basin. A fixed upright pale bamboo post carries a short horizontal spout; one narrow water thread falls into the contained basin. Blush cloud-relief sides and a tiny gold lotus cap provide detail. No rocking bamboo mechanism, surrounding pond, scenery or separate water vessels. Render one complete isolated 2D Don't Starve Together hand-painted game object, never a scene or a set. Sweet Chinese design in cherry-blossom pink, creamy white, pale wood and tiny gold accents; irregular deep-brown outlines, flat watercolor shading and readable sprite details. Do not use teal, turquoise, cyan or blue-green on the object, including its plants, water and light. Approximately 30-degree overhead three-quarter view, front and right side visible; bottom-centered ground contact, complete silhouette and generous clear padding, no cropped eaves or parts. Transparent background; no scenery, people, text, lettering, watermark, photographs or 3D rendering. Output RGBA with transparent alpha background; if unavailable, output pure white for later alpha extraction.",
+    "reference_prefab": "waterpump",
+    "width": 611,
+    "height": 677,
+    "world_height": 250,
+    "pickup_materials": [
+      [
+        "twigs",
+        4
+      ],
+      [
+        "cutstone",
+        2
+      ],
+      [
+        "rocks",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "world_height_before_fix": 180,
+    "scale_reference": "native_2d_pixel_bounds: Wilson idle ~400; fence ~246; chair ~244-267; wardrobe ~484; pig_house ~994",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd61",
+    "prefab": "stella_decor_apricot_reception_desk",
+    "name": "杏花迎宾台",
+    "category": "接待/商业柜台",
+    "kind": "decor",
+    "function": "service",
+    "service": "inn",
+    "semantic": "inn_reception",
+    "description": "横长前台有退让的接待凹口、固定算盘与钥匙挂架，负责统一币入住服务，不是普通餐桌。",
+    "prompt": "One Chinese inn reception desk with a long pale-wood counter, a recessed guest-facing center, cream apricot-petal front panels and blush curved end wings. A small abacus is secured in one rear recess and a short key-hook rail is attached to the back; no readable ledger or letters. Show an unobstructed front approach, thick counter edge and bracket feet. This is one connected furniture object, not a reception scene. High-definition 2D Don't Starve Together hand-painted sprite, sweet cherry-blossom pink, creamy white, pale wood and only tiny gold accents, irregular deep-brown outlines, soft flat watercolor shading. Thirty-degree overhead three-quarter view with front and right visible, complete silhouette, generous padding and bottom-centered base. Transparent RGBA background by default; no ground plane, scenery, people, text, lettering, watermark, photography or 3D render. No cyan, teal, turquoise or blue-green anywhere on the object.",
+    "reference_prefab": "decor_table_round",
+    "width": 1156,
+    "height": 621,
+    "world_height": 360,
+    "pickup_materials": [
+      [
+        "boards",
+        5
+      ],
+      [
+        "goldnugget",
+        1
+      ],
+      [
+        "papyrus",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 5,
+      "depth": 1.8
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd62",
+    "prefab": "stella_decor_peony_banquet_table",
+    "name": "牡丹圆宴桌",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "table",
+    "table_slots": 4,
+    "description": "大圆桌采用层瓣裙板与中央小转盘，适合多人围坐摆餐食，区别于方八仙桌。",
+    "prompt": "One large Chinese round banquet table with a broad empty cream tabletop, a small built-in central serving turntable, layered blush peony-petal apron and four thick pale-wood cabriole legs. Tiny gold corner joints and the visible round edge make the dining surface readable. Do not include chairs, dishes or a room; leave ample space on the top for separately attached food sprites. One complete isolated high-definition 2D Don't Starve Together hand-painted furniture sprite, sweet cherry-blossom pink, creamy white, pale wood and restrained tiny gold, irregular deep-brown outlines and flat watercolor shading. Thirty-degree overhead three-quarter view, front and right visible, full silhouette and all feet, bottom-centered base, generous padding. Transparent RGBA background by default; no ground plane, scenery, people, text, lettering, watermark, photographic or 3D treatment. Never use cyan, teal, turquoise or blue-green on any part.",
+    "reference_prefab": "decor_table_round",
+    "width": 1308,
+    "height": 650,
+    "world_height": 320,
+    "pickup_materials": [
+      [
+        "boards",
+        5
+      ],
+      [
+        "goldnugget",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 4,
+      "depth": 4
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd63",
+    "prefab": "stella_decor_shared_feast_table",
+    "name": "长席共食案",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "table",
+    "table_slots": 4,
+    "description": "长方共食桌由双门形脚与连贯木面构成，长桌与圆宴桌在轮廓和用途上明显不同。",
+    "prompt": "One long rectangular Chinese communal dining table with an empty pale-wood plank top, cream cloud-shaped corner guards and a narrow blush apron. Two strong portal-shaped trestles and one low stretcher support the entire connected table. Emphasize the long usable surface and visible leg spacing; no benches, food or surrounding dining scene. High-definition isolated 2D Don't Starve Together hand-painted game furniture, sweet pink, creamy white and pale wood with tiny gold pins, irregular deep-brown outlines, soft flat watercolor shading. Approximately thirty-degree overhead three-quarter view showing front and right, full silhouette and bottom-centered contact with generous clear padding. Transparent RGBA background by default. No ground plane, people, scenery, readable text, lettering, watermark, photo or 3D render. No cyan, teal, turquoise or blue-green anywhere on the object.",
+    "reference_prefab": "decor_table_round",
+    "width": 1275,
+    "height": 644,
+    "world_height": 300,
+    "pickup_materials": [
+      [
+        "boards",
+        5
+      ],
+      [
+        "rope",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 5.5,
+      "depth": 2.5
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd64",
+    "prefab": "stella_decor_guest_bedside_table",
+    "name": "枕边小方几",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "table",
+    "table_slots": 2,
+    "description": "低小方几有单层托板与内收直足，适合房内床边灯茶，不与高柜混淆。",
+    "prompt": "One small square Chinese bedside table with an empty cream top, pale-wood recessed straight legs, a single open lower shelf and blush scalloped rim. One tiny gold joint cap at each upper corner provides restrained detail. Keep it low, compact and clearly a usable table, without a drawer, lamp or teacup already on top. One isolated high-definition 2D Don't Starve Together hand-painted sprite, sweet cherry-blossom pink, creamy white and pale wood, irregular deep-brown contours and flat watercolor shading. Thirty-degree overhead three-quarter view, front and right visible, complete silhouette with bottom-centered feet and generous padding. Default transparent RGBA background. No floor, ground plane, people, scenery, text, lettering, watermark, photo or 3D render. Absolutely no cyan, teal, turquoise or blue-green on the object.",
+    "reference_prefab": "decor_table_round",
+    "width": 714,
+    "height": 638,
+    "world_height": 190,
+    "pickup_materials": [
+      [
+        "boards",
+        2
+      ],
+      [
+        "twigs",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 1.7,
+      "depth": 1.7
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd65",
+    "prefab": "stella_decor_halfmoon_tea_table",
+    "name": "半月品茗几",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "table",
+    "table_slots": 2,
+    "description": "半圆品茗几一边平直一边弧展，双如意托脚，适合雅间或窗前独饮。",
+    "prompt": "One Chinese half-moon tea table with a straight rear edge and a broad semicircular empty cream top. Two pale-wood ruyi-shaped trestle feet connect beneath a blush pierced apron, with a few tiny gold joint pins. Show the asymmetrical tabletop silhouette and unobstructed usable surface; no tea set, seats or interior scene. One isolated high-definition 2D Don't Starve Together hand-painted object, sweet cherry-blossom pink, creamy white and pale wood, irregular deep-brown outlines and flat watercolor shading. Thirty-degree overhead three-quarter view showing front and right, complete furniture with generous padding and bottom-centered contact. Transparent RGBA by default. No ground plane, scenery, people, readable text, lettering, watermark, photographs or 3D render. No cyan, teal, turquoise or blue-green in the object.",
+    "reference_prefab": "decor_table_round",
+    "width": 867,
+    "height": 661,
+    "world_height": 250,
+    "pickup_materials": [
+      [
+        "boards",
+        3
+      ],
+      [
+        "cutstone",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 3,
+      "depth": 2
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd66",
+    "prefab": "stella_decor_tea_tasting_counter",
+    "name": "玉盏试茶柜台",
+    "category": "接待/商业柜台",
+    "kind": "decor",
+    "function": "service",
+    "service": "tea",
+    "semantic": "tea_shop_counter",
+    "description": "茶铺服务台用内嵌沥茶槽、陶壶托与茶罐后栏明确点茶购买用途。",
+    "prompt": "One Chinese tea-service counter with an elongated cream front, pale-wood stepped working top and an inset draining tray. A fixed ceramic kettle cradle and a short rear rail holding three closed tea tins are integrated into the single counter. Blush lotus relief and tiny gold pull rings distinguish it from an inn desk. No clerk, customers, loose cups or shop scene. High-definition isolated 2D Don't Starve Together hand-painted sprite, sweet cherry-blossom pink, creamy white, pale wood and very small gold accents, irregular deep-brown outlines and flat watercolor shading. Thirty-degree overhead three-quarter view with front and right visible, full silhouette and bottom-centered grounded feet, generous padding. Transparent RGBA background by default; no floor, scenery, people, text, lettering, watermark, photography or 3D render. Never cyan, teal, turquoise or blue-green on the object.",
+    "reference_prefab": "decor_table_round",
+    "width": 867,
+    "height": 695,
+    "world_height": 360,
+    "pickup_materials": [
+      [
+        "boards",
+        4
+      ],
+      [
+        "rocks",
+        2
+      ],
+      [
+        "goldnugget",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 4.5,
+      "depth": 1.8
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd67",
+    "prefab": "stella_decor_silk_sales_counter",
+    "name": "绫花售绸台",
+    "category": "接待/商业柜台",
+    "kind": "decor",
+    "function": "service",
+    "service": "silk",
+    "semantic": "silk_shop_counter",
+    "description": "售绸台一端卷轴量布架另一端宽操作台，固定少量展示绸卷，轮廓与茶柜不同。",
+    "prompt": "One Chinese silk-sales counter with a broad pale-wood measuring surface, cream ribbon-fold front panels and a tall fabric-roll cradle attached at one end. Two secured blush and ivory textile rolls show large blank spiral ends. A fixed unmarked measuring rod and tiny gold collars convey tailoring without numbers. This is one connected counter, not a stall scene. High-definition isolated 2D Don't Starve Together hand-painted furniture, sweet cherry-blossom pink, creamy white and pale wood with sparse tiny gold, irregular deep-brown outlines, flat watercolor shading. Thirty-degree overhead three-quarter view, front and right visible, full silhouette, generous clear padding and bottom-centered contact. Transparent RGBA by default. No ground, people, scenery, text, lettering, watermark, photographic image or 3D render. No cyan, teal, turquoise or blue-green on fabrics or wood.",
+    "reference_prefab": "decor_table_round",
+    "width": 1273,
+    "height": 696,
+    "world_height": 390,
+    "pickup_materials": [
+      [
+        "boards",
+        5
+      ],
+      [
+        "silk",
+        2
+      ],
+      [
+        "goldnugget",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 5,
+      "depth": 2
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd68",
+    "prefab": "stella_decor_material_scales_counter",
+    "name": "衡材收购台",
+    "category": "接待/商业柜台",
+    "kind": "decor",
+    "function": "service",
+    "service": "silk",
+    "semantic": "material_buyback_counter",
+    "description": "附固定双盘秤和凹托盘的收购台供卖出原版材料换统一币，无文字招牌。",
+    "prompt": "One Chinese material-buyback counter with a deep cream receiving tray, sturdy pale-wood box base and a brass-colored balance scale permanently attached to its rear edge. Two shallow scale pans hang on visible dark-brown chains; blush protective corner pads and one small gold latch soften the utilitarian shape. The scale and desk are a single connected service object. No goods piles, trader, writing or store scene. High-definition 2D Don't Starve Together isolated hand-painted sprite, sweet cherry-blossom pink, creamy white, pale wood and restrained gold details, irregular deep-brown contours and flat watercolor shading. Thirty-degree overhead three-quarter view showing front and right, complete silhouette, generous padding and bottom-centered base. Default transparent RGBA background; no ground, scenery, people, text, lettering, watermark, photo or 3D render. No cyan, teal, turquoise or blue-green on any part.",
+    "reference_prefab": "decor_table_round",
+    "width": 630,
+    "height": 686,
+    "world_height": 420,
+    "pickup_materials": [
+      [
+        "boards",
+        4
+      ],
+      [
+        "goldnugget",
+        2
+      ],
+      [
+        "rope",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 3.8,
+      "depth": 2
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd69",
+    "prefab": "stella_decor_pastry_display_stall",
+    "name": "花糕挑帘摊",
+    "category": "接待/商业柜台",
+    "kind": "decor",
+    "function": "service",
+    "service": "grocery",
+    "semantic": "pastry_stall",
+    "description": "独立轻摊架带半掀绢帘与斜展示盘，是售卖摊位而不是新增整栋点心屋。",
+    "prompt": "One freestanding Chinese pastry stall with four slender pale-wood legs, a slanted cream display tray and a compact blush scalloped silk awning held by two attached upright rods. Three stylized cream peach cakes are fixed within the tray as display reliefs. The lifted curtain, tray and stand form one compact connected object, not a street scene or a whole building. High-definition isolated 2D Don't Starve Together hand-painted sprite in sweet cherry-blossom pink, creamy white, pale wood and tiny gold tie collars, irregular deep-brown outlines and flat watercolor shading. Thirty-degree overhead three-quarter view showing front and right, all awning tips and feet visible, bottom-centered base and generous padding. Transparent RGBA by default. No ground, people, scenery, readable text, lettering, watermark, photo or 3D rendering. No cyan, teal, turquoise or blue-green on any element.",
+    "reference_prefab": "homesign",
+    "width": 487,
+    "height": 721,
+    "world_height": 500,
+    "pickup_materials": [
+      [
+        "boards",
+        3
+      ],
+      [
+        "silk",
+        2
+      ],
+      [
+        "twigs",
+        2
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 3,
+      "depth": 2
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd70",
+    "prefab": "stella_decor_petal_dining_chair",
+    "name": "花瓣餐椅",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "seat",
+    "description": "无扶手窄背餐椅以三瓣透孔和直腿便于靠桌入座，区别于旧海棠扶手椅。",
+    "prompt": "One Chinese armless dining chair with a narrow upright back pierced by three petal openings, a flat cream seat pad and four straight pale-wood legs linked by low stretchers. Blush edge piping and two tiny gold back joints add sweetness. Show the empty seat clearly with open sides that can fit beneath a dining table; do not include the table. High-definition isolated 2D Don't Starve Together hand-painted furniture sprite, cherry-blossom pink, creamy white and pale wood, irregular deep-brown outlines, soft flat watercolor shading. Thirty-degree overhead three-quarter view showing front and right, complete silhouette and all feet, bottom-centered base with generous padding. Transparent RGBA background by default. No ground plane, room, scenery, people, text, lettering, watermark, photographic or 3D treatment. Never cyan, teal, turquoise or blue-green on any part.",
+    "reference_prefab": "decor_chair_classic",
+    "width": 461,
+    "height": 720,
+    "world_height": 280,
+    "pickup_materials": [
+      [
+        "boards",
+        2
+      ],
+      [
+        "silk",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 1.5,
+      "depth": 1.5
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd71",
+    "prefab": "stella_decor_spindle_guest_chair",
+    "name": "竹骨客房椅",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "seat",
+    "description": "三根细竹骨弯背、编织坐面和外撇足构成实用客房椅，无扶手不复制餐椅花背。",
+    "prompt": "One practical Chinese guest-room chair with three bowed bamboo-like pale-wood back spindles, a cream woven seat and four slightly splayed legs. Thick blush cord bindings join the back to the seat; a single tiny gold center pin accents the top rail. Keep the chair armless and airy, with no petal-shaped back panel, cushion pile or accompanying desk. High-definition isolated 2D Don't Starve Together hand-painted sprite in sweet pink, creamy white and pale wood with irregular deep-brown outlines and flat watercolor shading. Thirty-degree overhead three-quarter view showing front and right, full silhouette with bottom-centered feet and generous padding. Transparent RGBA by default. No ground, room, scenery, people, text, lettering, watermark, photo or 3D render. No cyan, teal, turquoise or blue-green on any part.",
+    "reference_prefab": "decor_chair_classic",
+    "width": 543,
+    "height": 712,
+    "world_height": 280,
+    "pickup_materials": [
+      [
+        "boards",
+        1
+      ],
+      [
+        "twigs",
+        3
+      ],
+      [
+        "rope",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 1.5,
+      "depth": 1.6
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd72",
+    "prefab": "stella_decor_ribbon_lounge_chair",
+    "name": "绢带软靠椅",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "seat",
+    "description": "连续绢带形靠背与两侧低扶手围合厚软垫，给豪华房独立舒适单座。",
+    "prompt": "One luxurious Chinese lounge chair with a continuous ribbon-shaped pale-wood back curling into two low arms, a thick cream upholstered seat and a broad blush padded back insert. Four short curved legs and tiny gold ribbon-end caps complete a rounded silhouette. Show one empty soft seat, not a sofa, rocking chair or chair set. High-definition isolated 2D Don't Starve Together hand-painted sprite, sweet cherry-blossom pink, creamy white and pale wood, tiny restrained gold, irregular deep-brown contours and soft flat watercolor shading. Approximately thirty-degree overhead three-quarter view with front and right visible, complete silhouette and bottom-centered feet, generous clear padding. Transparent RGBA by default. No ground, scenery, people, text, lettering, watermark, photograph or 3D render. No cyan, teal, turquoise or blue-green anywhere on the object.",
+    "reference_prefab": "decor_chair_classic",
+    "width": 655,
+    "height": 667,
+    "world_height": 320,
+    "pickup_materials": [
+      [
+        "boards",
+        3
+      ],
+      [
+        "silk",
+        2
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 1.9,
+      "depth": 1.9
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd73",
+    "prefab": "stella_decor_woven_window_bench",
+    "name": "窗边竹编长凳",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "seat",
+    "description": "细长无背竹编凳有两端低挡、宽编面和连撑脚，供走廊歇坐而不画一扇窗。",
+    "prompt": "One long Chinese window bench with an empty cream woven sitting surface, two low pale-wood end stops, a blush braided edge and four simple legs joined by a broad lower stretcher. The back remains open and low. Show the distinct long narrow seating silhouette without a window, wall, mattress or surrounding furniture. One high-definition isolated 2D Don't Starve Together hand-painted game sprite in sweet cherry-blossom pink, creamy white and pale wood, irregular deep-brown outlines and flat watercolor shading, only tiny gold joint caps. Thirty-degree overhead three-quarter view showing front and right, complete bench, generous padding and bottom-centered feet. Transparent RGBA by default. No ground, scenery, people, text, lettering, watermark, photo or 3D render. No cyan, teal, turquoise or blue-green on the object.",
+    "reference_prefab": "decor_chair_classic",
+    "width": 1293,
+    "height": 701,
+    "world_height": 230,
+    "pickup_materials": [
+      [
+        "boards",
+        3
+      ],
+      [
+        "twigs",
+        2
+      ],
+      [
+        "rope",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 3.8,
+      "depth": 1.3
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd74",
+    "prefab": "stella_decor_peony_reclining_chaise",
+    "name": "牡丹斜倚软榻",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "seat",
+    "description": "一端高弧背、一端低足托的斜倚榻与旧平直莲蓬坐榻结构不同，豪华房休息用。",
+    "prompt": "One Chinese reclining chaise with an asymmetrical high peony-petal back at one end and a low curved footrest at the other. A single long cream cushion is fitted into the blush-edged pale-wood frame; four low cloud feet support it. Emphasize the inclined lounge profile and empty upholstery, not a canopy bed or symmetrical daybed. High-definition isolated 2D Don't Starve Together hand-painted furniture sprite, sweet cherry-blossom pink, creamy white and pale wood, sparse tiny gold joints, irregular deep-brown outlines and soft flat watercolor shading. Thirty-degree overhead three-quarter view with front and right visible, full silhouette, bottom-centered contact and generous padding. Transparent RGBA background by default. No ground, scenery, people, text, lettering, watermark, photographs or 3D render. No cyan, teal, turquoise or blue-green on any detail.",
+    "reference_prefab": "decor_chair_classic",
+    "width": 1270,
+    "height": 706,
+    "world_height": 350,
+    "pickup_materials": [
+      [
+        "boards",
+        4
+      ],
+      [
+        "silk",
+        3
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 4,
+      "depth": 2
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd75",
+    "prefab": "stella_decor_single_slatted_bed",
+    "name": "杏枝单人床",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "bed",
+    "semantic": "single_guest_bed",
+    "description": "窄单人床配杏枝形排骨靠头、奶白被和固定短枕，普通房真正睡眠床。",
+    "prompt": "One narrow Chinese single guest bed with a tall pale-wood slatted headboard shaped like three simple apricot branches, a low plain footboard and four visible bracket feet. One cream quilt with a blush stitched border and one fixed short pillow lie neatly on the mattress. No canopy or paired beds; preserve an obvious full-length sleeping surface. High-definition isolated 2D Don't Starve Together hand-painted furniture sprite in sweet cherry-blossom pink, creamy white, pale wood and tiny gold joint caps, irregular deep-brown outlines and flat watercolor shading. Thirty-degree overhead three-quarter view showing front and right, entire bed and feet visible, bottom-centered base with generous padding. Transparent RGBA by default. No floor, room, scenery, people, text, lettering, watermark, photo or 3D render. Never cyan, teal, turquoise or blue-green on bedding or frame.",
+    "reference_prefab": "tent",
+    "width": 919,
+    "height": 697,
+    "world_height": 650,
+    "pickup_materials": [
+      [
+        "boards",
+        4
+      ],
+      [
+        "silk",
+        2
+      ],
+      [
+        "rope",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 3,
+      "depth": 5
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd76",
+    "prefab": "stella_decor_twin_bolster_bed",
+    "name": "双枕宽木床",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "bed",
+    "semantic": "wide_guest_bed",
+    "description": "宽木床用双枕与低波浪靠头，普通房宽床房型，不以单床简单换色凑数。",
+    "prompt": "One wide Chinese guest bed with a low wave-shaped pale-wood headboard, a broad cream mattress and two short blush bolsters fixed side by side. A plain foot rail and six sturdy short feet visibly distinguish the wide frame from a narrow single bed. The neatly folded cream quilt has one large petal seam, not repeated tiny patterns. No canopy, separate pillows or room. High-definition isolated 2D Don't Starve Together hand-painted sprite, sweet cherry-blossom pink, creamy white and pale wood with tiny gold pins, irregular deep-brown contours and soft flat watercolor shading. Thirty-degree overhead three-quarter view showing front and right, full silhouette with bottom-centered feet and generous padding. Default transparent RGBA background. No ground, scenery, people, text, lettering, watermark, photography or 3D render. No cyan, teal, turquoise or blue-green anywhere.",
+    "reference_prefab": "tent",
+    "width": 1372,
+    "height": 950,
+    "world_height": 650,
+    "pickup_materials": [
+      [
+        "boards",
+        5
+      ],
+      [
+        "silk",
+        3
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 4.5,
+      "depth": 5
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd77",
+    "prefab": "stella_decor_carved_alcove_bed",
+    "name": "海棠围廊架子床",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "bed",
+    "semantic": "deluxe_alcove_bed",
+    "description": "豪华架子床有实木三面雕栏、海棠拱顶与前侧宽开口，非纱帐床换花纹。",
+    "prompt": "One luxurious Chinese alcove bed with three connected pale-wood carved enclosing rails, a broad begonia-shaped arched crown and a fully open front. Cream paneled sides, blush petal fretwork and a thick cream mattress make a substantial wooden sleeping alcove, not a gauze canopy bed. One attached pillow and tiny gold joinery caps finish the connected frame. No room, sleeper or extra furniture. High-definition isolated 2D Don't Starve Together hand-painted sprite, sweet cherry-blossom pink, creamy white, pale wood and restrained tiny gold, irregular deep-brown outlines and flat watercolor shading. Thirty-degree overhead three-quarter view showing front and right, every crown tip and foot visible, bottom-centered base with generous padding. Transparent RGBA by default. No ground, scenery, people, text, lettering, watermark, photographs or 3D render. No cyan, teal, turquoise or blue-green anywhere.",
+    "reference_prefab": "tent",
+    "width": 1212,
+    "height": 1214,
+    "world_height": 700,
+    "pickup_materials": [
+      [
+        "boards",
+        6
+      ],
+      [
+        "silk",
+        4
+      ],
+      [
+        "goldnugget",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 4.8,
+      "depth": 5.5
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd78",
+    "prefab": "stella_decor_cloud_wedding_bed",
+    "name": "云鸾双喜大床",
+    "category": "坐卧/桌案",
+    "kind": "decor",
+    "function": "bed",
+    "semantic": "deluxe_large_bed",
+    "description": "宽大豪华床以成对云鸾雕塑、双圆靠头与矮围边表达喜庆，不写双喜文字。",
+    "prompt": "One very broad luxurious Chinese wedding-style bed with two overlapping round cream headboard panels, paired carved cloud-bird finials and a low pale-wood surround on heavy curled feet. A thick ivory quilt with a blush folded edge and two fixed long pillows fills the broad mattress. Convey celebration through paired carved shapes only, never characters or symbols that resemble writing. No canopy, people or bedroom scene. High-definition isolated 2D Don't Starve Together hand-painted furniture sprite in sweet cherry-blossom pink, creamy white and pale wood with tiny gold accents, irregular deep-brown outlines and soft flat watercolor shading. Thirty-degree overhead three-quarter view showing front and right, complete silhouette, bottom-centered base and generous padding. Transparent RGBA by default. No floor, scenery, text, lettering, watermark, photo or 3D render. No cyan, teal, turquoise or blue-green anywhere.",
+    "reference_prefab": "tent",
+    "width": 1440,
+    "height": 1034,
+    "world_height": 760,
+    "pickup_materials": [
+      [
+        "boards",
+        7
+      ],
+      [
+        "silk",
+        5
+      ],
+      [
+        "goldnugget",
+        2
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 5.5,
+      "depth": 5.5
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd79",
+    "prefab": "stella_decor_oval_guest_vanity",
+    "name": "圆镜客房梳妆台",
+    "category": "储物/衣柜/柜",
+    "kind": "storage",
+    "function": "storage",
+    "gate_visual": false,
+    "state_visual": true,
+    "door_animation": {
+      "mode": "registered",
+      "frames": 8
+    },
+    "semantic": "guest_vanity",
+    "description": "全尺寸窄梳妆台有立圆镜、两侧抽屉和膝部空档，与旧低蝶翅妆奁柜明显不同。",
+    "prompt": "One full-size Chinese dressing table with an upright oval cream mirror fixed above a narrow pale-wood desk, two blush side drawers and a clear central knee opening. A curled mirror support and four slim bracket feet create a tall elegant silhouette. Tiny gold drawer pulls are sparse. No butterfly-wing lid, reflected person, separate stool or cosmetics. High-definition isolated 2D Don't Starve Together hand-painted furniture sprite, sweet cherry-blossom pink, creamy white and pale wood, irregular deep-brown outlines and soft flat watercolor shading with tiny gold accents. Thirty-degree overhead three-quarter view showing front and right, full mirror and feet visible, bottom-centered base and generous padding. Transparent RGBA background by default. No ground, room, scenery, people, text, lettering, watermark, photographic or 3D treatment. No cyan, teal, turquoise or blue-green on mirror or wood.",
+    "reference_prefab": "treasurechest",
+    "width": 829,
+    "height": 1302,
+    "world_height": 460,
+    "pickup_materials": [
+      [
+        "boards",
+        4
+      ],
+      [
+        "goldnugget",
+        1
+      ],
+      [
+        "rocks",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 9,
+    "footprint": {
+      "width": 3,
+      "depth": 1.5
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd80",
+    "prefab": "stella_decor_cedar_guest_wardrobe",
+    "name": "香杉挂衣柜",
+    "category": "储物/衣柜/柜",
+    "kind": "storage",
+    "function": "storage",
+    "gate_visual": false,
+    "state_visual": true,
+    "door_animation": {
+      "mode": "registered",
+      "frames": 8
+    },
+    "description": "窄高衣柜为一大滑门与侧挂钩结构，顶端平直无海棠拱冠，适合普通客房行李衣物。",
+    "prompt": "One tall narrow Chinese cedar wardrobe with one broad closed sliding panel, a slim vertical side niche and three attached robe hooks. Cream inset panels, blush bamboo-strip borders, a flat pale-wood top and short recessed feet form a practical rectilinear silhouette distinct from a rounded double-door wardrobe. Tiny gold sliding pulls replace ornate decoration. No exposed clothes or external luggage. High-definition isolated 2D Don't Starve Together hand-painted game sprite, sweet cherry-blossom pink, creamy white and pale wood, irregular deep-brown outlines and flat watercolor shading. Thirty-degree overhead three-quarter view showing front and right, full silhouette, bottom-centered base and generous padding. Transparent RGBA by default. No floor, scenery, people, readable text, lettering, watermark, photo or 3D render. No cyan, teal, turquoise or blue-green on any part.",
+    "reference_prefab": "treasurechest",
+    "width": 776,
+    "height": 1273,
+    "world_height": 520,
+    "pickup_materials": [
+      [
+        "boards",
+        5
+      ],
+      [
+        "rope",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 12,
+    "footprint": {
+      "width": 2.5,
+      "depth": 1.5
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd81",
+    "prefab": "stella_decor_lattice_wine_rack",
+    "name": "菱格藏酒架",
+    "category": "储物/衣柜/柜",
+    "kind": "storage",
+    "function": "storage",
+    "gate_visual": false,
+    "state_visual": true,
+    "door_animation": {
+      "mode": "registered",
+      "frames": 8
+    },
+    "description": "斜菱格上架与矮柜下座托少量固定酒坛，餐厅及备餐间酒器收纳用。",
+    "prompt": "One Chinese wine-storage rack with an upper pale-wood diamond grid above a low closed cream cupboard. Three small sealed ivory ceramic wine jars are secured in widely spaced grid cells, with blush cloth caps and tiny gold ties. A shallow curved top rail and four bracket feet complete the tall open shelving silhouette. No labels, loose bottles, drinkers or bar scene. High-definition isolated 2D Don't Starve Together hand-painted furniture sprite, sweet cherry-blossom pink, creamy white and pale wood, irregular deep-brown outlines and soft flat watercolor shading, sparse tiny gold. Thirty-degree overhead three-quarter view showing front and right, full silhouette and bottom-centered feet, generous clear padding. Transparent RGBA by default. No ground, scenery, people, text, lettering, watermark, photography or 3D render. No cyan, teal, turquoise or blue-green anywhere.",
+    "reference_prefab": "treasurechest",
+    "width": 919,
+    "height": 1316,
+    "world_height": 520,
+    "pickup_materials": [
+      [
+        "boards",
+        4
+      ],
+      [
+        "rocks",
+        2
+      ],
+      [
+        "rope",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 12,
+    "footprint": {
+      "width": 3,
+      "depth": 1.6
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd82",
+    "prefab": "stella_decor_brass_travel_chest",
+    "name": "金角远行箱",
+    "category": "储物/衣柜/柜",
+    "kind": "storage",
+    "function": "storage",
+    "gate_visual": false,
+    "state_visual": true,
+    "door_animation": {
+      "mode": "registered",
+      "frames": 8
+    },
+    "description": "方形旅行箱有双纵皮带、加宽包角和折叠侧把，区别于旧竹编椭圆箱。",
+    "prompt": "One Chinese rectangular travel chest with a closed flat pale-wood lid, two wide blush leather straps, cream reinforced corners and folded attached side handles. Small gold corner guards and a central latch are restrained, not lavish. Short skid feet support a boxy luggage silhouette. No woven oval body, detached bags, clothing or traveler. High-definition isolated 2D Don't Starve Together hand-painted object, sweet cherry-blossom pink, creamy white and pale wood with irregular deep-brown outlines and flat watercolor shading. Thirty-degree overhead three-quarter view showing front and right, complete chest and feet, bottom-centered base with generous padding. Default transparent RGBA background. No ground plane, scenery, people, text, lettering, watermark, photo or 3D render. No cyan, teal, turquoise or blue-green anywhere on straps, wood or fittings.",
+    "reference_prefab": "treasurechest",
+    "width": 1266,
+    "height": 885,
+    "world_height": 230,
+    "pickup_materials": [
+      [
+        "boards",
+        3
+      ],
+      [
+        "rope",
+        1
+      ],
+      [
+        "goldnugget",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 9,
+    "footprint": {
+      "width": 2.3,
+      "depth": 1.5
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd83",
+    "prefab": "stella_decor_linen_drawer_chest",
+    "name": "净绢五斗柜",
+    "category": "储物/衣柜/柜",
+    "kind": "storage",
+    "function": "storage",
+    "gate_visual": false,
+    "state_visual": true,
+    "door_animation": {
+      "mode": "registered",
+      "frames": 8
+    },
+    "description": "五层横宽抽屉与侧边巾杆构成布草柜，服务客栈备餐与豪华房，不复制九格药柜。",
+    "prompt": "One Chinese linen chest with exactly five broad horizontal drawers stacked in a tall narrow pale-wood frame, cream drawer faces and blush folded-cloth edge moldings. A short towel rail is permanently attached to one side. Tiny gold half-moon pulls and straight bracket feet emphasize clean practical storage. No nine-drawer grid, loose laundry or laundry room. High-definition isolated 2D Don't Starve Together hand-painted furniture sprite in sweet cherry-blossom pink, creamy white and pale wood, irregular deep-brown contours and soft flat watercolor shading. Thirty-degree overhead three-quarter view showing front and right, full silhouette with bottom-centered feet and generous padding. Transparent RGBA by default. No ground, scenery, people, text, lettering, watermark, photographic or 3D rendering. No cyan, teal, turquoise or blue-green on any part.",
+    "reference_prefab": "treasurechest",
+    "width": 844,
+    "height": 1275,
+    "world_height": 440,
+    "pickup_materials": [
+      [
+        "boards",
+        4
+      ],
+      [
+        "silk",
+        2
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 12,
+    "footprint": {
+      "width": 2.6,
+      "depth": 1.4
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd84",
+    "prefab": "stella_decor_tea_leaf_urn_cabinet",
+    "name": "香茗陶罐柜",
+    "category": "储物/衣柜/柜",
+    "kind": "storage",
+    "function": "storage",
+    "gate_visual": false,
+    "state_visual": true,
+    "door_animation": {
+      "mode": "registered",
+      "frames": 8
+    },
+    "description": "高茶叶柜上层六只陶罐固定展示、下层双密封门，和低莲叶茶器柜用途轮廓不同。",
+    "prompt": "One tall Chinese tea-leaf cabinet with two open upper shelves holding six secured cream ceramic tea urns in a spacious two-by-three arrangement. Their blush petal-shaped lids have no labels. A closed pale-wood double-door base, plain flat top, tiny gold handles and recessed feet make one integrated dry-storage cabinet. No teapot niche, loose urns or shop scene. High-definition isolated 2D Don't Starve Together hand-painted game furniture, sweet cherry-blossom pink, creamy white and pale wood, irregular deep-brown outlines and flat watercolor shading with very small gold accents. Thirty-degree overhead three-quarter view showing front and right, full silhouette, bottom-centered base and generous padding. Transparent RGBA by default. No floor, scenery, people, text, lettering, watermark, photography or 3D render. No cyan, teal, turquoise or blue-green on any object part.",
+    "reference_prefab": "treasurechest",
+    "width": 896,
+    "height": 1320,
+    "world_height": 520,
+    "pickup_materials": [
+      [
+        "boards",
+        5
+      ],
+      [
+        "rocks",
+        3
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 16,
+    "footprint": {
+      "width": 3.4,
+      "depth": 1.6
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd85",
+    "prefab": "stella_decor_fabric_bolt_shelf",
+    "name": "横轴绸匹架",
+    "category": "储物/衣柜/柜",
+    "kind": "storage",
+    "function": "storage",
+    "gate_visual": false,
+    "state_visual": true,
+    "door_animation": {
+      "mode": "registered",
+      "frames": 8
+    },
+    "description": "宽横轴架以三根通长滚杆固定绸匹，并留底部双箱柜，区别于窄卷轴书柜。",
+    "prompt": "One broad Chinese fabric-bolt shelving rack with three long horizontal pale-wood rollers, each carrying one secured cream or blush fabric roll with a wide blank hanging edge. A low closed two-door base, open side braces and square bracket feet form a wide tailoring-storage silhouette. Tiny gold roller collars are sparse. No writing, book pigeonholes, loose fabrics or tailor scene. High-definition isolated 2D Don't Starve Together hand-painted furniture sprite in sweet cherry-blossom pink, creamy white and pale wood, irregular deep-brown outlines and soft flat watercolor shading. Thirty-degree overhead three-quarter view showing front and right, complete rack, bottom-centered feet and generous padding. Transparent RGBA by default. No ground plane, scenery, people, text, lettering, watermark, photo or 3D render. No cyan, teal, turquoise or blue-green in fabrics or frame.",
+    "reference_prefab": "treasurechest",
+    "width": 1320,
+    "height": 1210,
+    "world_height": 520,
+    "pickup_materials": [
+      [
+        "boards",
+        5
+      ],
+      [
+        "silk",
+        3
+      ],
+      [
+        "twigs",
+        2
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 16,
+    "footprint": {
+      "width": 4,
+      "depth": 1.8
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd86",
+    "prefab": "stella_decor_pantry_larder",
+    "name": "透纱备膳柜",
+    "category": "储物/衣柜/柜",
+    "kind": "storage",
+    "function": "storage",
+    "gate_visual": false,
+    "state_visual": true,
+    "door_animation": {
+      "mode": "registered",
+      "frames": 8
+    },
+    "description": "纱网双门、高脚和通风顶隙的备膳柜存餐食原料，不给未实现保鲜功能承诺。",
+    "prompt": "One Chinese pantry larder with closed cream fine-mesh double doors, a shallow ventilation gap below the top and tall pale-wood legs lifting the box above its base. Blush scalloped door borders and tiny gold ring pulls create a recognizable airy food cupboard. The mesh suggests shelves without exposed food or unreadable labels. No kitchen, loose dishes or icebox machinery. High-definition isolated 2D Don't Starve Together hand-painted furniture sprite, sweet cherry-blossom pink, creamy white and pale wood, irregular deep-brown outlines and flat watercolor shading. Thirty-degree overhead three-quarter view showing front and right, full silhouette and bottom-centered feet, generous padding. Transparent RGBA by default. No ground, scenery, people, text, lettering, watermark, photographs or 3D render. No cyan, teal, turquoise or blue-green anywhere.",
+    "reference_prefab": "treasurechest",
+    "width": 970,
+    "height": 1311,
+    "world_height": 520,
+    "pickup_materials": [
+      [
+        "boards",
+        4
+      ],
+      [
+        "silk",
+        2
+      ],
+      [
+        "twigs",
+        2
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 16,
+    "footprint": {
+      "width": 3,
+      "depth": 1.6
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd99",
+    "prefab": "stella_decor_silk_fitting_screen",
+    "name": "绢帘试衣围屏",
+    "category": "裁衣/室内陈设",
+    "kind": "decor",
+    "function": "decor",
+    "semantic": "fitting_partition",
+    "description": "弧形三面绢帘围屏含挂衣横杆、低足和单侧开口，裁衣间用，不复制折枝绘画折屏。",
+    "prompt": "One Chinese fitting-room privacy screen built as three curved pale-wood ribs carrying cream hanging silk curtains, with blush ties and one integrated short robe rail inside. Low cloud feet support a shallow U-shaped enclosure with an open front side. No painting panels, clothes, mirror, customer or surrounding room. This is one connected furniture partition, not an entire fitting room. High-definition isolated 2D Don't Starve Together hand-painted sprite in sweet cherry-blossom pink, creamy white and pale wood with tiny gold tie collars, irregular deep-brown outlines and flat watercolor shading. Thirty-degree overhead three-quarter view showing front and right, full curtain tops and feet visible, bottom-centered base and generous padding. Transparent RGBA by default. No ground, scenery, people, text, lettering, watermark, photography or 3D render. No cyan, teal, turquoise or blue-green anywhere.",
+    "reference_prefab": "fence",
+    "width": 1103,
+    "height": 1221,
+    "world_height": 480,
+    "pickup_materials": [
+      [
+        "boards",
+        3
+      ],
+      [
+        "silk",
+        4
+      ],
+      [
+        "rope",
+        1
+      ]
+    ],
+    "light_radius": 0,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 4,
+      "depth": 1.5
+    },
+    "collision_mode": "solid",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  },
+  {
+    "id": "sd100",
+    "prefab": "stella_decor_lotus_wall_sconce",
+    "name": "莲托壁灯",
+    "category": "灯笼/灯具/挂饰",
+    "kind": "light",
+    "function": "light",
+    "semantic": "wall_sconce",
+    "description": "小木背板托莲瓣暖灯，独立墙饰无整墙背景，供走廊及客房床侧温暖照明。",
+    "prompt": "One Chinese wall-sconce lamp with a small cream petal-shaped mounting plaque, a curved pale-wood bracket and one blush translucent lotus shade around a warm ivory light core. Tiny gold bracket pins complete the compact connected object. Include the entire rear plaque and lamp, but no wall surface, wire, extra light or scene; glow remains within the shade. High-definition isolated 2D Don't Starve Together hand-painted game sprite, sweet cherry-blossom pink, creamy white and pale wood, irregular deep-brown outlines and flat watercolor shading. Thirty-degree overhead three-quarter view showing front and right, full silhouette, bottom-centered lowest bracket point and generous padding. Transparent RGBA by default. No ground plane, scenery, people, text, lettering, watermark, photography or 3D render. No cyan, teal, turquoise or blue-green anywhere, especially in the light.",
+    "reference_prefab": "nightlight",
+    "width": 1156,
+    "height": 1129,
+    "world_height": 230,
+    "pickup_materials": [
+      [
+        "boards",
+        1
+      ],
+      [
+        "silk",
+        1
+      ],
+      [
+        "lightbulb",
+        1
+      ]
+    ],
+    "light_radius": 3,
+    "storage_slots": 0,
+    "footprint": {
+      "width": 0.8,
+      "depth": 0.5
+    },
+    "collision_mode": "none",
+    "resolution_policy": "native_original_pixels",
+    "color_profile": "sweet_dst_soft_highlights_v1"
+  }
+]
